@@ -1,0 +1,13 @@
+{
+  "automation_id": "ai",
+  "name": "全球玄学 AI 与文化应用每日采集",
+  "kind": "heartbeat",
+  "status": "ACTIVE",
+  "timezone": "Asia/Shanghai",
+  "schedule_description": "每天北京时间上午 09:00",
+  "created_date": "2026-10-14",
+  "workspace": "C:/Users/ac_marko_test/fortune-db",
+  "database": "C:/Users/ac_marko_test/fortune-db/data/fortune.sqlite3",
+  "workflow": "DAILY_RESEARCH.md",
+  "runtime_requirement": "电脑开机、应用运行、本地目录可访问且可联网；调度成功不等同下一轮执行已经完成。"
+}

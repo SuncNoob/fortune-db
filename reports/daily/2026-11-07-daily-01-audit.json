@@ -1,0 +1,147 @@
+{
+  "run_id": "2026-11-07-daily-01",
+  "evidence_fix_run": "2026-11-07-evidence-fix-01",
+  "patches": [
+    {
+      "url": "https://yaowise.com/en/",
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true,
+      "changed_fields": [
+        "summary",
+        "features"
+      ]
+    },
+    {
+      "url": "https://api.prokerala.com/",
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true,
+      "changed_fields": [
+        "summary",
+        "pricing_notes",
+        "personal_data_notes",
+        "integrations",
+        "product"
+      ]
+    },
+    {
+      "url": "https://sefaria.org/",
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true,
+      "changed_fields": [
+        "summary",
+        "product",
+        "integrations"
+      ]
+    }
+  ],
+  "2026-11-07-daily-01_receipt": {
+    "entities_in_batch": 5,
+    "new_entities": 5,
+    "new_sites": 8,
+    "new_sources": 33,
+    "replayed": false,
+    "run_id": "2026-11-07-daily-01",
+    "sites_in_batch": 11
+  },
+  "2026-11-07-evidence-fix-01_receipt": {
+    "entities_in_batch": 0,
+    "new_entities": 0,
+    "new_sites": 0,
+    "new_sources": 0,
+    "replayed": false,
+    "run_id": "2026-11-07-evidence-fix-01",
+    "sites_in_batch": 1
+  },
+  "receipt_hashes_match": true,
+  "integration_checks": [
+    {
+      "site_id": 88,
+      "mode": "api",
+      "url": "https://cdli.earth/docs/api",
+      "documentation_status": "documented",
+      "commercial_permission": "unknown",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested",
+      "checked_at": "2026-11-07T08:06:09+00:00",
+      "readiness": "needs_permission",
+      "name": "Cuneiform Digital Library Initiative（CDLI）"
+    },
+    {
+      "site_id": 89,
+      "mode": "api",
+      "url": "https://developers.astrologics.in/reference/western",
+      "documentation_status": "documented",
+      "commercial_permission": "permitted",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested",
+      "checked_at": "2026-11-07T08:06:09+00:00",
+      "readiness": "needs_credentials",
+      "name": "AstroLogics Western API"
+    },
+    {
+      "site_id": 7,
+      "mode": "api",
+      "url": "https://api.prokerala.com/getting-started",
+      "documentation_status": "documented",
+      "commercial_permission": "unknown",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested",
+      "checked_at": "2026-11-07T08:06:09+00:00",
+      "readiness": "needs_permission",
+      "name": "Prokerala Astrology API"
+    },
+    {
+      "site_id": 11,
+      "mode": "api",
+      "url": "https://developers.sefaria.org/reference/getting-started",
+      "documentation_status": "documented",
+      "commercial_permission": "unknown",
+      "credentials_status": "not_required",
+      "functional_test": "not_tested",
+      "checked_at": "2026-11-07T08:06:09+00:00",
+      "readiness": "needs_permission",
+      "name": "Sefaria"
+    }
+  ],
+  "backups": [
+    {
+      "path": "backups/20261107-155658-d319849e.sqlite3",
+      "integrity": "ok",
+      "main_run_status": "not_started"
+    },
+    {
+      "path": "backups/20261107-160742-ac9dcac9.sqlite3",
+      "integrity": "ok",
+      "main_run_status": "completed"
+    }
+  ],
+  "app_products": 86,
+  "all_aggregator_capabilities_disabled": true,
+  "new_candidate_excluded": true,
+  "legacy_unverified_product_identities_remaining": 0,
+  "counts": {
+    "sites": 95,
+    "traditions": 39,
+    "entities": 53,
+    "features": 22,
+    "sources": 247,
+    "search_queries": 166,
+    "search_executions": 184,
+    "research_runs": 10,
+    "site_observations": 126,
+    "insights": 12,
+    "training_examples": 0,
+    "products": 94,
+    "field_claims": 1313,
+    "entity_observations": 35,
+    "integration_checks": 17,
+    "import_receipts": 9,
+    "verified_sites": 88,
+    "documented_api_sites": 10,
+    "cultures_with_verified_sites": 39,
+    "trial_ready_integrations": 1
+  },
+  "zero_verified_product_categories": [],
+  "main_and_correction_completed": true,
+  "final_verification": "passed"
+}

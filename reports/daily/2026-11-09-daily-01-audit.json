@@ -1,0 +1,102 @@
+{
+  "run_id": "2026-11-09-daily-01",
+  "patches": [
+    {
+      "url": "https://jainapp.com/",
+      "changed_fields": [
+        "summary",
+        "features"
+      ],
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true
+    },
+    {
+      "url": "https://ako.maori.nz/",
+      "action": "blocked; no mutation",
+      "all_fields_and_evidence_unchanged": true
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "changed_fields": [
+        "summary",
+        "features"
+      ],
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true
+    }
+  ],
+  "receipt_hash_matches": true,
+  "receipt": {
+    "entities_in_batch": 1,
+    "new_entities": 1,
+    "new_sites": 9,
+    "new_sources": 40,
+    "replayed": false,
+    "run_id": "2026-11-09-daily-01",
+    "sites_in_batch": 11
+  },
+  "app_products": 101,
+  "all_aggregator_capabilities_disabled": true,
+  "new_candidates_excluded": true,
+  "new_api_checks": [
+    {
+      "site_id": 110,
+      "mode": "api",
+      "url": "https://astrologyapi.vedicastrologyai.com/",
+      "documentation_status": "unknown",
+      "commercial_permission": "unknown",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested",
+      "checked_at": "2026-11-09T02:55:13+00:00",
+      "readiness": "needs_documentation"
+    }
+  ],
+  "backups": [
+    {
+      "path": "C:\\Users\\ac_marko_test\\fortune-db\\backups\\20261109-104732-51a699c1.sqlite3",
+      "integrity": "ok",
+      "run_status": "not_started"
+    },
+    {
+      "path": "C:\\Users\\ac_marko_test\\fortune-db\\backups\\20261109-105559-63352150.sqlite3",
+      "integrity": "ok",
+      "run_status": "completed"
+    }
+  ],
+  "counts": {
+    "sites": 113,
+    "traditions": 39,
+    "entities": 56,
+    "features": 22,
+    "sources": 316,
+    "search_queries": 198,
+    "search_executions": 240,
+    "research_runs": 12,
+    "site_observations": 148,
+    "insights": 12,
+    "training_examples": 0,
+    "products": 112,
+    "field_claims": 1565,
+    "entity_observations": 38,
+    "integration_checks": 19,
+    "import_receipts": 11,
+    "verified_sites": 103,
+    "documented_api_sites": 11,
+    "cultures_with_verified_sites": 39,
+    "trial_ready_integrations": 1
+  },
+  "final_verification": {
+    "status": "passed",
+    "checked_at": "2026-11-09T02:58:11+00:00",
+    "json_files_checked": 15,
+    "markdown_reports_checked": 3,
+    "export_table_counts_match_database": true,
+    "receipt_hash_matches": true,
+    "query_executions": 28,
+    "app_products": 101,
+    "training_examples": 0,
+    "integrity": "ok",
+    "foreign_key_errors": [],
+    "running_runs": []
+  }
+}

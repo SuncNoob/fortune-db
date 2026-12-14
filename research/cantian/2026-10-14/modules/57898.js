@@ -1,0 +1,1 @@
+(function(e,t,n){"use strict";n.d(t,{D:function(){return a}});var i=n(67294);function a(e){let t=i.useRef({value:e,previous:e});return i.useMemo(()=>(t.current.value!==e&&(t.current.previous=t.current.value,t.current.value=e),t.current.previous),[e])}})

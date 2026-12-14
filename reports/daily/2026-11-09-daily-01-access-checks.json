@@ -1,0 +1,339 @@
+{
+  "run_id": "2026-11-09-daily-01",
+  "observed_at": "2026-11-09T02:55:13+00:00",
+  "web_attempts": [
+    {
+      "tool_call_group": "a0",
+      "url": "https://jainapp.com/",
+      "attempt": "open({\"ref_id\":\"https://jainapp.com/\",\"lineno\":null})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "a0",
+      "url": "https://ako.maori.nz/",
+      "attempt": "open({\"ref_id\":\"https://ako.maori.nz/\",\"lineno\":null})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "a0",
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "attempt": "open({\"ref_id\":\"https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357\",\"lineno\":null})",
+      "readable_lines": 281,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "b0",
+      "url": "https://www.getroj.com/",
+      "attempt": "open({\"ref_id\":\"https://www.getroj.com/\",\"lineno\":null})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "b0",
+      "url": "https://zoapps.in/",
+      "attempt": "open({\"ref_id\":\"https://zoapps.in/\",\"lineno\":null})",
+      "readable_lines": 13,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "b0",
+      "url": "https://avesta.app/",
+      "attempt": "open({\"ref_id\":\"https://avesta.app/\",\"lineno\":null})",
+      "readable_lines": 0,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "b0",
+      "url": "https://vyomaastro.com/",
+      "attempt": "open({\"ref_id\":\"https://vyomaastro.com/\",\"lineno\":null})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "b2",
+      "url": "https://www.vam.ac.uk/articles/tarot-cards",
+      "attempt": "open({\"ref_id\":\"https://www.vam.ac.uk/articles/tarot-cards\",\"lineno\":null})",
+      "readable_lines": 300,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "b2",
+      "url": "https://www.nps.gov/articles/pele.htm?lv=true",
+      "attempt": "open({\"ref_id\":\"https://www.nps.gov/articles/pele.htm?lv=true\",\"lineno\":null})",
+      "readable_lines": 86,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "b2",
+      "url": "https://www.getty.edu/cona/CONAIconographyRecord.aspx?iconid=901002525",
+      "attempt": "open({\"ref_id\":\"https://www.getty.edu/cona/CONAIconographyRecord.aspx?iconid=901002525\",\"lineno\":null})",
+      "readable_lines": 49,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "b2",
+      "url": "https://taoist.org.cn/getDjzsById.do?id=1",
+      "attempt": "open({\"ref_id\":\"https://taoist.org.cn/getDjzsById.do?id=1\",\"lineno\":null})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "c0",
+      "url": "https://www.getroj.com/calendar",
+      "attempt": "open({\"ref_id\":\"https://www.getroj.com/calendar\",\"lineno\":null})",
+      "readable_lines": 0,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "c0",
+      "url": "https://tcmazu.org/pray/",
+      "attempt": "open({\"ref_id\":\"https://tcmazu.org/pray/\",\"lineno\":null})",
+      "readable_lines": 14,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "c0",
+      "url": "https://apps.apple.com/us/app/netjeru-oracle/id6759075512",
+      "attempt": "open({\"ref_id\":\"https://apps.apple.com/us/app/netjeru-oracle/id6759075512\",\"lineno\":null})",
+      "readable_lines": 454,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "c0",
+      "url": "https://cosmo-360.com/runes/",
+      "attempt": "open({\"ref_id\":\"https://cosmo-360.com/runes/\",\"lineno\":null})",
+      "readable_lines": 301,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "c1",
+      "url": "https://vedicastrologyai.com/",
+      "attempt": "open({\"ref_id\":\"https://vedicastrologyai.com/\",\"lineno\":null})",
+      "readable_lines": 48,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "c1",
+      "url": "https://shivai.io/",
+      "attempt": "open({\"ref_id\":\"https://shivai.io/\",\"lineno\":null})",
+      "readable_lines": 186,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "c1",
+      "url": "https://play.google.com/store/apps/details?id=com.zo.calendar",
+      "attempt": "open({\"ref_id\":\"https://play.google.com/store/apps/details?id=com.zo.calendar\",\"lineno\":null})",
+      "readable_lines": 225,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "d0",
+      "url": "https://getroj.com/",
+      "attempt": "open({\"ref_id\":\"https://getroj.com/\",\"lineno\":null})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "d0",
+      "url": "https://avesta.app/temple",
+      "attempt": "open({\"ref_id\":\"https://avesta.app/temple\",\"lineno\":null})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "d0",
+      "url": "https://vedicastrologyai.com/",
+      "attempt": "open({\"ref_id\":\"https://vedicastrologyai.com/\",\"lineno\":null})",
+      "readable_lines": 48,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "d0",
+      "url": "https://shivai.io/",
+      "attempt": "open({\"ref_id\":\"https://shivai.io/\",\"lineno\":null})",
+      "readable_lines": 186,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "d1",
+      "url": "https://www.getty.edu/news/getty-mesopotamia-experience-now-viewable-in-six-languages/",
+      "attempt": "open({\"ref_id\":\"https://www.getty.edu/news/getty-mesopotamia-experience-now-viewable-in-six-languages/\",\"lineno\":null})",
+      "readable_lines": 222,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "e0",
+      "url": "https://zoapps.in/zocalendar:",
+      "attempt": "click({\"ref_id\":\"turn198view1\",\"id\":2})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "e0",
+      "url": "https://appterreiro.com.br/privacidade",
+      "attempt": "click({\"ref_id\":\"turn195view2\",\"id\":27})",
+      "readable_lines": 1,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "e0",
+      "url": "https://mesopotamia.getty.edu/",
+      "attempt": "click({\"ref_id\":\"turn204view0\",\"id\":51})",
+      "readable_lines": 5,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "e0",
+      "url": "https://astrologyapi.vedicastrologyai.com/:",
+      "attempt": "click({\"ref_id\":\"turn203view2\",\"id\":6})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "e1",
+      "url": "https://shivai.io/privacy",
+      "attempt": "click({\"ref_id\":\"turn203view3\",\"id\":11})",
+      "readable_lines": 153,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "e1",
+      "url": "https://shivai.io/terms:",
+      "attempt": "click({\"ref_id\":\"turn203view3\",\"id\":12})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "e1",
+      "url": "https://shivai.io/plans:",
+      "attempt": "click({\"ref_id\":\"turn203view3\",\"id\":6})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "e1",
+      "url": "https://www.nps.gov/articles/lonomakua.htm",
+      "attempt": "click({\"ref_id\":\"turn197view1\",\"id\":2})",
+      "readable_lines": 74,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "e2",
+      "url": "https://taoist.org.cn/getDjzsById.do?id=1",
+      "attempt": "open({\"ref_id\":\"https://taoist.org.cn/getDjzsById.do?id=1\",\"lineno\":null})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "e2",
+      "url": "https://tcmazu.org/",
+      "attempt": "open({\"ref_id\":\"https://tcmazu.org/\",\"lineno\":null})",
+      "readable_lines": 105,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "e2",
+      "url": "https://www.nps.gov/articles/pele-and-hiiaka.htm",
+      "attempt": "click({\"ref_id\":\"turn197view1\",\"id\":4})",
+      "readable_lines": 80,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "g0",
+      "url": "https://rubinmuseum.org/projecthimalayanart/glossary/tara/",
+      "attempt": "open({\"ref_id\":\"https://rubinmuseum.org/projecthimalayanart/glossary/tara/\",\"lineno\":null})",
+      "readable_lines": 259,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "g0",
+      "url": "https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227",
+      "attempt": "open({\"ref_id\":\"https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227\",\"lineno\":null})",
+      "readable_lines": 6,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "g0",
+      "url": "https://www.haitirevolution.org/",
+      "attempt": "open({\"ref_id\":\"https://www.haitirevolution.org/\",\"lineno\":null})",
+      "readable_lines": 234,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "g1",
+      "url": "https://rich-mgt.com/privacy/:",
+      "attempt": "click({\"ref_id\":\"turn201view2\",\"id\":14})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "g1",
+      "url": "https://play.google.com/store/apps/details?id=com.shivai.app",
+      "attempt": "click({\"ref_id\":\"turn203view3\",\"id\":1})",
+      "readable_lines": 206,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "g1",
+      "url": "https://apps.apple.com/in/app/shivai-vedic-ai-cosmic-guide/id6761259926",
+      "attempt": "click({\"ref_id\":\"turn203view3\",\"id\":2})",
+      "readable_lines": 476,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "h0",
+      "url": "https://tcmazu.org/about/",
+      "attempt": "click({\"ref_id\":\"turn207view1\",\"id\":0})",
+      "readable_lines": 104,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "h0",
+      "url": "https://vedicastrologyai.com/ai-report/:",
+      "attempt": "click({\"ref_id\":\"turn203view2\",\"id\":3})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    },
+    {
+      "tool_call_group": "i0",
+      "url": "https://zoapps.in/zocalendar/privacy",
+      "attempt": "click({\"ref_id\":\"turn200view2\",\"id\":26})",
+      "readable_lines": 77,
+      "outcome": "opened"
+    },
+    {
+      "tool_call_group": "i1",
+      "url": "https://www.haitirevolution.org/virtual-reality:",
+      "attempt": "click({\"ref_id\":\"turn209view2\",\"id\":5})",
+      "readable_lines": null,
+      "outcome": "blocked_or_no_body"
+    }
+  ],
+  "ordinary_https_attempts": [
+    {
+      "url": "https://getroj.com/",
+      "status": 200,
+      "final_url": "https://www.getroj.com/",
+      "bytes_read": 1036,
+      "outcome": "title_only"
+    },
+    {
+      "url": "https://jainapp.com/",
+      "status": 200,
+      "bytes_read": 142989,
+      "outcome": "readable_official_body; short summary retained only"
+    },
+    {
+      "url": "https://ako.maori.nz/",
+      "status": 403,
+      "outcome": "blocked; not bypassed"
+    },
+    {
+      "url": "https://astrologyapi.vedicastrologyai.com/",
+      "outcome": "SSL_UNEXPECTED_EOF"
+    }
+  ],
+  "notes": "保留访问元数据与自主短摘要，不保存整页、用户评论、邮箱或个人输入；无账号、付费、API数据调用、模型训练。"
+}

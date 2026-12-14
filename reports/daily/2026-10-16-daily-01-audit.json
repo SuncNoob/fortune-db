@@ -1,0 +1,41 @@
+{
+  "run_id": "2026-10-16-daily-01",
+  "patch_preservation": {
+    "hallow": "untouched fields and evidence preserved",
+    "pray": "untouched fields and evidence preserved",
+    "muslimpro": "untouched fields and evidence preserved"
+  },
+  "run_counts": {
+    "search_executions": 26,
+    "site_observations": 12,
+    "entity_observations": 6,
+    "import_receipts": 1,
+    "integration_checks": 2
+  },
+  "app_export_products": 46,
+  "all_capabilities_unavailable_inside_aggregator": true,
+  "training_examples": 0,
+  "cultures_without_verified_product": [
+    {
+      "slug": "andean",
+      "name_zh": "安第斯诸传统"
+    },
+    {
+      "slug": "daoism",
+      "name_zh": "道教"
+    },
+    {
+      "slug": "dine",
+      "name_zh": "Diné／纳瓦霍传统"
+    },
+    {
+      "slug": "mesopotamia",
+      "name_zh": "古代两河流域传统"
+    },
+    {
+      "slug": "nahua",
+      "name_zh": "纳瓦诸传统"
+    }
+  ],
+  "run_status": "completed"
+}

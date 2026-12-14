@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.d(t,{_:function(){return a}});var n=r(67294);function a(e,t){let[r,a]=(0,n.useState)(t),[i,o]=(0,n.useState)(!1);return(0,n.useEffect)(()=>{{let t=localStorage.getItem(e);t&&a(t),o(!0)}},[e]),[r,t=>{localStorage.setItem(e,t),a(t)},()=>{localStorage.removeItem(e)},i]}})

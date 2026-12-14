@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-10-16T01:01:59+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 33,
+      "tradition_slug": "celtic",
+      "language": "en",
+      "query": "Celtic pagan spirituality app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "凯尔特诸传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 49,
+      "tradition_slug": "mesopotamia",
+      "language": "en",
+      "query": "Mesopotamian mythology spiritual app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "古代两河流域传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 57,
+      "tradition_slug": "egypt",
+      "language": "en",
+      "query": "Egyptian deity spiritual app oracle official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "古埃及传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 63,
+      "tradition_slug": "maya",
+      "language": "es",
+      "query": "calendario maya aplicación espiritual oficial",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "玛雅诸传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 75,
+      "tradition_slug": "aboriginal-australia",
+      "language": "en",
+      "query": "Aboriginal cultural learning app official community",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "澳大利亚原住民各社群（待细分）",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 8,
+      "tradition_slug": "chinese-folk",
+      "language": "zh",
+      "query": "妈祖 关帝 城隍 庙 官方 神祇",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "华人地方与民间信仰",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 18,
+      "tradition_slug": "theravada",
+      "language": "en",
+      "query": "Theravada Buddha teachings official monastery",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "上座部佛教",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 24,
+      "tradition_slug": "sikh",
+      "language": "en",
+      "query": "Sikh Ik Onkar official institution",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "锡克教",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 25,
+      "tradition_slug": "western-astrology",
+      "language": "en",
+      "query": "AI astrology horoscope app official website",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "西方占星",
+      "verified_sites": 6,
+      "last_executed": null
+    },
+    {
+      "id": 77,
+      "tradition_slug": "turkish-coffee",
+      "language": "tr",
+      "query": "Türk kahvesi fal yapay zeka uygulama resmi",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 2,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 35,
+      "tradition_slug": "slavic",
+      "language": "ru",
+      "query": "славянские руны приложение гадание",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "斯拉夫诸传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 41,
+      "tradition_slug": "islam",
+      "language": "en",
+      "query": "Islamic AI Quran prayer app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "伊斯兰传统",
+      "verified_sites": 1,
+      "last_executed": null
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 8,
+      "name": "Hallow",
+      "url": "https://hallow.com/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 9,
+      "name": "PRAY.COM",
+      "url": "https://pray.com/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 10,
+      "name": "Muslim Pro / AiDeen",
+      "url": "https://muslimpro.com/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    }
+  ]
+}

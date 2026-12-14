@@ -1,0 +1,29 @@
+[
+  {
+    "key": "maya",
+    "url": "https://maya.nmai.si.edu/es/calendario",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "amgg",
+    "url": "https://oracc.museum.upenn.edu/amgg/index.html",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+  },
+  {
+    "key": "enki",
+    "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/enki/",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+  },
+  {
+    "key": "inana",
+    "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/inanaitar/",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+  },
+  {
+    "key": "muslimpro",
+    "url": "https://www.muslimpro.com/",
+    "final_url": "https://www.muslimpro.com/",
+    "status": 200,
+    "length": 7907
+  }
+]

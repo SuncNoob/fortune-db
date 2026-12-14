@@ -1,0 +1,1015 @@
+{
+  "format_version": 1,
+  "run_id": "2026-10-17-daily-01",
+  "observed_at": "2026-10-17T05:37:00+00:00",
+  "status": "completed",
+  "notes": "实际执行12个计划查询及8个补充查询；新增7个官方列示产品、2个候选，复核3个旧网站；新增2个文化实体并补充1个既有实体。AstrologyAPI技术文档可读但存在用途限制，未测试调用。记录空正文和文化来源缺口；无购买、账户、合作申请或训练。",
+  "sources": [
+    {
+      "key": "omikuji",
+      "url": "https://apps.apple.com/jp/app/omikujiai-%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98ai-%E6%92%AE%E5%BD%B1-ai%E8%A6%81%E7%B4%84-%E4%BF%9D%E5%AD%98/id6756251016",
+      "title": "omikujiAI 日本 App Store",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "拍摄实体御神签、AI 摘要和日记保存；标注测试发布，免费层保留最新十条，Pro 可编辑照片并去广告。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "YOSUKE TAKAYAMA"
+    },
+    {
+      "key": "vidhata",
+      "url": "https://vidhata.app/about",
+      "title": "Vidhata 官方产品介绍",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示出生图、历法、匹配和 Ask Acharya AI 问答，声称结合古典文献；正文与事实表的语言数量不一致。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Vidhata"
+    },
+    {
+      "key": "coffee",
+      "url": "https://coffeetells.app/",
+      "title": "CoffeeTells 官方主页",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "简短主页列示杯照 AI 解读、塔罗聊天、本命盘、关系比较和每日运势，说明面向 iPhone。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "CoffeeTells"
+    },
+    {
+      "key": "astro-index",
+      "url": "https://www.astrologyapi.com/developers/v1/western",
+      "title": "AstrologyAPI 西方占星文档",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "列出本命盘、关系、太阳返照、推运及月相等接口；仅确认技术目录，不将计算功能自动归为 AI。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "AstrologyAPI"
+    },
+    {
+      "key": "astro-endpoint",
+      "url": "https://www.astrologyapi.com/developers/v1/western/western_chart_data",
+      "title": "Western Chart Data 请求文档",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "文档列明 POST 地址、令牌头、出生日期时间、经纬度、时区及宫制输入；页面样例不视为实际调用。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "AstrologyAPI"
+    },
+    {
+      "key": "astro-sdk",
+      "url": "https://github.com/astrologyapi/astro-api-python-client",
+      "title": "AstrologyAPI 官方 Python SDK",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "README 声明同步与异步客户端，展示令牌鉴权及 BirthData 配置；本轮未安装或执行。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "AstrologyAPI"
+    },
+    {
+      "key": "astro-sdkref",
+      "url": "https://www.astrologyapi.com/developers/v1/sdk-reference",
+      "title": "AstrologyAPI SDK Reference",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "官网列出 Node.js 和 Python SDK 下载入口，Python 支持同步及 asyncio。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "AstrologyAPI"
+    },
+    {
+      "key": "astro-terms",
+      "url": "https://www.astrologyapi.com/legal/terms-service",
+      "title": "AstrologyAPI Terms of Use",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "条款涉及账户、付费和知识产权；Use License 包含不得为建立相似或竞争服务而访问的限制，本项目用途尚无明确许可。",
+      "training_rights": "restricted",
+      "rights_notes": "存在服务用途及知识产权限制；未获训练或竞争性聚合用途许可。",
+      "publisher": "AstrologyAPI / Vedic Rishi"
+    },
+    {
+      "key": "tonalama",
+      "url": "https://tonalama.app/",
+      "title": "Tonalama Tu Códice 260",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示纳瓦历法出生日期计算、当日阅读、周期内容及 Amoxtli 解释；声明计算、历史与当代解释分别组织。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Tonalama"
+    },
+    {
+      "key": "tonalama-method",
+      "url": "https://tonalama.app/metodologia-y-fuentes/",
+      "title": "Tonalama 方法与来源",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "产品声明采用 Caso 相关方案、儒略历锚点及年度边界；AI 只接收预计算结果，解读不等同古抄本译文或仪式复原。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Tonalama"
+    },
+    {
+      "key": "metztli",
+      "url": "https://play.google.com/store/apps/details?id=org.poca.metztli",
+      "title": "Metztli — Lunar+Aztec Calendar",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列示 260 日、365 日与 52 年周期、月相、设备日历以及 ICS 导入导出，声明以 1521 年日期为锚点。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Peoples Open Codex Alliance"
+    },
+    {
+      "key": "tonalli",
+      "url": "https://tonalpohualli.org/",
+      "title": "Calculadora de Tonalli",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "双向日期换算工具，说明依据 Frank Díaz 的 Sagrado Trece 附录五，并外推原表范围以外日期。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Kalel Zarathustra"
+    },
+    {
+      "key": "tonalli-about",
+      "url": "https://tonalpohualli.org/about",
+      "title": "About the Tonalli Calculator",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "运营者介绍 260 日体系和采用的资料；文化史及相关方案仍需与研究或社群资料独立核对。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Kalel Zarathustra"
+    },
+    {
+      "key": "teksage",
+      "url": "https://www.teksage.app/",
+      "title": "Teksage（正文不可读）",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "搜索可见语音 Jyotish 宣传，实际 web 正文为空，直接 HTTP 200 仅取得标题；不能确认当前完整产品功能。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Teksage"
+    },
+    {
+      "key": "anqay",
+      "url": "https://anqay.com/",
+      "title": "Anqay（正文不可读）",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "web 仅返回图像，直接 HTTP 200 文本只有安第斯主题冥想标题；功能与当前发布状态未确认。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Anqay"
+    },
+    {
+      "key": "anqay-discovery",
+      "url": "https://www.reddit.com/r/BOLIVIA/comments/1sp4tya/nac%C3%AD_en_oruro_y_constru%C3%AD_una_app_de_meditaci%C3%B3n/",
+      "title": "Anqay 公开产品介绍帖（发现线索）",
+      "source_kind": "community",
+      "access_status": "opened",
+      "summary": "公开发帖者介绍安第斯灵感冥想试点并提供 Anqay 链接；不据此确认社群授权、现时功能或收费状态。",
+      "training_rights": "unknown",
+      "rights_notes": "只保留产品链接及自主短摘要，不保存评论、个人身份资料或用户体验内容。"
+    },
+    {
+      "key": "pele",
+      "url": "https://www.nps.gov/articles/pele.htm",
+      "title": "Pele — Hawaiʻi Volcanoes National Park",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "NPS 文化文章记述 Pele 与火山、土地生成及地方亲属关系，明确不同 moʻolelo 版本可能差异显著。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "U.S. National Park Service"
+    },
+    {
+      "key": "white-tara",
+      "url": "https://suomenkansallismuseo.fi/en/exhibit/vihrea-ja-valkoinen-tara-2/",
+      "title": "Pair of sculptures from Mongolia",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "芬兰国家博物馆介绍来自蒙古的绿与白度母泥塑，说明度母为观修本尊及其象征；不是现代疗效证据。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "National Museum of Finland",
+      "published_at": "2026-03-20"
+    },
+    {
+      "key": "tara-context",
+      "url": "https://umma.umich.edu/objects/bodhisattva-tara-tibetan-jetsun-dolma-1972-2-40/",
+      "title": "Bodhisattva Tara — UMMA",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "博物馆以 female bodhisattva 介绍度母的总体佛教语境；图像使用另有申请流程，不把所有馆藏视作开放素材。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "University of Michigan Museum of Art"
+    },
+    {
+      "key": "inanna-tablet",
+      "url": "https://www.metmuseum.org/art/collection/search/321910",
+      "title": "Innin/Ishtar balag 泥板 86.11.286a",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "约前二至一世纪泥板保留伊南娜哀歌，苏美尔文附阿卡德译文；原搜索地址重定向至对象 321910。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "The Metropolitan Museum of Art"
+    },
+    {
+      "key": "dhikr",
+      "url": "https://nefkrcenter.org/en/zikir/",
+      "title": "Dhikr — Nef Kenan Rifai Centre",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "机构文章区分有声、静默、个体和团体 dhikr，说明部分实践由导师指导；它是实践而非一个神祇。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Nef Foundation Kenan Rifai International Sufi Culture Research Centre"
+    },
+    {
+      "key": "plum",
+      "url": "https://plumvillage.app/",
+      "title": "Plum Village App 复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网继续列示一行禅师及僧团提供的引导冥想和放松练习，说明应用及内容免费并接受支持。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Plum Village App"
+    },
+    {
+      "key": "ifa256",
+      "url": "https://ifa256.com/",
+      "title": "Ifá App / Ifa256 复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "web 工具访问失败后，经直接 HTTP 200 读到官方音频、文本、256 Odù 与传统歌诵介绍。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Ifá App"
+    },
+    {
+      "key": "ifa-oracle",
+      "url": "https://eloraculodeifa.com/en/",
+      "title": "The Ifá Oracle 复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "web 超时后，经直接 HTTP 200 读到三 Odù 同屏、保存咨询、西英双语和 iPhone/Android 列示；价格为年付 €36 未含税、三天试用。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "The Ifá Oracle"
+    },
+    {
+      "key": "akan-stamp-blocked",
+      "url": "https://www.si.edu/object/stamp%3Anmafa_2010-10-388",
+      "title": "Adinkra Stamp 线索（404）",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "搜索发现相关符号藏品，但实际打开 404，本轮不据此新增 Gye Nyame 或 Nyame 实体。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Smithsonian"
+    },
+    {
+      "key": "akan-av-blocked",
+      "url": "https://avpreservation.si.edu/object/acm_2011.0004.0098",
+      "title": "Adinkra Symbols 线索（超时）",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "实际打开超时，保留访问缺口，不使用搜索摘要补造神祇解释。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Smithsonian"
+    },
+    {
+      "key": "akan-kufi-blocked",
+      "url": "https://nmaahc.si.edu/object/nmaahc_A2018.98.1.11.1",
+      "title": "Gye Nyame 帽饰线索（520）",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "搜索发现含符号的帽饰记录，实际打开返回 520，无法完成来源核实。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开产品信息与自主短摘要；未审核训练授权。",
+      "publisher": "Smithsonian NMAAHC"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://apps.apple.com/jp/app/omikujiai-%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98ai-%E6%92%AE%E5%BD%B1-ai%E8%A6%81%E7%B4%84-%E4%BF%9D%E5%AD%98/id6756251016",
+      "name": "omikujiAI",
+      "kind": "consumer_app",
+      "summary": "实体御神签拍照后生成 AI 摘要，并作为神社巡访日记保存。",
+      "source_key": "omikuji",
+      "update_mode": "snapshot",
+      "verification_status": "official_page_checked",
+      "ai_status": "vendor_claimed",
+      "traditions": [
+        "shinto"
+      ],
+      "features": [
+        {
+          "slug": "omikuji",
+          "details": "以已抽到的实体御神签为输入作 AI 摘要；宣称有平假名、大字及英文摘要适配，不据此认定是聊天或替代神社抽签。",
+          "source_key": "omikuji"
+        },
+        {
+          "slug": "journal",
+          "details": "保存照片、标题与说明，支持删除；免费最新十条，Pro 列示更多保存与照片编辑。",
+          "source_key": "omikuji"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS"
+      ],
+      "pricing_notes": "免费安装含广告与 IAP；日区列示 Pro ¥300/月、¥3,000/年，标注测试发布。",
+      "personal_data_notes": "商店声明照片/视频可能关联身份，另有其他用户内容；未验证云端处理、保留期限或摘要提供方。",
+      "wellbeing_notes": "AI 摘要可能误读签文；儿童或长者适配及英文摘要均为开发者说明，不表示多语言 UI 已测试。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "omikuji",
+        "context_notes": "只核实官方列示，未安装或登录体验。"
+      }
+    },
+    {
+      "url": "https://vidhata.app/about",
+      "name": "Vidhata",
+      "kind": "web_tool",
+      "summary": "以出生图与古典文献声称为基础，提供 Ask Acharya 问答及吠陀工具。",
+      "source_key": "vidhata",
+      "update_mode": "snapshot",
+      "verification_status": "official_page_checked",
+      "ai_status": "vendor_claimed",
+      "traditions": [
+        "hindu"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "列示恒星黄道出生图与 dasha 时间线。",
+          "source_key": "vidhata"
+        },
+        {
+          "slug": "calendar",
+          "details": "列示 panchang 与 muhurat。",
+          "source_key": "vidhata"
+        },
+        {
+          "slug": "compatibility",
+          "details": "列示 kundli matching，准确性未测试。",
+          "source_key": "vidhata"
+        },
+        {
+          "slug": "numerology",
+          "details": "列示姓名和数字分析。",
+          "source_key": "vidhata"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "列示每日运势。",
+          "source_key": "vidhata"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "可针对自己的出生图追问；古典资料训练和依据为厂商声称。",
+          "source_key": "vidhata"
+        }
+      ],
+      "languages": [
+        "en",
+        "hi",
+        "bn",
+        "te",
+        "mr",
+        "ta",
+        "gu",
+        "kn",
+        "pa",
+        "or"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "官方称核心工具免费，本轮未进入账户或验证额度。",
+      "personal_data_notes": "使用出生图与个人问题；本轮未核实隐私条款、保留期限和模型供应商。",
+      "wellbeing_notes": "语言正文称十种印度语言加英语，事实表却列十种且未列 Malayalam；仅保存两处一致列出的语言，未逐一实测。开发者称反思用途，未验证古典来源的引用质量。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "vidhata",
+        "context_notes": "只核实官方列示，未安装或登录体验。"
+      }
+    },
+    {
+      "url": "https://coffeetells.app/",
+      "name": "CoffeeTells",
+      "kind": "consumer_app",
+      "summary": "iPhone 咖啡杯照片 AI 解读，并列示塔罗聊天、星盘与关系比较。",
+      "source_key": "coffee",
+      "update_mode": "snapshot",
+      "verification_status": "official_page_checked",
+      "ai_status": "vendor_claimed",
+      "traditions": [
+        "turkish-coffee",
+        "tarot",
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "coffee-reading",
+          "details": "拍杯照后 AI 辅助解读；未上传图像测试。",
+          "source_key": "coffee"
+        },
+        {
+          "slug": "tarot",
+          "details": "主页列示可在聊天中继续塔罗体验，抽牌交互未确认。",
+          "source_key": "coffee"
+        },
+        {
+          "slug": "birth-chart",
+          "details": "列示本命盘，具体计算参数未确认。",
+          "source_key": "coffee"
+        },
+        {
+          "slug": "compatibility",
+          "details": "主页有比较两个星盘的入口。",
+          "source_key": "coffee"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "列示保存档案对应的每日运势与桌面组件。",
+          "source_key": "coffee"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "iOS"
+      ],
+      "pricing_notes": "具体价格本轮未核实。",
+      "personal_data_notes": "杯照和出生档案属于可能输入；隐私政策及实际处理尚未核实。",
+      "wellbeing_notes": "只读到简短官方功能说明，未确认模型、定价或文化解释质量。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "coffee",
+        "context_notes": "只核实官方列示，未安装或登录体验。"
+      }
+    },
+    {
+      "url": "https://www.astrologyapi.com/developers/v1/western",
+      "name": "AstrologyAPI 西方占星与官方 SDK",
+      "kind": "api_provider",
+      "summary": "提供西方占星计算和解释接口，并有官方 Python SDK。",
+      "source_key": "astro-index",
+      "update_mode": "snapshot",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "traditions": [
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "列示本命盘、宫位、相位与太阳返照等接口。",
+          "source_key": "astro-index"
+        },
+        {
+          "slug": "compatibility",
+          "details": "列示 synastry、composite 和关系报告。",
+          "source_key": "astro-index"
+        },
+        {
+          "slug": "calendar",
+          "details": "列示推运与月相接口。",
+          "source_key": "astro-index"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web API",
+        "Python SDK"
+      ],
+      "pricing_notes": "条款存在订阅、付费调用和额度安排，未核实当前套餐单价；未申请账户。",
+      "personal_data_notes": "所查端点要求出生日期时间、经纬度、时区和宫制；未来接入需明确数据传输与保留。",
+      "wellbeing_notes": "计算与解释不构成已验证预测。所查计算 API 不直接标为 AI；第三方服务用途限制需先确认。",
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://www.astrologyapi.com/developers/v1/western/western_chart_data",
+          "auth_notes": "POST json.astrologyapi.com/v1/western_chart_data，x-astrologyapi-key 令牌；文档另列 Basic Auth。未取得凭证。",
+          "licensing_notes": "官方条款 Use License 含建立相似或竞争服务的访问限制；本项目聚合用途尚无明确许可。",
+          "source_key": "astro-endpoint"
+        },
+        {
+          "mode": "sdk",
+          "status": "documented",
+          "url": "https://github.com/astrologyapi/astro-api-python-client",
+          "auth_notes": "官方 Python SDK 支持同步与异步，仍依赖 API 令牌；未安装。",
+          "licensing_notes": "公开代码不替代托管服务许可，独立 SDK 许可证与服务输出再利用范围未确认。",
+          "source_key": "astro-sdk"
+        }
+      ],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "astro-index",
+        "context_notes": "只核实官方列示，未安装或登录体验。"
+      },
+      "additional_source_keys": [
+        "astro-endpoint",
+        "astro-sdk",
+        "astro-sdkref",
+        "astro-terms"
+      ],
+      "field_sources": {
+        "pricing_notes": "astro-terms",
+        "personal_data_notes": "astro-endpoint",
+        "wellbeing_notes": "astro-terms"
+      },
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://www.astrologyapi.com/developers/v1/western/western_chart_data",
+          "commercial_permission": "restricted",
+          "permission_source_key": "astro-terms",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "记录官方明示用途限制，未认定已获竞争性聚合授权；未登录、购费、申请密钥或调用。"
+        },
+        {
+          "mode": "sdk",
+          "url": "https://github.com/astrologyapi/astro-api-python-client",
+          "commercial_permission": "restricted",
+          "permission_source_key": "astro-terms",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "记录官方明示用途限制，未认定已获竞争性聚合授权；未登录、购费、申请密钥或调用。"
+        }
+      ]
+    },
+    {
+      "url": "https://tonalama.app/",
+      "name": "Tonalama · Tu Códice 260",
+      "kind": "web_tool",
+      "summary": "按声明的相关方案计算纳瓦历法结果，再提供独立的当代符号解释。",
+      "source_key": "tonalama",
+      "update_mode": "snapshot",
+      "verification_status": "official_page_checked",
+      "ai_status": "vendor_claimed",
+      "traditions": [
+        "nahua"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "声明以 Caso 方案、JDN 2276828 锚点及儒略历年度边界计算；正确性尚未独立复算。",
+          "source_key": "tonalama-method"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "列示出生阅读、当日指引和当前周期阅读。",
+          "source_key": "tonalama"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "Amoxtli 对预计算结果作当代解释，厂商称不把出生日期或身份发送给解释层；并非古抄本翻译。",
+          "source_key": "tonalama-method"
+        },
+        {
+          "slug": "compatibility",
+          "details": "列示两人 tonal 的符号对话；官方明确不评分关系或判定是否合适。",
+          "source_key": "tonalama"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "公开相关方案、历史参考与当代解释的边界，不自称唯一学术方案。",
+          "source_key": "tonalama-method"
+        }
+      ],
+      "languages": [
+        "es",
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web",
+        "PWA"
+      ],
+      "pricing_notes": "官方称完整 códice 可免费且无账户打开；Amoxtli 15 天免费，之后从 MXN75/月起，未触发试用。",
+      "personal_data_notes": "官网称计算在浏览器本地进行；方法页称解释层仅接收计算结果，未以网络流量验证。",
+      "wellbeing_notes": "保留具体 Nahua/Mexica 相关方案；当代反思不等同古代仪式复原、人格诊断或宗教权威。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "tonalama",
+        "context_notes": "只核实官方列示，未安装或登录体验。"
+      },
+      "additional_source_keys": [
+        "tonalama-method"
+      ],
+      "field_sources": {
+        "personal_data_notes": "tonalama-method",
+        "wellbeing_notes": "tonalama-method"
+      }
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=org.poca.metztli",
+      "name": "Metztli — Lunar+Aztec Calendar",
+      "kind": "consumer_app",
+      "summary": "结合 Tonalpohualli、Xiuhpohualli、月相和设备日历的 Android 应用。",
+      "source_key": "metztli",
+      "update_mode": "snapshot",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "traditions": [
+        "nahua"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "列示 260 日、365 日、年载者与 52 年周期；声明 1521-08-13 为 1 Coatl 的锚点，未核算。",
+          "source_key": "metztli"
+        },
+        {
+          "slug": "reminders",
+          "details": "列示设备日历、Google Calendar 同步、ICS 订阅及导入导出。",
+          "source_key": "metztli"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "日符号图像声称参考 Nahua 与 Mixtec 来源；具体图像来源和授权未查证。",
+          "source_key": "metztli"
+        }
+      ],
+      "languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "商店可下载安装，具体 IAP 和其他费用未核实；开发者称无广告。",
+      "personal_data_notes": "需要读写设备日历以实现所述功能；开发者声称不跟踪、不分析、不收集数据，未核验。",
+      "wellbeing_notes": "历法与月相界面不是历史相关方案正确性、社群认可或实践效果的证明。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "metztli",
+        "context_notes": "只核实官方列示，未安装或登录体验。"
+      }
+    },
+    {
+      "url": "https://tonalpohualli.org/",
+      "name": "Calculadora de Tonalli — Sagrado Trece",
+      "kind": "web_tool",
+      "summary": "按公开说明的 Sagrado Trece 方法进行纳瓦日符号与公历日期双向换算。",
+      "source_key": "tonalli",
+      "update_mode": "snapshot",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "traditions": [
+        "nahua"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "可输入日期计算 Tonalli，也可按符号、数字及年份区间查日期；本轮未提交计算。",
+          "source_key": "tonalli"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "声明依据 Frank Díaz 附录五，原表覆盖 1922–2077，范围外采用周期外推。",
+          "source_key": "tonalli"
+        }
+      ],
+      "languages": [
+        "es",
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "具体价格本轮未核实。",
+      "personal_data_notes": "界面输入日期和搜索年份区间；实际数据传输和保留未核实。",
+      "wellbeing_notes": "这是运营者选择的具体实现，不能代表全部纳瓦传统，也未与其他相关方案做结果一致性测试。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "tonalli",
+        "context_notes": "只核实官方列示，未安装或登录体验。"
+      },
+      "additional_source_keys": [
+        "tonalli-about"
+      ]
+    },
+    {
+      "url": "https://www.teksage.app/",
+      "name": "Teksage（候选）",
+      "kind": "consumer_app",
+      "summary": "搜索发现语音 Jyotish 应用线索，当前主页正文无法读取。",
+      "source_key": "teksage",
+      "update_mode": "snapshot",
+      "verification_status": "candidate",
+      "ai_status": "unknown",
+      "traditions": [
+        "hindu"
+      ],
+      "features": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "未核实。",
+      "personal_data_notes": "未核实。",
+      "wellbeing_notes": "AI、语音与支持语言只有搜索宣传线索；本轮未升格为已核实功能。",
+      "integrations": [],
+      "product": {
+        "availability": "unverified",
+        "source_key": "teksage",
+        "context_notes": "web 空正文，HTTP 200 仅标题；候选不进入应用导出。"
+      }
+    },
+    {
+      "url": "https://anqay.com/",
+      "name": "Anqay（候选）",
+      "kind": "consumer_app",
+      "summary": "发现安第斯主题冥想产品线索，官网当前仅可读标题。",
+      "source_key": "anqay",
+      "update_mode": "snapshot",
+      "verification_status": "candidate",
+      "ai_status": "unknown",
+      "traditions": [
+        "andean"
+      ],
+      "features": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "旧公开介绍称试点免费，不作为当前价格。",
+      "personal_data_notes": "未核实。",
+      "wellbeing_notes": "安第斯灵感定位不证明 Quechua/Aymara 支持、传统社群授权或疗愈效果。",
+      "integrations": [],
+      "product": {
+        "availability": "unverified",
+        "source_key": "anqay",
+        "context_notes": "官网只有标题与图像；公开介绍帖只作发现线索，不进入应用导出。"
+      },
+      "additional_source_keys": [
+        "anqay-discovery"
+      ]
+    },
+    {
+      "url": "https://plumvillage.app/",
+      "update_mode": "patch",
+      "source_key": "plum",
+      "summary": "官网继续列示一行禅师及僧团提供的引导冥想、深度放松与情绪照护练习。",
+      "verification_status": "official_page_checked",
+      "product": {
+        "key": "product-3029b4b097a94357bc0d",
+        "availability": "vendor_listed",
+        "source_key": "plum",
+        "context_notes": "仅复核公开官方说明；web 失败时用直接 HTTP 200 核实。未登录或付费。"
+      },
+      "pricing_notes": "官方说明应用及内容免费，由捐款等支持。"
+    },
+    {
+      "url": "https://ifa256.com/",
+      "update_mode": "patch",
+      "source_key": "ifa256",
+      "summary": "官网列示 256 Odù 的音频叙事、文本、文化教学和 Yorùbá 传统歌诵；完整性未独立核验。",
+      "verification_status": "official_page_checked",
+      "product": {
+        "key": "product-5dab0999d8996ad4bb0b",
+        "availability": "vendor_listed",
+        "source_key": "ifa256",
+        "context_notes": "仅复核公开官方说明；web 失败时用直接 HTTP 200 核实。未登录或付费。"
+      }
+    },
+    {
+      "url": "https://eloraculodeifa.com/en/",
+      "update_mode": "patch",
+      "source_key": "ifa-oracle",
+      "summary": "官网继续列示西英双语 256 Odù 学习、最多三符号同屏、保存与分享咨询，面向传统学习者与实践者。",
+      "verification_status": "official_page_checked",
+      "product": {
+        "key": "product-ec64e3c951a23daea896",
+        "availability": "vendor_listed",
+        "source_key": "ifa-oracle",
+        "context_notes": "仅复核公开官方说明；web 失败时用直接 HTTP 200 核实。未登录或付费。"
+      },
+      "pricing_notes": "首页列示三天试用、年付 €36（未含税）；未开通或付款。"
+    }
+  ],
+  "entities": [
+    {
+      "slug": "pele",
+      "name_zh": "佩蕾",
+      "native_name": "Pele",
+      "aliases": [
+        "Pelehonuamea",
+        "Peleʻaihonua"
+      ],
+      "entity_type": "deity",
+      "summary": "NPS 文化文章将 Pele 描述为与夏威夷火山、熔岩和土地生成有关的神圣存在。",
+      "context_notes": "对部分 Puna 和 Kaʻū 家庭有 ʻaumakua 亲属语境；不同口传 moʻolelo 版本可能显著不同，不泛化为全部太平洋文化的同一神祇。",
+      "source_key": "pele",
+      "verification_status": "source_checked",
+      "traditions": [
+        "hawaiian"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "white-tara",
+      "name_zh": "白度母",
+      "native_name": "White Tārā",
+      "aliases": [
+        "White Tara"
+      ],
+      "entity_type": "bodhisattva",
+      "summary": "芬兰国家博物馆介绍蒙古绿与白度母泥塑，白度母是度母的白色显现，置于藏传佛教观修语境。",
+      "context_notes": "度母总体菩萨分类另据 UMMA 已读资料；馆方亦使用 meditation deity 表述。此处不作创世神或医学疗效断言，不将白与绿两种显现简单合并。",
+      "source_key": "white-tara",
+      "verification_status": "source_checked",
+      "traditions": [
+        "tibetan-buddhism"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "inanna-ishtar",
+      "name_zh": "伊南娜／伊什塔尔",
+      "native_name": "Inanna / Ishtar",
+      "aliases": [
+        "Inanna",
+        "Ishtar"
+      ],
+      "entity_type": "deity",
+      "summary": "Met 馆藏 86.11.286a 泥板保存伊南娜为城市和神庙毁坏而作的哀歌，展示相关文学传统的延续。",
+      "context_notes": "所查泥板约前二至一世纪，苏美尔语文本附阿卡德译文；本轮增加具体文献语境，旧来源与介绍保留在历史观察中，不推定现代疗愈或预测功能。",
+      "source_key": "inanna-tablet",
+      "verification_status": "source_checked",
+      "traditions": [
+        "mesopotamia"
+      ],
+      "site_urls": []
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 50,
+      "outcome": "found",
+      "notes": "已打开 Met 泥板记录，重定向到 321910；补充已有 Inanna/Ishtar 的文学证据，未重复新建身份。"
+    },
+    {
+      "query_id": 65,
+      "outcome": "found",
+      "notes": "原搜索混入玛雅应用；补充西语查询后核实 Tonalama、Metztli 和 Tonalli Calculator，按 Nahua 记录。"
+    },
+    {
+      "query_id": 9,
+      "outcome": "found",
+      "notes": "核实 omikujiAI 日本商店；实体签文的拍照摘要与日记，不据名称推断神社背书。"
+    },
+    {
+      "query_id": 36,
+      "outcome": "no_verified_result",
+      "notes": "搜索结果缺少可核实的 Perun 机构原文；补充俄英搜索仍不充分，不新增神祇。"
+    },
+    {
+      "query_id": 54,
+      "outcome": "no_verified_result",
+      "notes": "发现博物馆与 Adinkra 线索，但指定藏品访问 404/520/超时；不把 Nyame 名称与符号关系作已核实实体。"
+    },
+    {
+      "query_id": 74,
+      "outcome": "found",
+      "notes": "补充 NPS 搜索并打开 Pele 文化文章，保留地方亲属和口传版本差异。"
+    },
+    {
+      "query_id": 16,
+      "outcome": "found",
+      "notes": "读芬兰国家博物馆及 UMMA 度母资料，新增白度母，保留既有绿度母身份。"
+    },
+    {
+      "query_id": 19,
+      "outcome": "found",
+      "notes": "核实 Vidhata 官方介绍；Teksage 主页只有标题，降为候选，未将宣传升级为功能验证。"
+    },
+    {
+      "query_id": 26,
+      "outcome": "found",
+      "notes": "核实 AstrologyAPI 请求文档、官方 SDK 及用途限制，未申请凭证或调用。"
+    },
+    {
+      "query_id": 78,
+      "outcome": "no_verified_result",
+      "notes": "已有 Bilgisam 二手 API 目录未获得新增官方接口证据；发现并核实 CoffeeTells 消费应用，不当作咖啡 API。"
+    },
+    {
+      "query_id": 44,
+      "outcome": "found",
+      "notes": "读 Nef Rifai 机构关于 dhikr 的实践说明；实践不强行录为神祇，暂存在来源与研究说明。"
+    },
+    {
+      "query_id": 67,
+      "outcome": "no_verified_result",
+      "notes": "结果多为线下活动、文档与同名生态社群；补查 Anqay 仍只能取得标题，作为安第斯主题候选，不增加已核实文化覆盖。"
+    },
+    {
+      "query": "Tonalpohualli app calendario mexica oficial aplicación",
+      "tradition": "nahua",
+      "language": "es",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "找到并打开 Tonalama、Metztli、Tonalli Calculator；核实各自公开方法说明。"
+    },
+    {
+      "query": "Pachamama aplicación quechua bienestar espiritual oficial",
+      "tradition": "andean",
+      "language": "es",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "发现 Anqay 产品介绍线索，官网仅标题；同名 PachaMama 线下社群不作为安第斯数字产品。"
+    },
+    {
+      "query": "Nyame god site.metmuseum.org",
+      "tradition": "akan",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "未取得可靠直接神祇说明；后续查符号馆藏访问失败。"
+    },
+    {
+      "query": "Перун музей официальный",
+      "tradition": "slavic",
+      "language": "ru",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "结果含不相关博物馆，未核实 Perun。"
+    },
+    {
+      "query": "Pele Hawaiian volcano deity",
+      "tradition": "hawaiian",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "限制 nps.gov 查找，实际打开 Pele 文章；没有复制口传故事全文。"
+    },
+    {
+      "query": "Gye Nyame Adinkra museum",
+      "tradition": "akan",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限制 Smithsonian、Met、British Museum 搜索，发现线索但打开指定来源失败；不新增已核实实体。"
+    },
+    {
+      "query": "Perun Slavic god museum",
+      "tradition": "slavic",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定机构域名的补充查询未形成可靠结果。"
+    },
+    {
+      "query": "Перун бог site:gmir.ru",
+      "tradition": "slavic",
+      "language": "ru",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "指定宗教史博物馆域名结果以不相关资料为主，本轮保留缺口。"
+    }
+  ],
+  "insights": [
+    {
+      "title": "实体签文进入数字日记后需要可反查的原始依据",
+      "hypothesis": "待验证假设：用户拍摄自己取得的御神签后，在摘要与原件之间保留明确对应，并允许编辑日记信息，可能更有利于复查和回顾。omikujiAI 已列示照片、AI 摘要、编辑与保存流程，未证明其准确性或留存价值。",
+      "validation_needed": "在许可允许的小样本中核查竖排、异体字、模糊图像及不同语言摘要的误读；验证用户能否区分原签、AI 摘要与自己的备注，以及是否需要后续文字。先核实签文版权、输入图片处理与删除机制。",
+      "evidence_urls": [
+        "https://apps.apple.com/jp/app/omikujiai-%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98ai-%E6%92%AE%E5%BD%B1-ai%E8%A6%81%E7%B4%84-%E4%BF%9D%E5%AD%98/id6756251016"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "sites": [
+    {
+      "url": "https://astro.com/",
+      "name": "Astrodienst / astro.com",
+      "kind": "web_tool",
+      "summary": "西方占星图表和报告网站。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "",
+      "languages": [
+        "en",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "ru",
+        "zh",
+        "ja"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "source_key": "existing-source-21",
+      "traditions": [
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "",
+          "source_key": "existing-source-21"
+        },
+        {
+          "slug": "compatibility",
+          "details": "",
+          "source_key": "existing-source-21"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "",
+          "source_key": "existing-source-21"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-4d76867027321ec2c00c",
+        "name": "Astrodienst / astro.com",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-21"
+      },
+      "field_sources": {
+        "summary": "existing-source-21",
+        "ai_status": "existing-source-21",
+        "verification_status": "existing-source-21",
+        "languages": "existing-source-21",
+        "countries": "existing-source-21",
+        "platforms": "existing-source-21",
+        "pricing_notes": "existing-source-21",
+        "personal_data_notes": "existing-source-21",
+        "wellbeing_notes": "existing-source-21"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-21",
+      "url": "https://www.astro.com/",
+      "title": "Astrodienst / astro.com 官网",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "网站提供星盘、关系合盘、每日内容与星历入口，并列出多种语言。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

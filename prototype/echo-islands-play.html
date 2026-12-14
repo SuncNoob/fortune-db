@@ -1,0 +1,338 @@
+<div id="echo-islands-play" class="echo-game" aria-label="回声群岛互动体验">
+  <header class="echo-topbar">
+    <div class="echo-brand"><span aria-hidden="true">✦</span> 回声群岛 <span class="echo-prototype">玩法试游</span></div>
+    <button class="echo-soft cursor-interaction" data-action="sound" type="button" aria-pressed="false">音效关闭</button>
+  </header>
+  <div class="echo-hud"><span data-part="chapter">选一座岛，故事就开始了</span><span data-part="collection">口袋里还没有星种</span></div>
+  <main class="echo-stage">
+    <div class="echo-world" data-world="storm" data-effect="none" role="region" aria-label="可触摸星门和旅伴的冒险场景">
+      <div class="echo-stars" aria-hidden="true">✧ <span>·</span> ✦ <span>·</span> ✧</div>
+      <div class="echo-moon" aria-hidden="true"></div>
+      <div class="echo-cloud echo-cloud-a" aria-hidden="true"></div><div class="echo-cloud echo-cloud-b" aria-hidden="true"></div>
+      <div class="echo-island echo-island-back" aria-hidden="true"><div class="echo-tree"></div></div>
+      <div class="echo-island echo-island-front"><button type="button" class="echo-door cursor-interaction" data-action="touch-door" aria-label="走进星门"><span aria-hidden="true">✧</span></button><div class="echo-tree echo-tree-small" aria-hidden="true"></div></div>
+      <div class="echo-bridge" aria-hidden="true"></div>
+      <div class="echo-shelter" aria-hidden="true"><span>⌂</span></div>
+      <div class="echo-shared-light" aria-hidden="true">✦<span>✦</span></div>
+      <button type="button" class="echo-familiar cursor-interaction" data-action="familiar" aria-label="找旅伴说句话"><span aria-hidden="true" class="echo-familiar-face">◕</span><span aria-hidden="true">✦</span></button>
+      <div class="echo-ground-caption" data-part="scene-caption">风把三座小岛吹到了你面前。</div>
+      <div class="echo-new-seed" aria-hidden="true">✦</div>
+      <div class="echo-garden" data-part="garden" aria-hidden="true"></div>
+    </div>
+    <section class="echo-console" aria-label="旅程操作">
+      <div class="echo-step-line"><span data-part="step">启程</span><div class="echo-step-dots" data-part="step-dots" aria-hidden="true"></div></div>
+      <h2 data-part="heading">你想先去哪儿？</h2>
+      <p class="echo-one-line" data-part="prompt">选一座岛，跟着一点好奇心走。</p>
+      <div data-part="actions" class="echo-actions">
+        <button type="button" class="echo-world-choice cursor-interaction" data-action="world" data-value="storm"><span aria-hidden="true">ϟ</span><span>雷声小径<small>听回声 · 接星火</small></span><span aria-hidden="true">↗</span></button>
+        <button type="button" class="echo-world-choice cursor-interaction" data-action="world" data-value="lake"><span aria-hidden="true">≈</span><span>镜湖夜航<small>寻一束光 · 留一条路</small></span><span aria-hidden="true">↗</span></button>
+        <button type="button" class="echo-world-choice cursor-interaction" data-action="world" data-value="garden"><span aria-hidden="true">✿</span><span>星牌温室<small>翻开符号 · 种一个念头</small></span><span aria-hidden="true">↗</span></button>
+      </div>
+      <p class="echo-feedback" data-part="feedback" aria-live="polite"></p>
+      <div class="echo-narrative" data-part="narrative" hidden></div>
+      <div class="echo-secondary-actions" data-part="secondary"></div>
+    </section>
+  </main>
+  <footer class="echo-bottom"><span data-part="bottom">一次选择，一点新变化。</span><button type="button" class="echo-text-button cursor-interaction" data-action="map">回到群岛</button></footer>
+</div>
+<style>
+#echo-islands-play {
+  --eg-bg:light-dark(#f9f5eb,#111f26); --eg-panel:light-dark(#fffdf7,#1a2b32); --eg-ink:light-dark(#253d3e,#eef5ef);
+  --eg-muted:light-dark(#647477,#b5c6c7); --eg-line:light-dark(#dfdfd1,#3b5054); --eg-primary:light-dark(#22534e,#c7e6db);
+  --eg-on-primary:light-dark(#fffdf3,#13382e); --eg-gold:light-dark(#b18134,#e5c782); --eg-soft:light-dark(#eeeede,#2e4244);
+  font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif; color:var(--eg-ink); background:var(--eg-bg);
+  border:1px solid var(--eg-line); border-radius:22px; overflow:hidden; width:100%; box-sizing:border-box;
+}
+#echo-islands-play * {box-sizing:border-box}
+#echo-islands-play button {font:inherit;color:inherit;touch-action:manipulation}
+#echo-islands-play .echo-topbar {display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 24px 14px;padding-right:110px;flex-wrap:wrap}
+#echo-islands-play .echo-brand {font-size:20px;font-weight:600;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#echo-islands-play .echo-brand>span:first-child {color:var(--eg-gold)}
+#echo-islands-play .echo-prototype {font-size:11px;font-weight:400;color:var(--eg-muted);border:1px solid var(--eg-line);border-radius:20px;padding:3px 8px}
+#echo-islands-play .echo-soft {background:transparent;border:1px solid var(--eg-line);border-radius:20px;font-size:12px;padding:8px 13px;min-height:36px}
+#echo-islands-play .echo-hud {display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--eg-muted);padding:0 24px 18px}
+#echo-islands-play .echo-stage {display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:0;border-block:1px solid var(--eg-line)}
+#echo-islands-play .echo-world {position:relative;min-height:430px;overflow:hidden;isolation:isolate;background:linear-gradient(165deg,light-dark(#d8e5db,#1d3843),light-dark(#e9eee1,#284b48) 55%,light-dark(#d3e0cc,#28413a));--island-top:light-dark(#82ac8b,#557d66);--island-rock:light-dark(#657e75,#314d48)}
+#echo-islands-play .echo-world[data-world="lake"] {background:linear-gradient(155deg,light-dark(#dfe4ee,#263342),light-dark(#ece6ee,#434359) 60%,light-dark(#d8dbe3,#30424a));--island-top:light-dark(#a2a9bc,#696d88);--island-rock:light-dark(#7d8096,#41495f)}
+#echo-islands-play .echo-world[data-world="garden"] {background:linear-gradient(155deg,light-dark(#e9e2c9,#403a2c),light-dark(#ecebcf,#454b34) 55%,light-dark(#d8dfbd,#364536));--island-top:light-dark(#a4b17b,#829766);--island-rock:light-dark(#8d9671,#455742)}
+#echo-islands-play .echo-stars {position:absolute;inset:34px 22px auto;display:flex;justify-content:space-around;gap:17px;color:light-dark(#799696,#9abec1);font-size:20px}
+#echo-islands-play .echo-stars span {opacity:.55}
+#echo-islands-play .echo-moon {position:absolute;right:48px;top:68px;width:43px;height:43px;border-radius:50%;background:light-dark(#fdf8df,#e2d6a3);box-shadow:0 0 35px light-dark(#fff8e9,#d7c77a30)}
+#echo-islands-play .echo-cloud {position:absolute;width:115px;height:22px;border-radius:70%;background:light-dark(#f7faf199,#97b0b226)}
+#echo-islands-play .echo-cloud-a {top:105px;left:19px;transform:rotate(-7deg)}
+#echo-islands-play .echo-cloud-b {top:155px;right:-18px;transform:rotate(4deg)}
+#echo-islands-play .echo-island {position:absolute;border-radius:52% 43% 15% 15%;background:var(--island-top);box-shadow:inset 0 -19px 0 var(--island-rock);transform:rotate(-4deg)}
+#echo-islands-play .echo-island-back {top:158px;right:25px;width:132px;height:66px;opacity:.65}
+#echo-islands-play .echo-island-front {top:255px;left:17%;width:205px;max-width:65%;height:92px;transition:transform .45s ease}
+#echo-islands-play .echo-door {position:absolute;left:38%;top:-89px;width:63px;height:106px;border-radius:45px 45px 0 0;border:8px solid light-dark(#d4ccab,#817c65);background:linear-gradient(0deg,light-dark(#92c7be,#60a599),light-dark(#e2efce,#ccdfb3));display:grid;place-items:center;color:light-dark(#eaffcf,#effada);font-size:26px;box-shadow:0 0 29px light-dark(#c3e4ae77,#c3e4ae33);transition:box-shadow .35s,filter .35s}
+#echo-islands-play .echo-tree {position:absolute;left:22px;top:-33px;width:34px;height:43px;border-radius:50% 50% 42% 38%;background:light-dark(#567e60,#69846e);box-shadow:0 9px 0 -12px light-dark(#48534d,#abc5ae)}
+#echo-islands-play .echo-tree:after {content:"";position:absolute;left:15px;top:28px;width:4px;height:26px;background:light-dark(#69715e,#7f8b73)}
+#echo-islands-play .echo-tree-small {left:auto;right:18px;top:-34px;transform:scale(.8)}
+#echo-islands-play .echo-familiar {position:absolute;left:11%;top:217px;width:45px;height:53px;padding:0;border:0;background:light-dark(#fff5d8,#e6d6b1);border-radius:40% 40% 36% 36%;color:#364940;display:flex;justify-content:center;align-items:center;font-size:27px;transform:rotate(-10deg);transition:transform .5s ease}
+#echo-islands-play .echo-familiar:before,#echo-islands-play .echo-familiar:after {content:"";position:absolute;top:-9px;width:15px;height:21px;background:inherit;border-radius:9px 9px 0 0}
+#echo-islands-play .echo-familiar:before {left:3px;transform:rotate(-22deg)}
+#echo-islands-play .echo-familiar:after {right:3px;transform:rotate(22deg)}
+#echo-islands-play .echo-familiar span {position:absolute;right:-12px;top:10px;font-size:14px;color:var(--eg-gold)}
+#echo-islands-play .echo-familiar span.echo-familiar-face {position:static;color:#364940;font-size:27px}
+#echo-islands-play .echo-ground-caption {position:absolute;bottom:26px;inset-inline:25px;text-align:center;color:light-dark(#3a615c,#d6e6db);font-size:13px}
+#echo-islands-play .echo-bridge {position:absolute;left:54%;top:235px;width:35%;height:18px;border-top:7px dashed light-dark(#fff1b0,#e7cd8e);transform:rotate(-27deg) scaleX(0);transform-origin:left;transition:transform .7s ease;opacity:0}
+#echo-islands-play .echo-world[data-effect="forward"] .echo-bridge {transform:rotate(-27deg) scaleX(1);opacity:1}
+#echo-islands-play .echo-shared-light {position:absolute;left:48%;top:198px;color:light-dark(#bc8730,#f5d887);font-size:26px;opacity:0;transform:translateY(15px);transition:transform .65s,opacity .5s}
+#echo-islands-play .echo-shared-light span {position:absolute;left:63px;top:-35px;font-size:20px}
+#echo-islands-play .echo-world[data-effect="share"] .echo-shared-light {opacity:1;transform:translateY(0)}
+#echo-islands-play .echo-shelter {position:absolute;left:16%;top:205px;font-size:75px;line-height:1;color:light-dark(#fff0bb,#e6ce9c);opacity:0;transform:scale(.3);transition:transform .6s,opacity .45s}
+#echo-islands-play .echo-world[data-effect="rest"] .echo-shelter {opacity:1;transform:scale(1)}
+#echo-islands-play .echo-world[data-effect="rest"] .echo-familiar {transform:translate(17px,13px) rotate(0)}
+#echo-islands-play .echo-world.is-lit .echo-door {box-shadow:0 0 42px light-dark(#d9eeaabb,#d9eeaa77);filter:brightness(1.15)}
+#echo-islands-play .echo-new-seed {position:absolute;left:55%;top:175px;font-size:39px;color:light-dark(#bb8d33,#f5dfa0);opacity:0;transform:scale(.2);transition:transform .6s,opacity .4s}
+#echo-islands-play .echo-world.has-seed .echo-new-seed {opacity:1;transform:scale(1)}
+#echo-islands-play .echo-garden {position:absolute;left:14px;right:14px;bottom:55px;display:flex;justify-content:center;gap:15px;flex-wrap:wrap;max-height:68px;overflow:hidden}
+#echo-islands-play .echo-garden span {color:light-dark(#32664d,#c1e0ac);font-size:26px}
+#echo-islands-play .echo-console {background:var(--eg-panel);padding:27px 27px 22px;min-width:0;display:flex;flex-direction:column;justify-content:flex-start}
+#echo-islands-play .echo-step-line {display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--eg-muted);font-size:11px;margin-bottom:21px}
+#echo-islands-play .echo-step-dots {display:flex;gap:5px}
+#echo-islands-play .echo-step-dots i {display:block;width:5px;height:5px;border-radius:50%;background:var(--eg-line)}
+#echo-islands-play .echo-step-dots i.on {background:var(--eg-gold)}
+#echo-islands-play h2 {font-size:24px;line-height:1.4;margin:0 0 10px;font-weight:500;letter-spacing:.025em}
+#echo-islands-play .echo-one-line {font-size:14px;line-height:1.65;margin:0 0 21px;color:var(--eg-muted);min-height:22px}
+#echo-islands-play .echo-actions {display:flex;flex-direction:column;gap:10px}
+#echo-islands-play .echo-world-choice {display:flex;width:100%;align-items:center;text-align:left;gap:14px;padding:14px 15px;border:1px solid var(--eg-line);background:var(--eg-bg);border-radius:12px;min-height:68px;transition:transform .18s,background .2s}
+#echo-islands-play .echo-world-choice:hover {transform:translateX(3px);background:var(--eg-soft)}
+#echo-islands-play .echo-world-choice>span:first-child {font-size:23px;color:var(--eg-gold);width:22px;text-align:center;flex:none}
+#echo-islands-play .echo-world-choice>span:nth-child(2) {flex:1;font-size:14px}
+#echo-islands-play .echo-world-choice small {font-size:11px;display:block;color:var(--eg-muted);margin-top:5px}
+#echo-islands-play .echo-primary {background:var(--eg-primary);color:var(--eg-on-primary);border:0;border-radius:11px;padding:13px 17px;min-height:44px;width:100%;font-size:14px}
+#echo-islands-play .echo-primary:disabled {opacity:.45}
+#echo-islands-play .echo-chimes {display:flex;gap:10px;margin:11px 0 6px}
+#echo-islands-play .echo-chime {flex:1;min-width:0;min-height:95px;border-radius:45% 45% 25% 25%;border:1px solid var(--eg-line);background:var(--eg-bg);color:var(--eg-muted);position:relative;transition:transform .16s,background .16s,color .16s}
+#echo-islands-play .echo-chime span {display:block;font-size:28px;line-height:1.4}
+#echo-islands-play .echo-chime small {font-size:11px}
+#echo-islands-play .echo-chime.is-ringing {background:var(--eg-primary);color:var(--eg-on-primary);transform:translateY(-6px)}
+#echo-islands-play .echo-chime:disabled {opacity:.7}
+#echo-islands-play .echo-rhythm {display:flex;justify-content:center;gap:7px;margin:5px 0 8px}
+#echo-islands-play .echo-rhythm span {width:13px;height:13px;border-radius:50%;background:var(--eg-line);transition:background .2s,transform .2s}
+#echo-islands-play .echo-rhythm span.filled {background:var(--eg-gold);transform:scale(1.05)}
+#echo-islands-play .echo-deck {display:flex;gap:9px;margin-block:12px 16px}
+#echo-islands-play .echo-card {flex:1;min-width:0;border:1px solid var(--eg-line);border-radius:12px;min-height:132px;background:var(--eg-bg);display:grid;place-content:center;gap:9px;transition:transform .35s,background .35s}
+#echo-islands-play .echo-card span {font-size:32px;color:var(--eg-gold)}
+#echo-islands-play .echo-card small {font-size:11px}
+#echo-islands-play .echo-card:hover {transform:translateY(-6px) rotate(-3deg)}
+#echo-islands-play .echo-card[aria-pressed="true"] {background:var(--eg-primary);color:var(--eg-on-primary);transform:translateY(-8px)}
+#echo-islands-play .echo-card[aria-pressed="true"] span {color:var(--eg-on-primary)}
+#echo-islands-play .echo-response {text-align:left;min-height:49px;padding:13px 14px;border:1px solid var(--eg-line);border-radius:10px;background:var(--eg-bg);display:flex;justify-content:space-between;gap:8px;font-size:14px}
+#echo-islands-play .echo-response:hover {background:var(--eg-soft)}
+#echo-islands-play .echo-feedback {font-size:12px;line-height:1.6;color:var(--eg-gold);min-height:19px;margin:15px 0 5px}
+#echo-islands-play .echo-narrative {border-left:2px solid var(--eg-gold);padding-left:13px;font-size:13px;line-height:1.85;color:var(--eg-ink);margin-top:10px}
+#echo-islands-play .echo-narrative p {margin:0 0 10px}
+#echo-islands-play .echo-narrative a {color:var(--eg-primary)}
+#echo-islands-play .echo-secondary-actions {display:flex;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:16px}
+#echo-islands-play .echo-text-button {border:0;background:transparent;padding:8px 0;min-height:32px;color:var(--eg-muted);font-size:12px;text-decoration:underline;text-underline-offset:4px}
+#echo-islands-play .echo-bottom {padding:14px 24px;display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:11px;color:var(--eg-muted);flex-wrap:wrap}
+#echo-islands-play .echo-collection-card {padding:18px 15px;background:var(--eg-bg);border:1px solid var(--eg-line);border-radius:13px;text-align:center}
+#echo-islands-play .echo-collection-card>span {font-size:35px;color:var(--eg-gold);display:block;margin-bottom:10px}
+#echo-islands-play .echo-collection-card strong {font-size:15px;font-weight:500;display:block}
+#echo-islands-play .echo-collection-card small {display:block;font-size:11px;color:var(--eg-muted);margin-top:8px}
+@media(max-width:620px) {
+  #echo-islands-play .echo-stage {grid-template-columns:1fr}
+  #echo-islands-play .echo-world {min-height:275px}
+  #echo-islands-play .echo-island-front {top:158px;left:34%;width:175px;height:72px}
+  #echo-islands-play .echo-island-back {top:103px;right:17px;width:105px;height:54px}
+  #echo-islands-play .echo-door {width:47px;height:79px;top:-66px;border-width:6px}
+  #echo-islands-play .echo-familiar {top:138px;left:19%;width:44px;height:48px;font-size:23px}
+  #echo-islands-play .echo-stars {top:20px;font-size:17px}
+  #echo-islands-play .echo-moon {top:36px;right:49px;width:33px;height:33px}
+  #echo-islands-play .echo-cloud-a {top:69px}
+  #echo-islands-play .echo-cloud-b {top:125px}
+  #echo-islands-play .echo-ground-caption {bottom:14px;font-size:12px}
+  #echo-islands-play .echo-console {padding:24px 22px 20px}
+  #echo-islands-play .echo-bridge {top:146px;left:58%;width:24%}
+  #echo-islands-play .echo-shared-light {top:109px;left:49%}
+  #echo-islands-play .echo-shelter {top:124px;left:23%;font-size:56px}
+  #echo-islands-play .echo-new-seed {top:91px;left:54%;font-size:30px}
+  #echo-islands-play .echo-garden {bottom:40px}
+  #echo-islands-play .echo-topbar {padding-left:20px;padding-right:100px;gap:12px}
+  #echo-islands-play .echo-hud {padding-inline:20px}
+  #echo-islands-play h2 {font-size:22px}
+}
+@media(prefers-reduced-motion:reduce) {#echo-islands-play *,#echo-islands-play *:before,#echo-islands-play *:after {transition:none!important;animation:none!important}}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('echo-islands-play');
+  if (!root) return;
+  const worlds = {
+    storm:{name:'雷声小径',caption:'风把星火藏进了三块石头。',pattern:[0,2,1,0],theme:'北欧文化线索',
+      lore:'北欧传统中的托尔与雷声、保护人间的主题相关。这段石头回声谜题是原创冒险，借用“守护”的主题，让你选择怎样面对一场风暴。',
+      source:'https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-religion/'},
+    lake:{name:'镜湖夜航',caption:'三圈涟漪，记着湖的回声。',pattern:[2,1,0,1],theme:'原创东方意象',
+      lore:'这座镜湖是原创故事场景。水面会映出你刚才的选择；你可以带着这段小故事，去探索自己感兴趣的文化与象征。'},
+    garden:{name:'星牌温室',caption:'给一颗尚未发芽的念头留点位置。',pattern:[1,0,2,2],theme:'原创象征游戏',
+      lore:'灯、羽毛与镜子是这段冒险的原创符号。每个符号都打开一种看问题的角度，选择由你完成，故事也由你的回应继续生长。'}
+  };
+  const motifs = [{name:'灯',glyph:'✧',seed:'照路星种',line:'它不照亮所有路，只照亮你的下一步。'},
+    {name:'羽',glyph:'❧',seed:'轻风星种',line:'风没有催你。你可以带走，也可以放下。'},
+    {name:'镜',glyph:'◇',seed:'回望星种',line:'镜里藏着的，是你已经走过的那一点勇气。'}];
+  const answers = [{text:'点亮前方一小段路',effect:'forward',label:'向前一步',line:'你点亮了前方的小桥。先走一小步，就足够了。'},
+    {text:'给同行者留一点光',effect:'share',label:'分享一点光',line:'第二盏灯亮了。有些路，可以一起走。'},
+    {text:'搭个亭子，先歇一会',effect:'rest',label:'给自己留个停靠点',line:'亭子接住了风。停一会，也是一种选择。'}];
+  const defaults = () => ({v:1,step:0,world:'storm',motif:null,response:null,reading:0,sequencePos:0,inventory:[],feedback:''});
+  let state = defaults(), ringing = -1, listening = false, listened = false, sound = false, audio = null, timerToken = 0;
+  const design = {challenge:'轻探索',storyStyle:'点开再读'};
+  const part = name => root.querySelector('[data-part="'+name+'"]');
+  const escape = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  function restore(raw) {
+    const p = raw && raw.privateContent && raw.privateContent.echoPlay;
+    if (!p || p.v!==1 || !Number.isInteger(p.step) || p.step<0 || p.step>5 || !worlds[p.world]) return;
+    const inv=Array.isArray(p.inventory)?p.inventory.filter(x=>x && typeof x.id==='string' && worlds[x.world] && Number.isInteger(x.motif) && x.motif>=0 && x.motif<3 && Number.isInteger(x.response) && x.response>=0 && x.response<3).slice(-12):[];
+    state={...defaults(),...p,inventory:inv,motif:Number.isInteger(p.motif)&&p.motif>=0&&p.motif<3?p.motif:null,
+      response:Number.isInteger(p.response)&&p.response>=0&&p.response<3?p.response:null,
+      reading:Number.isInteger(p.reading)?Math.max(0,Math.min(3,p.reading)):0,sequencePos:0,feedback:''};
+    if (state.step>=3 && state.motif===null || state.step>=4 && state.response===null) state.step=0;
+    listened=false;listening=false;ringing=-1;timerToken++;
+  }
+  function persist() {
+    if (!window.openai || !window.openai.setWidgetState) return;
+    const info={world:worlds[state.world].name,phase:['群岛','回声谜题','符号卡','场景选择','故事','收藏'][state.step],
+      chosenSymbol:state.motif===null?null:motifs[state.motif].name,chosenResponse:state.response===null?null:answers[state.response].label,storyLayersOpened:state.reading,collected:state.inventory.length};
+    window.openai.setWidgetState({modelContent:{echoIslands:info},privateContent:{echoPlay:state}}).catch(()=>{});
+  }
+  function pattern() {return design.challenge==='小挑战'?worlds[state.world].pattern:worlds[state.world].pattern.slice(0,3)}
+  function tone(index) {
+    if(!sound) return;
+    try {
+      const AudioCtx=window.AudioContext||window.webkitAudioContext;
+      if(!AudioCtx) return;
+      if(!audio) audio=new AudioCtx();
+      if(audio.state==='suspended') audio.resume().catch(()=>{});
+      const osc=audio.createOscillator(),gain=audio.createGain();osc.type='sine';osc.frequency.value=[330,440,554][index];
+      const t=audio.currentTime;gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(.075,t+.02);gain.gain.exponentialRampToValueAtTime(.001,t+.32);
+      osc.connect(gain);gain.connect(audio.destination);osc.start(t);osc.stop(t+.34);
+    }catch(_){}
+  }
+  async function playSequence() {
+    const token=++timerToken;listening=true;listened=false;state.sequencePos=0;state.feedback='看它们亮起来，按同样的顺序轻敲。';render();
+    const wait=ms=>new Promise(r=>setTimeout(r,ms));
+    for(const index of pattern()) {
+      if(token!==timerToken) return;
+      ringing=index;tone(index);render();await wait(470);if(token!==timerToken)return;ringing=-1;render();await wait(160);
+    }
+    if(token!==timerToken)return;listening=false;listened=true;state.feedback='轮到你了。';render();
+  }
+  function ring(index) {
+    if(state.step!==1 || listening || !listened)return;
+    tone(index);ringing=index;
+    setTimeout(()=>{if(ringing===index){ringing=-1;render();}},190);
+    const seq=pattern();
+    if(index!==seq[state.sequencePos]) {state.sequencePos=0;state.feedback='风又吹了一遍。再试试，或让旅伴帮你。';render();persist();return;}
+    state.sequencePos++;
+    if(state.sequencePos===seq.length) {
+      state.step=2;state.feedback='星门亮了。你接住了它的回声。';listened=false;ringing=-1;timerToken++;persist();
+    } else state.feedback='接住了 '+state.sequencePos+' 段回声。';
+    render();
+  }
+  function enterWorld(key) {
+    timerToken++;state={...defaults(),world:key,step:1,inventory:state.inventory};listened=false;listening=false;ringing=-1;render();persist();
+  }
+  function narrative() {
+    if(state.step<3 || state.reading===0)return '';
+    const m=motifs[state.motif], a=state.response===null?null:answers[state.response];
+    const lines=state.reading===1?[m.line]:state.reading===2?[a?a.line:'旅伴把'+m.name+'交到你手里。它会记住你接下来的选择。']:[worlds[state.world].lore];
+    let html=lines.map(x=>'<p>'+escape(x)+'</p>').join('');
+    if(state.reading>=3 && worlds[state.world].source) html+='<a href="'+worlds[state.world].source+'" target="_blank" rel="noopener noreferrer">看看托尔的文化线索 ↗</a>';
+    return html;
+  }
+  function render() {
+    const active=document.activeElement&&root.contains(document.activeElement)?document.activeElement.closest('button[data-action]'):null;
+    const focusToken=active?{action:active.dataset.action,value:active.dataset.value}:null;
+    const w=worlds[state.world],m=state.motif===null?null:motifs[state.motif],a=state.response===null?null:answers[state.response];
+    root.querySelector('.echo-world').dataset.world=state.step===0?'storm':state.world;
+    root.querySelector('.echo-world').dataset.effect=a?a.effect:'none';
+    root.querySelector('.echo-world').classList.toggle('is-lit',state.step>=2);
+    root.querySelector('.echo-world').classList.toggle('has-seed',state.step===4);
+    root.querySelector('.echo-door').setAttribute('aria-label',['走进星门','听星门里的回声','翻开一张星门符号','看看星门','收下星门送来的星种','从星门去下一座岛'][state.step]);
+    const soundButton=root.querySelector('[data-action="sound"]');soundButton.textContent=sound?'音效开启':'音效关闭';soundButton.setAttribute('aria-pressed',String(sound));
+    part('chapter').textContent=state.step===0?'选一座岛，故事就开始了':w.name+' · '+w.theme;
+    part('collection').textContent=state.inventory.length?'已留下 '+state.inventory.length+' 枚星种':'口袋里还没有星种';
+    part('step').textContent=['启程','接住回声','选一个符号','让世界回应','再听一点','把故事种下'][state.step];
+    part('step-dots').innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(state.step>i?'on':'')+'"></i>').join('');
+    part('garden').innerHTML=state.step===5?state.inventory.map(x=>'<span>'+motifs[x.motif].glyph+'</span>').join(''):'';
+    const captions=['风把三座小岛吹到了你面前。',w.caption,'门后，三个符号正等着你。',m?m.line:'',a?a.line:'','故事在这里，长成了一点新光。'];
+    part('scene-caption').textContent=captions[state.step];
+    const headings=['你想先去哪儿？','把这段回声接回来','挑一个想带走的符号','这一刻，你想怎么做？','世界记住了你的选择','你的小岛，多了一点光'];
+    const prompts=['选一座岛，跟着一点好奇心走。','先看，再按相同顺序轻敲。','凭好奇心选一张，让它翻过来。','选一个动作，看看小岛会怎么变。','故事停在这里，也可以再听一点。','换一座岛，试试另一种回应。'];
+    part('heading').textContent=headings[state.step];part('prompt').textContent=prompts[state.step];
+    let html='',secondary='';
+    if(state.step===0) {
+      html=Object.entries(worlds).map(([k,x],i)=>'<button type="button" class="echo-world-choice cursor-interaction" data-action="world" data-value="'+k+'"><span aria-hidden="true">'+['ϟ','≈','✿'][i]+'</span><span>'+x.name+'<small>'+['听回声 · 接星火','寻一束光 · 留一条路','翻开符号 · 种一个念头'][i]+'</small></span><span aria-hidden="true">↗</span></button>').join('');
+    } else if(state.step===1) {
+      html='<button type="button" class="echo-primary cursor-interaction" data-action="listen" '+(listening?'disabled':'')+'>'+(listening?'风正在回响…':listened?'再看一遍':'听听石头的回声')+'</button>';
+      html+='<div class="echo-chimes">'+['点','叶','月'].map((x,i)=>'<button type="button" class="echo-chime cursor-interaction '+(ringing===i?'is-ringing':'')+'" data-action="ring" data-value="'+i+'" aria-label="轻敲'+x+'石" '+(!listened||listening?'disabled':'')+'><span aria-hidden="true">'+['•','❧','☾'][i]+'</span><small>'+x+'石</small></button>').join('')+'</div>';
+      html+='<div class="echo-rhythm" aria-label="已接住 '+state.sequencePos+' 段，共 '+pattern().length+' 段">'+pattern().map((_,i)=>'<span class="'+(i<state.sequencePos?'filled':'')+'"></span>').join('')+'</div>';
+      secondary='<button type="button" class="echo-text-button cursor-interaction" data-action="help">让旅伴帮我接回来</button>';
+    } else if(state.step===2) {
+      html='<div class="echo-deck">'+motifs.map((x,i)=>'<button type="button" class="echo-card cursor-interaction" data-action="card" data-value="'+i+'" aria-label="翻开第'+(i+1)+'张符号卡"><span aria-hidden="true">✦</span><small>'+['微亮的','轻盈的','安静的'][i]+'</small></button>').join('')+'</div>';
+    } else if(state.step===3) {
+      html='<div class="echo-collection-card"><span aria-hidden="true">'+m.glyph+'</span><strong>'+m.name+'</strong><small>'+m.line+'</small></div>';
+      html+=answers.map((x,i)=>'<button type="button" class="echo-response cursor-interaction" data-action="answer" data-value="'+i+'"><span>'+x.text+'</span><span aria-hidden="true">↗</span></button>').join('');
+      secondary='<button type="button" class="echo-text-button cursor-interaction" data-action="read">'+(state.reading?'再听一点':'它为什么会亮？')+'</button>';
+    } else if(state.step===4) {
+      html='<div class="echo-collection-card"><span aria-hidden="true">'+m.glyph+'</span><strong>'+m.seed+'</strong><small>'+a.label+'</small></div><button type="button" class="echo-primary cursor-interaction" data-action="collect">把它种在我的小岛</button>';
+      if(state.reading<3)secondary='<button type="button" class="echo-text-button cursor-interaction" data-action="read">'+(state.reading?'再听一点':'听听这段小故事')+'</button>';
+      if(state.reading)secondary+='<button type="button" class="echo-text-button cursor-interaction" data-action="close-story">先收起来</button>';
+    } else {
+      html='<div class="echo-collection-card"><span aria-hidden="true">'+m.glyph+'</span><strong>'+m.seed+'已种下</strong><small>'+state.inventory.length+' 段选择，留下了 '+state.inventory.length+' 点光</small></div><button type="button" class="echo-primary cursor-interaction" data-action="map">再探一座岛</button>';
+      if(state.reading<3)secondary='<button type="button" class="echo-text-button cursor-interaction" data-action="read">再听一点</button>';
+    }
+    part('actions').innerHTML=html;part('secondary').innerHTML=secondary;part('feedback').textContent=state.feedback;
+    const n=narrative();part('narrative').hidden=!n;part('narrative').innerHTML=n;
+    part('bottom').textContent=state.step===0?'一次选择，一点新变化。':state.step<3?'动作先走，故事跟上。':state.reading?'故事已展开 '+state.reading+' 层':'想多知道一点时，再打开故事。';
+    if(focusToken){
+      const matching=Array.from(root.querySelectorAll('button[data-action]')).find(b=>b.dataset.action===focusToken.action&&b.dataset.value===focusToken.value&&!b.disabled);
+      const fallback=part('actions').querySelector('button:not(:disabled)');
+      if(matching||fallback)(matching||fallback).focus({preventScroll:true});
+    }
+  }
+  root.addEventListener('click',event=>{
+    const button=event.target.closest('button[data-action]');if(!button||!root.contains(button)||button.disabled)return;
+    const action=button.dataset.action,value=button.dataset.value;
+    if(action==='touch-door'){
+      if(state.step===0){enterWorld(state.world);return;}
+      if(state.step===1){if(!listening)playSequence();return;}
+      if(state.step===2){state.motif=0;state.step=3;state.reading=0;state.feedback='星门递给你一盏灯。';render();persist();return;}
+      if(state.step===4){root.querySelector('[data-action="collect"]').click();return;}
+      if(state.step===5){root.querySelector('[data-action="map"]').click();return;}
+      state.feedback='门在等你决定，把光留在哪里。';render();return;
+    }
+    if(action==='familiar'){
+      const target=root.querySelector('.echo-familiar');
+      if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && target.animate)target.animate([{translate:'0 0'},{translate:'0 -10px'},{translate:'0 0'}],{duration:340});
+      if(state.step===1){root.querySelector('[data-action="help"]').click();return;}
+      if(state.step>=3){state.reading=Math.min(3,state.reading+1);state.feedback='旅伴靠近了一点，轻轻说给你听。';render();persist();return;}
+      state.feedback=state.step===0?'旅伴指了指门：一起去看看？':'旅伴：选你最想带走的那张。';render();return;
+    }
+    if(action==='world' && worlds[value]){enterWorld(value);return;}
+    if(action==='sound'){sound=!sound;render();return;}
+    if(action==='listen'){if(state.step===1)playSequence();return;}
+    if(action==='ring'){ring(Number(value));return;}
+    if(action==='map'){timerToken++;listening=false;listened=false;ringing=-1;state={...defaults(),inventory:state.inventory};render();persist();return;}
+    if(action==='help' && state.step===1){timerToken++;listening=false;state.step=2;state.feedback='旅伴替你把星火接了回来。';}
+    if(action==='card' && state.step===2){state.motif=Number(value);state.step=3;state.reading=design.storyStyle==='完成后短说'?1:0;state.feedback='你带走了「'+motifs[state.motif].name+'」。';}
+    if(action==='answer' && state.step===3){state.response=Number(value);state.step=4;state.feedback=answers[state.response].line;}
+    if(action==='read' && state.step>=3){state.reading=Math.min(3,state.reading+1);state.feedback='故事只往前展开一点。';}
+    if(action==='close-story'){state.reading=0;state.feedback='故事在这里等你。';}
+    if(action==='collect' && state.step===4){
+      const id=state.world+'-'+state.motif+'-'+state.response;
+      if(!state.inventory.some(x=>x.id===id))state.inventory.push({id,world:state.world,motif:state.motif,response:state.response});
+      state.inventory=state.inventory.slice(-12);state.step=5;state.feedback='星种落下，小岛亮了一点。';
+    }
+    render();persist();
+  });
+  restore(window.openai&&window.openai.widgetState);render();
+  window.addEventListener('openai:set_globals',event=>{if(event.detail&&event.detail.globals&&event.detail.globals.widgetState){restore(event.detail.globals.widgetState);render();}});
+  if(globalThis.Tweak) {
+    const tweak=new Tweak({container:root,onChange:()=>{timerToken++;listening=false;listened=false;ringing=-1;state.sequencePos=0;render();}});
+    tweak.addSelect(design,'challenge',{label:'回声挑战',options:['轻探索','小挑战']});
+    tweak.addSelect(design,'storyStyle',{label:'文字出现方式',options:['点开再读','完成后短说']});
+  }
+})();
+</script>

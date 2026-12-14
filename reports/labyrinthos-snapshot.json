@@ -1,0 +1,81 @@
+{
+  "sites": [
+    {
+      "url": "https://labyrinthos.co/",
+      "name": "Labyrinthos",
+      "kind": "consumer_app",
+      "summary": "塔罗学习与数字抽牌产品。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "官网介绍免费应用；其他付费项目待核实。",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "source_key": "existing-source-1",
+      "traditions": [
+        "norse",
+        "tarot",
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "",
+          "source_key": "existing-source-1"
+        },
+        {
+          "slug": "runes",
+          "details": "",
+          "source_key": "existing-source-1"
+        },
+        {
+          "slug": "tarot",
+          "details": "",
+          "source_key": "existing-source-1"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-59e89dc2dcc375489dde",
+        "name": "Labyrinthos",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-1"
+      },
+      "field_sources": {
+        "summary": "existing-source-1",
+        "ai_status": "existing-source-1",
+        "verification_status": "existing-source-1",
+        "languages": "existing-source-1",
+        "countries": "existing-source-1",
+        "platforms": "existing-source-1",
+        "pricing_notes": "existing-source-1",
+        "personal_data_notes": "existing-source-1",
+        "wellbeing_notes": "existing-source-1"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-1",
+      "url": "https://labyrinthos.co/",
+      "title": "Labyrinthos 官方主页",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "提供塔罗、雷诺曼学习资料与数字抽牌，官网另有占星及符文资料入口。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

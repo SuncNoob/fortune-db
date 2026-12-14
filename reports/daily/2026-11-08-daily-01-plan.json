@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-11-08T00:57:25+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 46,
+      "tradition_slug": "judaism",
+      "language": "en",
+      "query": "Jewish Kabbalah God Sefaria",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "犹太传统",
+      "verified_sites": 3,
+      "last_executed": null
+    },
+    {
+      "id": 2,
+      "tradition_slug": "yi",
+      "language": "zh",
+      "query": "易经 神祇 象征 博物馆 学术",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "易经与六爻",
+      "verified_sites": 11,
+      "last_executed": null
+    },
+    {
+      "id": 59,
+      "tradition_slug": "afro-brazilian",
+      "language": "pt",
+      "query": "Candomblé Umbanda orixás aplicativo oficial",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "巴西 Candomblé 与 Umbanda",
+      "verified_sites": 1,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 55,
+      "tradition_slug": "vodun",
+      "language": "en",
+      "query": "Vodun spiritual app Benin official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "西非 Vodun 诸传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 32,
+      "tradition_slug": "greco-roman",
+      "language": "en",
+      "query": "Greek Roman gods museum Athena Zeus",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "古希腊与古罗马传统",
+      "verified_sites": 2,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 75,
+      "tradition_slug": "aboriginal-australia",
+      "language": "en",
+      "query": "Aboriginal cultural learning app official community",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "澳大利亚原住民各社群（待细分）",
+      "verified_sites": 1,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 18,
+      "tradition_slug": "theravada",
+      "language": "en",
+      "query": "Theravada Buddha teachings official monastery",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "上座部佛教",
+      "verified_sites": 2,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 24,
+      "tradition_slug": "sikh",
+      "language": "en",
+      "query": "Sikh Ik Onkar official institution",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "锡克教",
+      "verified_sites": 2,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 27,
+      "tradition_slug": "tarot",
+      "language": "en",
+      "query": "AI tarot app official website",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "塔罗与雷诺曼",
+      "verified_sites": 7,
+      "last_executed": "2026-10-18T01:05:25+00:00"
+    },
+    {
+      "id": 77,
+      "tradition_slug": "turkish-coffee",
+      "language": "tr",
+      "query": "Türk kahvesi fal yapay zeka uygulama resmi",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 4,
+      "last_executed": "2026-10-22T02:28:35+00:00"
+    },
+    {
+      "id": 43,
+      "tradition_slug": "sufism",
+      "language": "en",
+      "query": "Sufi dhikr meditation app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "苏菲诸传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 5,
+      "tradition_slug": "daoism",
+      "language": "zh",
+      "query": "道教 AI 应用 经典 修行 官网",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "道教",
+      "verified_sites": 1,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 22,
+      "name": "Akan Calendar",
+      "url": "https://kwasikonadu.info/apps",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 23,
+      "name": "Jain App",
+      "url": "https://jainapp.com/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 24,
+      "name": "Sufi Spirituality",
+      "url": "https://sufispirituality.com/download",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    }
+  ]
+}

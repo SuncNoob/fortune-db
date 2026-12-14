@@ -1,0 +1,1048 @@
+{
+  "format_version": 1,
+  "run_id": "2026-10-22-daily-01",
+  "observed_at": "2026-10-22T02:28:35+00:00",
+  "status": "completed",
+  "notes": "实际执行 12 个计划查询及 13 次补充查询（补充 11 个不同查询，2 次重复），数据库保留 23 条不同查询执行。新增 8 个有官方资料和发布入口的产品／资源及 1 个发布候选，局部复核 3 个旧网站，新增 5 个文化实体。两份中文排盘 API 文档可读但未测试；缘份居有地域限制。道教与安第斯新增均为文化阅读／导览，不当作宗教权威或已验证疗愈。没有购买、注册、联系合作、提交个人资料、模型训练或回填无执行记录的日期。",
+  "sources": [
+    {
+      "key": "stars-doc",
+      "url": "https://www.14mainstars.com/api-docs",
+      "title": "14 主星排盘 API 文档",
+      "publisher": "14 Main Stars",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "列示无密钥排盘、城市查询、每 IP 每分钟 20 次及结构化命盘输出；声明请求不落库，仅留匿名计数，公开项目署名为可选。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "stars-openapi",
+      "url": "https://www.14mainstars.com/api/public/openapi.json",
+      "title": "14 Main Stars OpenAPI 3.1",
+      "publisher": "14 Main Stars",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "已读接口定义及必填出生日期、时辰、性别和城市；包含真太阳时、紫微十二宫、八字与命盘链接。未执行城市或排盘请求。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "yuan-doc",
+      "url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+      "title": "缘份居紫微排盘接口",
+      "publisher": "缘份居",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "列示 GET／POST、api_key 和出生输入；不直接处理闰月，全球真太阳时需经纬度及 IANA 时区。未保存示例密钥、输出长文或执行请求。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "yuan-home",
+      "url": "https://yuanfenju.com/",
+      "title": "缘份居官网与开发文档入口",
+      "publisher": "缘份居",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "主站链接官方开发文档；声明仅供文化娱乐，并限定服务港澳台等非大陆地区用户。不能把文档可读视为全球可用。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "dechen-home",
+      "url": "https://www.dechen.study/",
+      "title": "Dechen Study 官方介绍",
+      "publisher": "Dechen Foundation",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示经典分层阅读、每日经文和自测，并提供 iOS／Android 入口；说明 Dechen 的藏传佛教机构与师承背景。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "dechen-store",
+      "url": "https://apps.apple.com/us/app/dechen-study/id6760129062",
+      "title": "Dechen Study App Store",
+      "publisher": "Adrian OSullivan / Dechen Foundation",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "免费 iPhone／iPad 应用，英文经典学习，分级测验与猜章节；更新记录列示藏文逐句查看。商店声明可能处理账户、粗略位置和使用信息。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "dechen-privacy",
+      "url": "https://www.dechen.study/privacy",
+      "title": "Dechen Study 隐私政策",
+      "publisher": "Dechen Study",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "说明可选账户、Supabase、使用分析与粗略国家码；多数阅读无需登录，每日提醒设置和通知保存在本机。实际数据流未测试。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。",
+      "published_at": "2026-03-17"
+    },
+    {
+      "key": "khalis-apps",
+      "url": "https://khalisfoundation.org/apps/",
+      "title": "Khalis Foundation 应用目录",
+      "publisher": "Khalis Foundation",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "机构列示多款 Gurbani 与语言学习工具，包括 My First Gutka、Learn Larivaar 等；不同产品不合并建档。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "gutka",
+      "url": "https://khalisfoundation.org/portfolio/my-first-gutka/",
+      "title": "My First Gutka 官方介绍",
+      "publisher": "Khalis Foundation",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示 iOS／Android 版本、Nitnem 跟唱、段落选择、英文转写和翻译、连写模式与明暗主题；价格及实际播放未核实。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "tauranga",
+      "url": "https://www.tauranga.govt.nz/culture-and-community/tangata-whenua/te-ara-wh%C4%81nui-app",
+      "title": "Te Ara Whānui 市议会介绍",
+      "publisher": "Tauranga City Council",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "市议会与 Tourism Bay of Plenty 合作应用，介绍 Tauranga Moana 地区；列示 hapū 地图、pepeha 构建、发音与录音，提供两大商店入口。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "tauranga-store",
+      "url": "https://apps.apple.com/us/app/te-ara-wh%C4%81nui/id6463694314",
+      "title": "Te Ara Whānui App Store",
+      "publisher": "Kiwa Digital Limited",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "免费 iPhone／iPad 应用，英文和毛利语同步旁白、触读、录音及导出；商店界面语言列 English，开发者声明不收集数据。未测试。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "zhengyi",
+      "url": "https://play.google.com/store/apps/details?hl=zh&id=gz.aas.zybooks",
+      "title": "正一经书 Google Play",
+      "publisher": "Windsails",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "开发者列示道教正一经书与文化问答阅读，适配多种屏幕，包含广告；安全栏自述不收集和不分享数据。不是道教机构授权证明。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "astro-home",
+      "url": "https://timecasters.com/",
+      "title": "AstroPrompt 官方介绍",
+      "publisher": "Timecasters LLC",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网列示已发布浏览器工具：计算出生图并组织提示供外部 AI 使用，免费且无需账户；计算精度及内置模型调用未验证。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "astro-runtime",
+      "url": "https://astroprompt.timecasters.app/?utm_campaign=hero&utm_medium=website&utm_source=timecasters",
+      "title": "AstroPrompt 运行入口读取",
+      "publisher": "Timecasters LLC",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "实际打开官网指向的运行页，但工具返回零行正文；不据此判断运行、问答或计算成功。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "qosqo",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.qosqo_app_cultural_municipalidad_cusco.app",
+      "title": "Qosqo App Google Play",
+      "publisher": "Saywa media",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列示 Cusco 遗址、节庆、传统和 Quechua 词典；开发者为 Saywa media，自述市政设计关系尚无政府来源交叉确认。仅作为文化导览资源。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "bi-home",
+      "url": "https://bikahveapp.com/tr/",
+      "title": "Bi Kahve 官方产品介绍",
+      "publisher": "KUTAY YAZILIM MÜHENDİSLİK",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网声称视觉与语言 AI 解读咖啡杯照片、保存历史和付费会员；两处商店按钮均返回本站，尚未取得实际发布条目。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "bi-privacy",
+      "url": "https://bikahveapp.com/tr/privacy.html",
+      "title": "Bi Kahve 隐私政策",
+      "publisher": "KUTAY YAZILIM MÜHENDİSLİK",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "政策列示杯照发送 AI、可选账户、分析广告及支付服务；照片可在同意后用于质量改进暂存。政策所列服务商不等于已验证实际使用。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。",
+      "published_at": "2026-05-17"
+    },
+    {
+      "key": "openifa",
+      "url": "https://openifa.com/consult",
+      "title": "OpenIfá 本轮读取",
+      "publisher": "OpenIfá",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "官方入口本轮返回零行正文，保留旧候选和未知字段，不补造咨询流程或 AI 声称。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "lab",
+      "url": "https://labyrinthos.co/",
+      "title": "Labyrinthos 本轮复核",
+      "publisher": "Labyrinthos LLC",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "主页仍列示免费应用、数字抽牌和牌义练习及 iOS／Android 入口；网页应用入口零行正文，未测试抽牌。忽略用户评论。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "lab-runtime",
+      "url": "https://app.labyrinthos.co/?utm_campaign=mobile&utm_medium=nav&utm_source=shop",
+      "title": "Labyrinthos 运行入口读取",
+      "publisher": "Labyrinthos LLC",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "官网指向的应用页返回零行正文，功能未实测。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "nayi",
+      "url": "https://nayi.net/en",
+      "title": "NanYi 产品系列本轮复核",
+      "publisher": "Nanhara Tech",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示 YiMatrix 的八字与多种易学工具和 AI 自述；另列 iOS 六爻应用 YiSixYao，作为独立产品线索，没有合并为同一功能。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "chahk",
+      "url": "https://www.metmuseum.org/art/collection/search/309404",
+      "title": "Chahk rain god 馆藏说明",
+      "publisher": "The Metropolitan Museum of Art",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "馆藏 66.181 的说明将 Chahk 描述为玛雅雨、风暴与雷电神祇；具体雕像时代为公元 800–1000 年。",
+      "training_rights": "unknown",
+      "rights_notes": "页面的 Public Domain 图像标记不自动扩展为整页文字或模型训练授权；没有下载图像。"
+    },
+    {
+      "key": "brigit",
+      "url": "https://www.ucc.ie/en/smg/newsevents/brigit-saint-or-goddess.html",
+      "title": "Brigit Saint or Goddess",
+      "publisher": "University College Cork",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "早期与中古爱尔兰语系文章区分女神与圣人记述，指出诗歌、金工、疗护关联及身份关系仍有争论，不支持直接合并。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。",
+      "published_at": "2022-02-01"
+    },
+    {
+      "key": "allah",
+      "url": "https://islamiccenter.org/the-all-beautiful-names-of-god",
+      "title": "The All Beautiful Names of God",
+      "publisher": "Islamic Center",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "机构文章解释 Allah 及至美尊名和属性；多个尊名指向同一超越性的神圣存在，文章亦列举学者对尊名范围的不同观点。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "wicca",
+      "url": "https://churchofwicca.org/faq.htm",
+      "title": "NC Piedmont Church of Wicca FAQ",
+      "publisher": "NC Piedmont Church of Wicca",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "该自治社群解释神与女神体现自然中的神圣性，并强调独立组织身份。其表述不作为全部威卡分支统一教义。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "ehecatl",
+      "url": "https://lugares.inah.gob.mx/es/node/5908",
+      "title": "Templo de Ehécatl Quetzalcóatl",
+      "publisher": "INAH / Raúl Barrera Rodríguez",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "考古项目页面说明风神 Ehécatl Quetzalcóatl 神庙及墨西加时期语境，区分考古描述与方向、形状的解释假说。",
+      "training_rights": "restricted",
+      "rights_notes": "页尾列示 CC BY-NC-ND 4.0；商业再用和改编需另行授权。仅存出处与自主事实短摘要，不复制叙事、图像或训练样本。"
+    },
+    {
+      "key": "oracc-fail",
+      "url": "https://oracc.museum.upenn.edu/amgg/index.html",
+      "title": "AMGG 本轮访问失败",
+      "publisher": "ORACC",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "实际打开首页超时，不能凭搜索索引升级已有候选。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "unesco-fail",
+      "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
+      "title": "UNESCO Ifá 页面访问限制",
+      "publisher": "UNESCO",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "本轮实际打开仍是人机验证页面，不将索引中的 Orunmila 介绍标为已读正文。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "diyanet-fail",
+      "url": "https://whatis.islam.gov.tr/content/al-asma-al-husna-the-most-beautiful-names-of-allah1703684174",
+      "title": "Diyanet 尊名介绍读取失败",
+      "publisher": "Diyanet",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "搜索发现页面，实际打开工具报错，没有按搜索摘要认定已经读取。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "relief-fail",
+      "url": "https://www.islamic-relief.org.uk/resources/knowledge-base/99-names-of-allah/",
+      "title": "Islamic Relief 尊名页面访问失败",
+      "publisher": "Islamic Relief UK",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "实际打开返回 403，尊名知识改用其他已读机构来源。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    },
+    {
+      "key": "mna-fail",
+      "url": "https://www.mna.inah.gob.mx/detalle_pieza_mes.php?id=344",
+      "title": "MNA Quetzalcóatl 页面访问失败",
+      "publisher": "Museo Nacional de Antropología / INAH",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "带 www 与不带 www 的打开均返回 468；本轮知识使用另一个可读 INAH 考古项目页面。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接和自主短摘要；未确认训练授权。"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://www.14mainstars.com/api-docs",
+      "name": "14 Main Stars 公共排盘 API",
+      "kind": "api_provider",
+      "source_key": "stars-doc",
+      "update_mode": "snapshot",
+      "summary": "免密钥的八字／紫微结构化排盘服务；已读文档和 OpenAPI，功能及商业用途待核实。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "bazi"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "文档列示紫微十二宫与八字结构，含真太阳时校正；不返回个人解读章节。",
+          "source_key": "stars-doc"
+        }
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://www.14mainstars.com/api-docs",
+          "source_key": "stars-doc",
+          "auth_notes": "文档无密钥；未调用。",
+          "licensing_notes": "列示免费与公开项目可选署名；商业条款、输出权利仍待审。"
+        }
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "API"
+      ],
+      "pricing_notes": "文档列示免费，每 IP 每分钟 20 次；无 SLA。",
+      "personal_data_notes": "需出生日期、时辰、性别和城市，可选姓名；厂商称不存出生数据，仅保留匿名计数，未验证。",
+      "wellbeing_notes": "没有独立效果验证。",
+      "product": {
+        "name": "14 Main Stars 公共排盘 API",
+        "availability": "vendor_listed",
+        "source_key": "stars-doc"
+      },
+      "additional_source_keys": [
+        "stars-openapi"
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://www.14mainstars.com/api-docs",
+          "commercial_permission": "unknown",
+          "credentials_status": "not_required",
+          "functional_test": "not_tested",
+          "notes": "免费层认证依据文档；未调用计算接口，未核实具体商业聚合用途。"
+        }
+      ]
+    },
+    {
+      "url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+      "name": "缘份居紫微排盘 API",
+      "kind": "api_provider",
+      "source_key": "yuan-doc",
+      "update_mode": "snapshot",
+      "summary": "需要密钥的紫微排盘接口；主站明确服务地域限制。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "bazi"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "紫微宫盘、八字基础数据与文字字段；文档区分历法、子时流派、真太阳时与时区。",
+          "source_key": "yuan-doc"
+        }
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+          "source_key": "yuan-doc",
+          "auth_notes": "api_key 必填；未获取密钥或调用。",
+          "licensing_notes": "主站仅服务港澳台等非大陆地区用户，商业用途及输出权利仍待核实。"
+        }
+      ],
+      "languages": [
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "countries": [],
+      "platforms": [
+        "API"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "接口含姓名、性别和精确出生时间，部分模式需城市／经纬度；未提交数据，存储政策未核实。",
+      "wellbeing_notes": "厂商定位娱乐参考；地区及许可条件需按用途审查。",
+      "product": {
+        "name": "缘份居紫微排盘 API",
+        "availability": "vendor_listed",
+        "source_key": "yuan-doc"
+      },
+      "additional_source_keys": [
+        "yuan-home"
+      ],
+      "field_sources": {
+        "wellbeing_notes": "yuan-home"
+      },
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+          "commercial_permission": "restricted",
+          "permission_source_key": "yuan-home",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "restricted 指主站地域限制，不能据此认定所有商业用途均禁止；全球聚合需另核实地域与许可。"
+        }
+      ]
+    },
+    {
+      "url": "https://www.dechen.study/",
+      "name": "Dechen Study",
+      "kind": "consumer_app",
+      "source_key": "dechen-home",
+      "update_mode": "snapshot",
+      "summary": "藏传佛教经典的渐进阅读、记忆与自测工具。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "tibetan-buddhism"
+      ],
+      "features": [
+        {
+          "slug": "sacred-texts",
+          "details": "经典按注疏层次阅读与每日经文。",
+          "source_key": "dechen-home"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "厂商列示初级／进阶测验和猜章节，逐句展开藏文及词法；未测试。",
+          "source_key": "dechen-home"
+        },
+        {
+          "slug": "reminders",
+          "details": "每日经文提醒为可选本地通知。",
+          "source_key": "dechen-home"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "Android",
+        "Web"
+      ],
+      "pricing_notes": "美国 App Store 显示免费；其他平台费用未核实。",
+      "personal_data_notes": "可选账户及使用分析；政策说明 Supabase 和粗略国家码，大多数阅读可免登录。本地通知不代表所有数据都只在本机。",
+      "wellbeing_notes": "经典学习与记忆工具，没有临床疗效结论；网页阅读入口本轮零正文。",
+      "product": {
+        "name": "Dechen Study",
+        "availability": "vendor_listed",
+        "source_key": "dechen-home",
+        "context_notes": "官网商店链接对应 Adrian OSullivan 开发、Dechen Foundation 版权的应用；不与 Tergar 产品合并。"
+      },
+      "additional_source_keys": [
+        "dechen-store",
+        "dechen-privacy"
+      ],
+      "field_sources": {
+        "pricing_notes": "dechen-store",
+        "languages": "dechen-store",
+        "personal_data_notes": "dechen-privacy"
+      }
+    },
+    {
+      "url": "https://khalisfoundation.org/portfolio/my-first-gutka/",
+      "name": "My First Gutka",
+      "kind": "consumer_app",
+      "source_key": "gutka",
+      "update_mode": "snapshot",
+      "summary": "Khalis Foundation 的 Gurbani 跟读跟唱应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "sikh"
+      ],
+      "features": [
+        {
+          "slug": "prayer",
+          "details": "Nitnem 音乐跟唱与段落选择，帮助学习日常诵念。",
+          "source_key": "gutka"
+        },
+        {
+          "slug": "sacred-texts",
+          "details": "厂商列示英文转写与翻译及 Vishraams／Larivaar 阅读模式。",
+          "source_key": "gutka"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "宗教教育工具；未播放、下载或复制经文与音乐。",
+      "product": {
+        "name": "My First Gutka",
+        "availability": "vendor_listed",
+        "source_key": "gutka",
+        "context_notes": "与 SikhiToTheMax、Learn Larivaar 和其他同机构应用分别识别。"
+      },
+      "additional_source_keys": [
+        "khalis-apps"
+      ]
+    },
+    {
+      "url": "https://www.tauranga.govt.nz/culture-and-community/tangata-whenua/te-ara-wh%C4%81nui-app",
+      "name": "Te Ara Whānui",
+      "kind": "consumer_app",
+      "source_key": "tauranga",
+      "update_mode": "snapshot",
+      "summary": "Tauranga Moana 地方文化学习应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "maori"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "地方 hapū 地图、pepeha 构建、滑读与点词发音、自录旁白；具体操作未实测。",
+          "source_key": "tauranga"
+        },
+        {
+          "slug": "prayer",
+          "details": "列示 Tauranga Moana 语境下的 karakia 与 waiata 文化学习；不移植仪式文本。",
+          "source_key": "tauranga"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en",
+        "mi"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "Android"
+      ],
+      "pricing_notes": "美国 App Store 列示免费；其他商店条件未核实。",
+      "personal_data_notes": "支持个人录音和内容导出；App Store 开发者声明不收集数据，未独立验证。",
+      "wellbeing_notes": "特定地区的文化教育资源，不能当作所有 iwi／hapū 的统一协议；内容复用需另审。",
+      "product": {
+        "name": "Te Ara Whānui",
+        "availability": "vendor_listed",
+        "source_key": "tauranga",
+        "context_notes": "市议会与 Tourism Bay of Plenty 合作，商店开发者 Kiwa Digital；英文界面、英／毛利语旁白。"
+      },
+      "additional_source_keys": [
+        "tauranga-store"
+      ],
+      "field_sources": {
+        "languages": "tauranga-store",
+        "pricing_notes": "tauranga-store",
+        "personal_data_notes": "tauranga-store"
+      }
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=zh&id=gz.aas.zybooks",
+      "name": "正一经书（Windsails）",
+      "kind": "consumer_app",
+      "source_key": "zhengyi",
+      "update_mode": "snapshot",
+      "summary": "独立开发者发布的道教经书与文化阅读应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "daoism"
+      ],
+      "features": [
+        {
+          "slug": "sacred-texts",
+          "details": "开发者列示常用正一经书及道教问答阅读；未复制原文或核实版本校勘。",
+          "source_key": "zhengyi"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "列示教义、文化、宗派和礼仪等问答栏目。",
+          "source_key": "zhengyi"
+        }
+      ],
+      "integrations": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "包含广告；购买与具体收费未核实。",
+      "personal_data_notes": "商店开发者自述不收集、不分享数据；实际广告 SDK 与数据流未测试。",
+      "wellbeing_notes": "补足道教数字阅读产品线索，不等于宗教机构授权或内容准确性背书。",
+      "product": {
+        "name": "正一经书（Windsails）",
+        "availability": "vendor_listed",
+        "source_key": "zhengyi",
+        "context_notes": "开发者 Windsails；文化归类不代表宗教组织身份。"
+      }
+    },
+    {
+      "url": "https://timecasters.com/",
+      "name": "AstroPrompt（Timecasters）",
+      "kind": "web_tool",
+      "source_key": "astro-home",
+      "update_mode": "snapshot",
+      "summary": "官网列示的占星计算与外部 AI 提示辅助工具。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "官网列示出生图计算与供外部 AI 使用的提问提示；未验证内置聊天或实际计算。",
+          "source_key": "astro-home"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "官网列示免费、无需账户或信用卡；未进入实际流程。",
+      "personal_data_notes": "输入出生日期、时间、地点；外部模型的数据处理与此网站留存政策未核实。",
+      "wellbeing_notes": "预测精度和建议价值是厂商声称；运行页零正文，功能尚未实测。",
+      "product": {
+        "name": "AstroPrompt（Timecasters）",
+        "availability": "vendor_listed",
+        "source_key": "astro-home"
+      },
+      "additional_source_keys": [
+        "astro-runtime"
+      ]
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.qosqo_app_cultural_municipalidad_cusco.app",
+      "name": "Qosqo App（Saywa media）",
+      "kind": "consumer_app",
+      "source_key": "qosqo",
+      "update_mode": "snapshot",
+      "summary": "Cusco 文化导览应用，提供安第斯地区文化学习线索。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "andean"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "开发者列示 Cusco 遗址、地方传统和 Quechua 词典。",
+          "source_key": "qosqo"
+        },
+        {
+          "slug": "calendar",
+          "details": "文化活动与节庆日历列示；没有推断神谕或宗教咨询能力。",
+          "source_key": "qosqo"
+        }
+      ],
+      "integrations": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "商店自述不收集和不分享数据，实际行为未测试。",
+      "wellbeing_notes": "属于文化导览；未核实仪式、精神支持或医疗功能。",
+      "product": {
+        "name": "Qosqo App（Saywa media）",
+        "availability": "vendor_listed",
+        "source_key": "qosqo",
+        "context_notes": "官方商店确认 Saywa media 产品身份；市政设计关系仅是开发者自述，未获政府交叉确认。"
+      }
+    },
+    {
+      "url": "https://bikahveapp.com/tr/",
+      "name": "Bi Kahve（发布候选）",
+      "kind": "consumer_app",
+      "source_key": "bi-home",
+      "update_mode": "snapshot",
+      "summary": "有官网正文和隐私政策的咖啡 AI 产品线索；下载链接尚未指向有效商店条目。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "candidate",
+      "traditions": [
+        "turkish-coffee"
+      ],
+      "features": [
+        {
+          "slug": "coffee-reading",
+          "details": "官网自述上传杯照，经 AI 识别后生成故事式解释。",
+          "source_key": "bi-home"
+        },
+        {
+          "slug": "journal",
+          "details": "官网列示保存历史，未验证。",
+          "source_key": "bi-home"
+        }
+      ],
+      "integrations": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "官网自述免费下载及 Premium；定价和实际购买入口未核实。",
+      "personal_data_notes": "政策称杯照发给 AI，另可能处理账户、设备与分析广告数据；未测试。",
+      "wellbeing_notes": "官网定位娱乐；未提交杯照，也未验证生成过程。",
+      "product": {
+        "name": "Bi Kahve",
+        "availability": "unverified",
+        "source_key": "bi-home",
+        "context_notes": "两处商店按钮都返回当前首页；发布状态需继续核实，排除应用导出。"
+      },
+      "additional_source_keys": [
+        "bi-privacy"
+      ],
+      "field_sources": {
+        "personal_data_notes": "bi-privacy"
+      }
+    },
+    {
+      "url": "https://openifa.com/consult",
+      "update_mode": "patch",
+      "source_key": "openifa"
+    },
+    {
+      "url": "https://labyrinthos.co/",
+      "update_mode": "patch",
+      "source_key": "lab",
+      "summary": "官网仍列示塔罗学习、数字抽牌及牌义练习；应用入口本轮零正文，未实测。",
+      "pricing_notes": "主页列示免费应用，实体牌和教材另售；应用内具体付费项目未核实。",
+      "additional_source_keys": [
+        "lab-runtime"
+      ]
+    },
+    {
+      "url": "https://nayi.net/en",
+      "update_mode": "patch",
+      "source_key": "nayi",
+      "summary": "NanYi 易学产品系列，官网列示 YiMatrix 八字、多种易学工具与 AI 自述，另有独立六爻应用线索。",
+      "ai_status": "vendor_claimed",
+      "wellbeing_notes": "官网明确文化学习和娱乐用途；准确度及个性化效果未独立验证。"
+    }
+  ],
+  "entities": [
+    {
+      "slug": "chahk-maya",
+      "name_zh": "Chahk（玛雅雨神）",
+      "native_name": "Chahk",
+      "aliases": [],
+      "entity_type": "deity",
+      "summary": "Met 馆藏将其描述为玛雅雨、风暴与雷电的神祇。",
+      "context_notes": "所读证据聚焦尤卡坦低地晚期古典时期雕像；不能外推为所有当代玛雅社群统一表述。",
+      "source_key": "chahk",
+      "traditions": [
+        "maya"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "brigit-goddess",
+      "name_zh": "Brigit（爱尔兰女神语境）",
+      "native_name": "Brigit",
+      "aliases": [
+        "Brigid"
+      ],
+      "entity_type": "deity",
+      "summary": "UCC 文章记录与诗歌、金工和疗护相关的女神记述。",
+      "context_notes": "与基督宗教圣人 Brigit 的关系存在学术争论；此条不合并圣人、Brigantia 或当代分支，也不把疗护关联当作医疗实证。",
+      "source_key": "brigit",
+      "traditions": [
+        "celtic"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "allah-islam",
+      "name_zh": "安拉（伊斯兰独一神概念）",
+      "native_name": "Allah",
+      "aliases": [],
+      "entity_type": "divine_concept",
+      "summary": "伊斯兰机构文章以 Allah 指称独一、超越性的神圣存在，至美尊名描述其属性。",
+      "context_notes": "尊名不拆为多位神祇；本文含特定神学解释，不代替各伊斯兰学派和社群审核。",
+      "source_key": "allah",
+      "traditions": [
+        "islam"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "wiccan-god-goddess-ncpcow",
+      "name_zh": "威卡神与女神（NCPCOW 社群表述）",
+      "native_name": "God and Goddess",
+      "aliases": [
+        "Lord and Lady"
+      ],
+      "entity_type": "divine_concept",
+      "summary": "NC Piedmont Church of Wicca 将神与女神表述为自然中相互协作的神圣面向。",
+      "context_notes": "特定自治教会解释，不据此把所有威卡分支的神性观统一为二元，也不与其他传统同名角色合并。",
+      "source_key": "wicca",
+      "traditions": [
+        "wicca"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "ehecatl-quetzalcoatl-mexica",
+      "name_zh": "Ehécatl Quetzalcóatl（墨西加风神语境）",
+      "native_name": "Ehécatl Quetzalcóatl",
+      "aliases": [],
+      "entity_type": "deity",
+      "summary": "INAH 考古项目将相关神庙归于风神 Ehécatl Quetzalcóatl。",
+      "context_notes": "所读证据位于墨西哥城墨西加仪式区；不直接归并其他中美洲神祇或所有 Quetzalcóatl 身份，考古解释中的可能性保留。",
+      "source_key": "ehecatl",
+      "traditions": [
+        "nahua"
+      ],
+      "verification_status": "source_checked"
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 64,
+      "outcome": "found",
+      "notes": "计划实际搜索，补查后打开 Met Chahk 馆藏，新增实体。"
+    },
+    {
+      "query_id": 34,
+      "outcome": "found",
+      "notes": "计划和 museum.ie 限域补查未取得适合正文，后经 UCC 原文补充女神／圣人区别。"
+    },
+    {
+      "query_id": 42,
+      "outcome": "found",
+      "notes": "Diyanet 打开失败，Islamic Relief 403；改读 Islamic Center 原文，尊名不拆为多神。"
+    },
+    {
+      "query_id": 52,
+      "outcome": "no_verified_result",
+      "notes": "UNESCO 实际页仍人机验证，索引描述不作已读依据；无新 Ifá 实体。"
+    },
+    {
+      "query_id": 4,
+      "outcome": "found",
+      "notes": "读取 14 主星 API、OpenAPI 和缘份居紫微文档及主站地域声明；未调用接口。"
+    },
+    {
+      "query_id": 15,
+      "outcome": "found",
+      "notes": "读取 Dechen Study 官网、商店与隐私政策；网页阅读入口零正文。"
+    },
+    {
+      "query_id": 71,
+      "outcome": "found",
+      "notes": "补查后读取 Te Ara Whānui 市议会与商店内容，保留 Tauranga Moana 地域语境。"
+    },
+    {
+      "query_id": 23,
+      "outcome": "found",
+      "notes": "读取 Khalis 官方应用目录与 My First Gutka 介绍，区分其他同机构产品。"
+    },
+    {
+      "query_id": 25,
+      "outcome": "found",
+      "notes": "补查后读取 AstroPrompt 官网；运行页零正文，未将厂商 AI 自述当作内置聊天实测。"
+    },
+    {
+      "query_id": 77,
+      "outcome": "found",
+      "notes": "找到 Bi Kahve 官网与政策，但商店按钮返回本站，作为发布候选。"
+    },
+    {
+      "query_id": 66,
+      "outcome": "found",
+      "notes": "INAH MNA 条目两域名 468；另读 Lugares INAH 神庙项目，新增限定语境实体。"
+    },
+    {
+      "query_id": 38,
+      "outcome": "found",
+      "notes": "读取 NCPCOW 自治教会 FAQ，记录该社群神与女神概念，不外推全部威卡。"
+    },
+    {
+      "query": "Maya gods Chaak museum",
+      "tradition": "maya",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "限定 metmuseum.org、maya.nmai.si.edu、britishmuseum.org；实际打开 Met 馆藏。"
+    },
+    {
+      "query": "Brigid goddess",
+      "tradition": "celtic",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定 museum.ie；本轮两次实际执行同一查询，未形成适合女神建档的正文；数据库按运行／查询唯一合并。"
+    },
+    {
+      "query": "Māori app cultural Te Ao Māori official",
+      "tradition": "maori",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "读取 Te Ara Whānui 市议会与商店；未把其他员工专用资源直接当公众可用。"
+    },
+    {
+      "query": "道教 经典 app 道教协会",
+      "tradition": "daoism",
+      "language": "zh",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "取得正一经书开发者商店正文；不把疑似协会域名或二手 App 生态文章当官方授权。"
+    },
+    {
+      "query": "Andean Quechua mythology app museum official",
+      "tradition": "andean",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "本次初查未取得足够数字产品证据；随后西语补查取得 Qosqo。"
+    },
+    {
+      "query": "ORACC ancient mesopotamian gods goddesses",
+      "tradition": "mesopotamia",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "搜索有学术项目索引，实际主页超时；已有候选不升级。"
+    },
+    {
+      "query": "AI astrology app official Astro",
+      "tradition": "western-astrology",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "打开 Timecasters 官方介绍并跟随实际运行入口，保留空正文情况。"
+    },
+    {
+      "query": "Quetzalcoatl dios viento museo",
+      "tradition": "nahua",
+      "language": "es",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "限定 inah.gob.mx；同一查询本轮执行两次，合并一条查询记录；MNA 失败后读 INAH 神庙项目。"
+    },
+    {
+      "query": "Brigid goddess National Museum Ireland Brigit",
+      "tradition": "celtic",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "发现 UCC、DIB 等线索，只以实际打开的 UCC 文章作为新实体依据。"
+    },
+    {
+      "query": "Orunmila Ifa",
+      "tradition": "yoruba-ifa",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定 unesco.org，搜索索引可见，原页验证屏障仍未取得正文。"
+    },
+    {
+      "query": "Quechua cosmovisión app museo oficial",
+      "tradition": "andean",
+      "language": "es",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "实际打开 Qosqo 的开发者商店，保存文化导览，不推断宗教疗愈能力。"
+    }
+  ],
+  "insights": []
+}

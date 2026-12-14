@@ -1,0 +1,819 @@
+{
+  "version": 1,
+  "traditions": [
+    {
+      "slug": "yi",
+      "name_zh": "易经与六爻",
+      "region": "东亚",
+      "context_notes": "作为经典与占筮实践记录；不等同于所有道教信仰。",
+      "queries": [
+        {
+          "query": "易经 六爻 AI 应用 官网",
+          "language": "zh",
+          "purpose": "products"
+        },
+        {
+          "query": "易经 神祇 象征 博物馆 学术",
+          "language": "zh",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "bazi",
+      "name_zh": "八字与紫微斗数",
+      "region": "东亚",
+      "context_notes": "命理计算与解释单独研究，不假定每种方法都有神祇。",
+      "queries": [
+        {
+          "query": "八字 紫微斗数 AI 应用 官网",
+          "language": "zh",
+          "purpose": "products"
+        },
+        {
+          "query": "八字 紫微斗数 API 开发 文档",
+          "language": "zh",
+          "purpose": "integration"
+        }
+      ]
+    },
+    {
+      "slug": "daoism",
+      "name_zh": "道教",
+      "region": "东亚",
+      "context_notes": "区分道教宗派、神祇、经典与民俗；优先宫观及学术来源。",
+      "queries": [
+        {
+          "query": "道教 AI 应用 经典 修行 官网",
+          "language": "zh",
+          "purpose": "products"
+        },
+        {
+          "query": "道教 三清 神祇 宫观 官网",
+          "language": "zh",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "chinese-folk",
+      "name_zh": "华人地方与民间信仰",
+      "region": "东亚",
+      "context_notes": "妈祖、城隍等按地域与庙宇记录，避免与道教强制合并。",
+      "queries": [
+        {
+          "query": "妈祖 在线 求签 应用 官网",
+          "language": "zh",
+          "purpose": "products"
+        },
+        {
+          "query": "妈祖 关帝 城隍 庙 官方 神祇",
+          "language": "zh",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "shinto",
+      "name_zh": "日本神道",
+      "region": "东亚",
+      "context_notes": "神道的 kami 保留本地称谓与神社语境。",
+      "queries": [
+        {
+          "query": "神社 おみくじ アプリ AI 公式",
+          "language": "ja",
+          "purpose": "products"
+        },
+        {
+          "query": "神社 御祭神 天照大神 公式",
+          "language": "ja",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "saju",
+      "name_zh": "韩国四柱与民俗实践",
+      "region": "东亚",
+      "context_notes": "四柱、巫俗和地方信仰应在后续拆分。",
+      "queries": [
+        {
+          "query": "사주 AI 운세 앱 공식",
+          "language": "ko",
+          "purpose": "products"
+        },
+        {
+          "query": "한국 무속 신 국립민속박물관",
+          "language": "ko",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "zen",
+      "name_zh": "禅宗与正念实践",
+      "region": "亚洲与全球",
+      "context_notes": "区分佛教修习、世俗正念、菩萨和神祇。",
+      "queries": [
+        {
+          "query": "Zen Buddhist mindfulness meditation app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "观音 菩萨 佛教 博物馆",
+          "language": "zh",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "tibetan-buddhism",
+      "name_zh": "藏传佛教",
+      "region": "亚洲与全球",
+      "context_notes": "尊、菩萨和护法的类别与传承语境分别保存。",
+      "queries": [
+        {
+          "query": "Tibetan Buddhism meditation app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Tara bodhisattva museum Tibetan Buddhism",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "theravada",
+      "name_zh": "上座部佛教",
+      "region": "亚洲与全球",
+      "context_notes": "不强行套用有神论分类；分开记录经典、佛陀与禅修。",
+      "queries": [
+        {
+          "query": "Theravada Buddhist meditation app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Theravada Buddha teachings official monastery",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "hindu",
+      "name_zh": "印度教与吠陀占星",
+      "region": "南亚",
+      "context_notes": "多个宗派和地方传统待细分；占星产品与神祇知识分开。",
+      "queries": [
+        {
+          "query": "Vedic astrology AI app official website",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Hindu deities Ganesha Shiva official temple museum",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "jain",
+      "name_zh": "耆那教",
+      "region": "南亚",
+      "context_notes": "祖师、修行和宗教概念保留自身分类。",
+      "queries": [
+        {
+          "query": "Jain prayer learning app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Jain tirthankara museum official",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "sikh",
+      "name_zh": "锡克教",
+      "region": "南亚",
+      "context_notes": "独一神概念与 Guru 分开；不把宗师等同神祇。",
+      "queries": [
+        {
+          "query": "Sikh Gurbani app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Sikh Ik Onkar official institution",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "western-astrology",
+      "name_zh": "西方占星",
+      "region": "欧美与全球",
+      "context_notes": "现代产品与占星历史分开；不把天文计算精度等同预测有效性。",
+      "queries": [
+        {
+          "query": "AI astrology horoscope app official website",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "western astrology API documentation official",
+          "language": "en",
+          "purpose": "integration"
+        }
+      ]
+    },
+    {
+      "slug": "tarot",
+      "name_zh": "塔罗与雷诺曼",
+      "region": "欧美与全球",
+      "context_notes": "象征性反思产品；牌面形象不自动当作宗教神祇。",
+      "queries": [
+        {
+          "query": "AI tarot app official website",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "tarot card symbolism museum history",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "norse",
+      "name_zh": "北欧传统与符文",
+      "region": "欧洲",
+      "context_notes": "区分历史资料、当代信仰和现代符文占卜。",
+      "queries": [
+        {
+          "query": "Norse rune divination app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Odin Thor museum Norse gods",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "greco-roman",
+      "name_zh": "古希腊与古罗马传统",
+      "region": "欧洲",
+      "context_notes": "希腊与罗马神名保留独立记录，不机械视作同一实体。",
+      "queries": [
+        {
+          "query": "Greek Roman mythology spiritual app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Greek Roman gods museum Athena Zeus",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "celtic",
+      "name_zh": "凯尔特诸传统",
+      "region": "欧洲",
+      "context_notes": "不同地域的传统待拆分，避免以现代想象概括历史。",
+      "queries": [
+        {
+          "query": "Celtic pagan spirituality app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Celtic deity museum Brigid",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "slavic",
+      "name_zh": "斯拉夫诸传统",
+      "region": "欧洲",
+      "context_notes": "区分地区、历史证据与现代重建实践。",
+      "queries": [
+        {
+          "query": "славянские руны приложение гадание",
+          "language": "ru",
+          "purpose": "products"
+        },
+        {
+          "query": "славянские боги музей Перун",
+          "language": "ru",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "wicca",
+      "name_zh": "威卡与当代异教",
+      "region": "欧洲",
+      "context_notes": "当代宗教实践与历史神祇研究分开。",
+      "queries": [
+        {
+          "query": "Wicca pagan ritual app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Wicca official organization beliefs deity",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "christian",
+      "name_zh": "基督宗教",
+      "region": "中东与全球",
+      "context_notes": "宗派待细分；上帝、耶稣、圣人和天使保留不同类型。",
+      "queries": [
+        {
+          "query": "Christian prayer meditation app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Christian God Jesus official church teachings",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "islam",
+      "name_zh": "伊斯兰传统",
+      "region": "中东与全球",
+      "context_notes": "独一神信仰按自身语境记录；不归入占卜功能。",
+      "queries": [
+        {
+          "query": "Islamic AI Quran prayer app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Allah divine names official Islamic institution",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "sufism",
+      "name_zh": "苏菲诸传统",
+      "region": "中东与全球",
+      "context_notes": "区分不同传承的 dhikr 和修习，不将实践商品化结论预设为事实。",
+      "queries": [
+        {
+          "query": "Sufi dhikr meditation app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Sufi dhikr official institution",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "judaism",
+      "name_zh": "犹太传统",
+      "region": "中东与全球",
+      "context_notes": "经典、卡巴拉和礼仪分开；不将独一神概念当作多神谱系。",
+      "queries": [
+        {
+          "query": "Jewish Torah prayer app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Jewish Kabbalah God Sefaria",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "zoroastrian",
+      "name_zh": "琐罗亚斯德教",
+      "region": "中东与全球",
+      "context_notes": "历史与当代社群分开记录。",
+      "queries": [
+        {
+          "query": "Zoroastrian prayer app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Ahura Mazda official Zoroastrian museum",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "mesopotamia",
+      "name_zh": "古代两河流域传统",
+      "region": "中东与全球",
+      "context_notes": "古代资料与当代复兴实践分别标记。",
+      "queries": [
+        {
+          "query": "Mesopotamian mythology spiritual app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Inanna Ishtar museum Mesopotamia",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "yoruba-ifa",
+      "name_zh": "约鲁巴 Ifá 与 Òrìṣà",
+      "region": "非洲",
+      "context_notes": "标记具体传承与社群；学习工具不等同传统祭司服务。",
+      "queries": [
+        {
+          "query": "Ifa app divination official website Yoruba",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Orunmila Ifa UNESCO official",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "akan",
+      "name_zh": "阿坎诸传统",
+      "region": "非洲",
+      "context_notes": "按地域与社群研究；优先加纳文化机构。",
+      "queries": [
+        {
+          "query": "Akan spirituality digital app Ghana",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Akan Nyame museum Ghana",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "vodun",
+      "name_zh": "西非 Vodun 诸传统",
+      "region": "非洲",
+      "context_notes": "西非 Vodun、海地 Vodou 以及媒体刻板印象分开。",
+      "queries": [
+        {
+          "query": "Vodun spiritual app Benin official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Vodun deity Benin museum official",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "egypt",
+      "name_zh": "古埃及传统",
+      "region": "非洲",
+      "context_notes": "博物馆知识、历史崇拜与当代重建信仰分开。",
+      "queries": [
+        {
+          "query": "Egyptian deity spiritual app oracle official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Isis Osiris Ra Egyptian museum gods",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "afro-brazilian",
+      "name_zh": "巴西 Candomblé 与 Umbanda",
+      "region": "美洲",
+      "context_notes": "两者和各支系待拆分；不把 Orixá 与其他传统自动合并。",
+      "queries": [
+        {
+          "query": "Candomblé Umbanda orixás aplicativo oficial",
+          "language": "pt",
+          "purpose": "products"
+        },
+        {
+          "query": "orixás Candomblé museu Brasil",
+          "language": "pt",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "haitian-vodou",
+      "name_zh": "海地 Vodou",
+      "region": "美洲",
+      "context_notes": "lwa 保留当地称谓；不与西非 Vodun 或约鲁巴直接等同。",
+      "queries": [
+        {
+          "query": "Vodou Haiti spiritual app official",
+          "language": "fr",
+          "purpose": "products"
+        },
+        {
+          "query": "lwa vodou musée Haïti",
+          "language": "fr",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "maya",
+      "name_zh": "玛雅诸传统",
+      "region": "美洲",
+      "context_notes": "区分当代玛雅社群与古代史料；传统历法不等同西方占星。",
+      "queries": [
+        {
+          "query": "calendario maya aplicación espiritual oficial",
+          "language": "es",
+          "purpose": "products"
+        },
+        {
+          "query": "Maya gods museum official",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "nahua",
+      "name_zh": "纳瓦诸传统",
+      "region": "美洲",
+      "context_notes": "保留具体社群及历史语境。",
+      "queries": [
+        {
+          "query": "nahua calendario aplicación espiritual",
+          "language": "es",
+          "purpose": "products"
+        },
+        {
+          "query": "Quetzalcoatl museo oficial",
+          "language": "es",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "andean",
+      "name_zh": "安第斯诸传统",
+      "region": "美洲",
+      "context_notes": "克丘亚、艾马拉及地方传统待细分。",
+      "queries": [
+        {
+          "query": "Pachamama espiritual aplicación oficial",
+          "language": "es",
+          "purpose": "products"
+        },
+        {
+          "query": "Pachamama museo Andes",
+          "language": "es",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "dine",
+      "name_zh": "Diné／纳瓦霍传统",
+      "region": "美洲",
+      "context_notes": "优先社群授权资料，不泛化为全部北美原住民传统。",
+      "queries": [
+        {
+          "query": "Navajo Dine cultural learning app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Dine spiritual traditions official tribal museum",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "maori",
+      "name_zh": "毛利诸传统",
+      "region": "大洋洲",
+      "context_notes": "保留 iwi 差异；atua 按文化语境解释；优先社群与公共机构。",
+      "queries": [
+        {
+          "query": "Māori spiritual cultural learning app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Māori atua Te Ara creation traditions",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "hawaiian",
+      "name_zh": "夏威夷原住民传统",
+      "region": "大洋洲",
+      "context_notes": "区分夏威夷社群资料与泛波利尼西亚商业叙事。",
+      "queries": [
+        {
+          "query": "Hawaiian cultural spiritual app official",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Pele Hawaiian deity official museum",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "aboriginal-australia",
+      "name_zh": "澳大利亚原住民各社群（待细分）",
+      "region": "大洋洲",
+      "context_notes": "必须按具体 Nation/语言社群细分；不收录未授权的受限知识。",
+      "queries": [
+        {
+          "query": "Aboriginal cultural learning app official community",
+          "language": "en",
+          "purpose": "products"
+        },
+        {
+          "query": "Aboriginal spirituality community authorized museum",
+          "language": "en",
+          "purpose": "entities"
+        }
+      ]
+    },
+    {
+      "slug": "turkish-coffee",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "region": "欧亚",
+      "context_notes": "民俗娱乐与宗教信仰分开；不推断咖啡占卜代表伊斯兰。",
+      "queries": [
+        {
+          "query": "Türk kahvesi fal yapay zeka uygulama resmi",
+          "language": "tr",
+          "purpose": "products"
+        },
+        {
+          "query": "coffee fortune telling app API official",
+          "language": "en",
+          "purpose": "integration"
+        }
+      ]
+    }
+  ],
+  "features": [
+    {
+      "slug": "birth-chart",
+      "name_zh": "出生图与命理排盘",
+      "user_need": "自我理解与文化体验"
+    },
+    {
+      "slug": "iching",
+      "name_zh": "易经／六爻解读",
+      "user_need": "面对不确定性时整理问题"
+    },
+    {
+      "slug": "tarot",
+      "name_zh": "塔罗／雷诺曼抽牌",
+      "user_need": "象征性反思"
+    },
+    {
+      "slug": "runes",
+      "name_zh": "符文学习／占卜",
+      "user_need": "文化学习与反思"
+    },
+    {
+      "slug": "compatibility",
+      "name_zh": "关系合盘／配对",
+      "user_need": "关系议题反思"
+    },
+    {
+      "slug": "daily-guidance",
+      "name_zh": "每日提示",
+      "user_need": "持续的反思习惯"
+    },
+    {
+      "slug": "numerology",
+      "name_zh": "数字象征／数字命理",
+      "user_need": "文化体验"
+    },
+    {
+      "slug": "calendar",
+      "name_zh": "传统历法与仪式日历",
+      "user_need": "文化节律与提醒"
+    },
+    {
+      "slug": "prayer",
+      "name_zh": "祈祷／诵念",
+      "user_need": "信仰依托与日常实践"
+    },
+    {
+      "slug": "meditation",
+      "name_zh": "冥想／正念练习",
+      "user_need": "情绪安顿与自我照顾"
+    },
+    {
+      "slug": "sacred-texts",
+      "name_zh": "经典学习与检索",
+      "user_need": "精神文化知识"
+    },
+    {
+      "slug": "ai-dialogue",
+      "name_zh": "AI 问答与陪伴",
+      "user_need": "随时整理问题与反思"
+    },
+    {
+      "slug": "journal",
+      "name_zh": "记录与复盘",
+      "user_need": "观察自身感受和变化"
+    },
+    {
+      "slug": "community",
+      "name_zh": "社群交流",
+      "user_need": "归属感"
+    },
+    {
+      "slug": "coffee-reading",
+      "name_zh": "咖啡占卜",
+      "user_need": "民俗娱乐与反思"
+    },
+    {
+      "slug": "omikuji",
+      "name_zh": "御神签／抽签",
+      "user_need": "仪式性文化体验"
+    },
+    {
+      "slug": "ifa-learning",
+      "name_zh": "Ifá 学习与数字工具",
+      "user_need": "传统学习与社群文化"
+    },
+    {
+      "slug": "sleep-audio",
+      "name_zh": "睡前音频",
+      "user_need": "日常放松"
+    },
+    {
+      "slug": "qibla-prayer-times",
+      "name_zh": "礼拜时间与朝向",
+      "user_need": "宗教日常实践"
+    },
+    {
+      "slug": "deity-knowledge",
+      "name_zh": "神祇与精神象征知识",
+      "user_need": "文化探索"
+    },
+    {
+      "slug": "cultural-learning",
+      "name_zh": "文化与象征学习",
+      "user_need": "文化探索与自我反思"
+    },
+    {
+      "slug": "reminders",
+      "name_zh": "提醒与练习日历",
+      "user_need": "持续练习与记录习惯"
+    }
+  ]
+}

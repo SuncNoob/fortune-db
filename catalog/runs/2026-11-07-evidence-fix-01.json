@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "run_id": "2026-11-07-evidence-fix-01",
+  "observed_at": "2026-11-07T08:07:40+00:00",
+  "status": "completed",
+  "notes": "仅更正 Sefaria summary 的字段级证据到本轮已读 API 指南（支持无需密钥的陈述），主页仍为主入口来源。未修改原冻结批次，无新搜索、新来源或新产品。",
+  "sources": [
+    {
+      "key": "existing-source-220",
+      "url": "https://sefaria.org/",
+      "title": "Sefaria 图书馆本轮复核",
+      "publisher": "Sefaria",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-11-07T08:06:09+00:00",
+      "published_at": null,
+      "summary": "根地址重定向至官方 texts 页面，可读经典分类、主题和学习日程入口；无需把图书馆发布状态继续留为未知。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "existing-source-221",
+      "url": "https://developers.sefaria.org/reference/getting-started",
+      "title": "Sefaria API Getting Started 本轮复核",
+      "publisher": "Sefaria",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "retrieved_at": "2026-11-07T08:06:09+00:00",
+      "published_at": null,
+      "summary": "官方文档说明当前已记录接口无需密钥或授权，列示版本、关联、日程、主题和语言路径；个别文本版本的再用权不能据开放接口推断。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://sefaria.org/",
+      "update_mode": "patch",
+      "source_key": "existing-source-220",
+      "field_sources": {
+        "summary": "existing-source-221"
+      }
+    }
+  ],
+  "entities": [],
+  "searches": [],
+  "insights": []
+}

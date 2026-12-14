@@ -1,0 +1,87 @@
+{
+  "sites": [
+    {
+      "url": "https://muslimpro.com/",
+      "name": "Muslim Pro / AiDeen",
+      "kind": "consumer_app",
+      "summary": "伊斯兰日常实践应用与 AiDeen 问答。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "独一神信仰的宗教实践，和占卜功能分开。",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Mobile"
+      ],
+      "source_key": "existing-source-12",
+      "traditions": [
+        "islam"
+      ],
+      "features": [
+        {
+          "slug": "ai-dialogue",
+          "details": "",
+          "source_key": "existing-source-12"
+        },
+        {
+          "slug": "community",
+          "details": "",
+          "source_key": "existing-source-12"
+        },
+        {
+          "slug": "prayer",
+          "details": "",
+          "source_key": "existing-source-12"
+        },
+        {
+          "slug": "qibla-prayer-times",
+          "details": "",
+          "source_key": "existing-source-12"
+        },
+        {
+          "slug": "sacred-texts",
+          "details": "",
+          "source_key": "existing-source-12"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-2a80961a2607db1cba6c",
+        "name": "Muslim Pro / AiDeen",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-12"
+      },
+      "field_sources": {
+        "summary": "existing-source-12",
+        "ai_status": "existing-source-12",
+        "verification_status": "existing-source-12",
+        "languages": "existing-source-12",
+        "countries": "existing-source-12",
+        "platforms": "existing-source-12",
+        "pricing_notes": "existing-source-12",
+        "personal_data_notes": "existing-source-12",
+        "wellbeing_notes": "existing-source-12"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-12",
+      "url": "https://www.muslimpro.com/",
+      "title": "Muslim Pro 官网",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "提供礼拜提醒、朝向、祈祷文、经典音频、社群以及 Ask AiDeen 问答入口。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

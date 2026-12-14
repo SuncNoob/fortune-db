@@ -1,0 +1,1030 @@
+{
+  "format_version": 1,
+  "run_id": "2026-11-08-daily-01",
+  "observed_at": "2026-11-08T01:02:19+00:00",
+  "status": "completed",
+  "notes": "实际执行12个计划与16个补充查询，保留28条不同查询执行。新增8个有官方资料与发布入口的产品／资源、1个候选及2个文化实体。尝试复核3个旧网站，其中Akan Calendar与Sufi Spirituality局部更新，Jain App读取失败只保留失败来源，旧字段未改动。发现公开塔罗API文档，未调用、下载或确认完整商业许可。原住民ICIP与宗教社群边界保留；无购买、账户申请、合作联系、私人数据输入或模型训练。",
+  "sources": [
+    {
+      "key": "akan",
+      "url": "https://kwasikonadu.info/apps",
+      "title": "Akan Calendar 本轮复核",
+      "publisher": "Dr Kwasi Konadu",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "作者说明公历转阿坎历法、42日周期与出生星期文化学习，另列翻译工具入口；未执行转换。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "jain-fail",
+      "url": "https://jainapp.com/",
+      "title": "Jain App 本轮读取失败",
+      "publisher": "Jain App",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "工具无法访问网站，本轮没有取得可读正文；保留数据库旧值，不更新为本轮已核实事实。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "sufi",
+      "url": "https://sufispirituality.com/download",
+      "title": "Sufi Spirituality 本轮复核",
+      "publisher": "Sufi Spirituality",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网列示引导冥想、文本讲座、每日智慧、离线下载及分级学习路径；未安装、下载或测试进度。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "intarot",
+      "url": "https://www.intarot.com/home",
+      "title": "Intarot 官方产品介绍",
+      "publisher": "Intarot",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示提问抽牌和不同图像版本的反思体验，声称 AI guides 创建大量卡片，并指向免费网页应用；未推断必有实时 AI 对话。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "intarot-runtime",
+      "url": "https://intarot.app/?ref=website_home",
+      "title": "Intarot 运行入口读取",
+      "publisher": "Intarot",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "从官网跟随免费网页应用链接，工具返回零行正文，未实际抽牌或验证随机过程。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "dilji",
+      "url": "https://diljilabs.com.au/",
+      "title": "Mamutjitji 开发者官方介绍",
+      "publisher": "Dilji Labs",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示与 Ngalia 机构、CSIRO 及 Kiwa 等合作的 Mamutjitji Story，含双语故事与游戏及两大商店入口。公司 AI 业务不作为该应用使用 AI 的证据。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "mamu-store",
+      "url": "https://apps.apple.com/au/app/mamutjitji-story/id6468971137",
+      "title": "Mamutjitji Story 澳大利亚 App Store",
+      "publisher": "Kiwa Digital Limited / Ngalia Heritage Research Council",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "免费 iPhone／iPad 学习应用，以双语叙述、动画、游戏和歌曲认识 antlion 与环境；界面语言列 English，开发者声明不收集数据。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "sharing-edu",
+      "url": "https://sharingstoriesfoundation.org/education/",
+      "title": "SharingStories Education",
+      "publisher": "SharingStories Foundation",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "介绍社群共同设计的 Jajoo Warrngara 课程；页面明确 ICIP 内容进一步使用需文化保管者明确同意，教师下载另有资料表单。",
+      "training_rights": "restricted",
+      "rights_notes": "页面说明版权和 Indigenous Cultural Intellectual Property 需进一步许可及相关文化保管者同意；未下载教材、故事、媒体或训练材料。"
+    },
+    {
+      "key": "jajoo",
+      "url": "https://jajoowarrngara.org/",
+      "title": "Jajoo Warrngara 文化课堂",
+      "publisher": "SharingStories Foundation",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示课程、双语互动书、影片、探索地图及文化协议，面向教师和不同 First Nations 社群；部分课程需注册计划。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "jajoo-faq",
+      "url": "https://jajoowarrngara.org/faqs/",
+      "title": "Jajoo Warrngara FAQs",
+      "publisher": "SharingStories Foundation",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "说明由非营利机构与原住民社群共建，强调文化多样性及本地社群与学校合作；公开介绍不是对外聚合内容许可。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "rules",
+      "url": "https://inayatiyya.org/40-rules-knighthood-of-purity-app/",
+      "title": "40 Rules 官方介绍",
+      "publisher": "Inayatiyya",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示1600日默观进度、指定起点、重复范围与可选里程碑通信；iOS免费，Android暂停。介绍称数据本地运行，需与政策并看。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "rules-store",
+      "url": "https://apps.apple.com/us/app/40-rules-knighthood-of-purity/id6751820405",
+      "title": "40 Rules App Store",
+      "publisher": "Kathleen Johnson / RageTech LLC / Inayatiyya",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "免费 iPhone／iPad 应用，英文，更新记录列示可选反思、个人日志和改为提示性质的24小时进度计时；没有试用。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "rules-privacy",
+      "url": "https://inayatiyya.org/knighthood-of-purity-app-privacy-policy/",
+      "title": "40 Rules 隐私政策",
+      "publisher": "Inayatiyya",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "政策列示自愿提供个人资料、可能收集匿名使用和设备信息及可选通知；不能以本地运行宣传概括为绝不处理数据。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。",
+      "published_at": "2025-09-20"
+    },
+    {
+      "key": "zambi",
+      "url": "https://www.zambi.com.br/",
+      "title": "Zambi 官方介绍",
+      "publisher": "Zambi",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示 Candomblé／Umbanda 日历、音频、图书、地图与社群的网页及移动入口；不把统一周历表当所有 terreiro 通行规范。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "zambi-store-fail",
+      "url": "https://play.google.com/store/apps/details?id=com.tukanos.axe",
+      "title": "Zambi 商店读取失败",
+      "publisher": "Zambi / Google Play",
+      "source_kind": "official_store",
+      "access_status": "blocked",
+      "summary": "实际跟随官网商店入口，工具报 Cache miss；没有读取移动版本或用户评论。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "zambi-privacy-fail",
+      "url": "https://www.zambi.com.br/privacidade",
+      "title": "Zambi 隐私页读取失败",
+      "publisher": "Zambi",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "从官网隐私链接打开失败，数据处理细节只能保留条款中已读的部分，未测试账户或删除。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "zambi-terms",
+      "url": "https://www.zambi.com.br/termos",
+      "title": "Zambi Terms of Use",
+      "publisher": "Zambi",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "条款列示可选自动续费 Premium、社群可见范围与技术服务商；限制批量提取及商业转售，并要求原创内容另获书面许可，实践权威仍属社群与祭司。",
+      "training_rights": "restricted",
+      "rights_notes": "个人使用许可不等于聚合内容或训练授权；未复制音频、仪式、草药配方、社区贴文或原创图像。"
+    },
+    {
+      "key": "telve",
+      "url": "https://telve.ai/",
+      "title": "Telve 官方介绍",
+      "publisher": "Trackify / Telve",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示 AI 杯照解读、逐步显示、朗读、保存、塔罗及梦日记；Android列示可用，iPhone仍审核。免费额度与包月价格为厂商当页说明。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "telve-privacy",
+      "url": "https://telve.ai/privacy/",
+      "title": "Telve Privacy Policy",
+      "publisher": "Telve / Trackify",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "杯照据称仅保存已选择保存的阅读，政策另列账户、设备和日志数据；Android广告测量与个性化自家广告是两个默认关闭的选择，未验证。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。",
+      "published_at": "2026-10-23"
+    },
+    {
+      "key": "fincanya-fail",
+      "url": "https://fincanya.ambientapp.ai/en/chatgpt",
+      "title": "Fincanya in ChatGPT 读取失败",
+      "publisher": "Fincanya / Ambient App",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "搜索发现入口，但实际打开工具报错，没有读到官方正文；不推断发布、MCP或开放API能力。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "suufi",
+      "url": "https://suufiapp.com/",
+      "title": "Suufi 官方介绍查询依据",
+      "publisher": "Suufi",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "页面列示泛伊斯兰习惯记录与 dhikr 工具；本轮未核实特定苏菲传承关系，不能仅凭品牌名归类为已核实苏菲产品。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "chabad",
+      "url": "https://www.chabad.org/kabbalah/article_cdo/aid/1337498/jewish/FAQ-Kabbala-Basics-2.htm",
+      "title": "FAQ Kabbala Basics 2",
+      "publisher": "Chabad.org",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "机构卡巴拉问答把 Ein Sof 解释为 The Infinite，并强调不可定义；仅保存其神学解释语境，不收集评论、提问者个人信息或复制回答。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "centro",
+      "url": "https://www.centroxangoluzdalapa.org/estudos/",
+      "title": "Centro Xangô Luz da Lapa 学习门户",
+      "publisher": "Centro Xangô Luz da Lapa",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "中心列示免费成员课程、活动和进度，公开微课演示无需注册且不记录学业进度；完整课程面向成员，未申请入学或进入学生区。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "fuxi",
+      "url": "https://www.dpm.org.cn/lemmas/239761.html",
+      "title": "伏羲词条",
+      "publisher": "故宫博物院",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "文博词条以古代传说人类始祖解释伏羲，列出别称及结网渔猎、卜八卦的叙事关联，不当历史或科学验证。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "bagua-shell",
+      "url": "https://www.th.gov.tw/Epaper_Content/237/8455/",
+      "title": "八卦牌文章正文未读取",
+      "publisher": "國史館臺灣文獻館",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "实际打开只返回跳转和页面外壳，未读到文章正文，不能凭搜索摘要新增八卦牌实体。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "amaravati",
+      "url": "https://alba.amaravati.org/dhamma/dhamma-reflections/what-is-buddhism/",
+      "title": "What is Buddhism",
+      "publisher": "Amaravati Lay Buddhist Association",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "该社群文章说明佛陀、礼敬与修习，强调佛陀并非创造神；此为特定上座部语境，不覆盖全部佛教传统。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "sikhri",
+      "url": "https://sikhri.org/articles/ikoankar",
+      "title": "IkOankar Unveiling Unity",
+      "publisher": "Sikh Research Institute / Inni Kaur",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "具名作者以神圣一体性和相互关联解释 IkOankar；既有实体不重复新增，个人神学随笔不当作全体锡克社群唯一观点。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "tarot-home",
+      "url": "https://tarotapi.dev/",
+      "title": "Tarot API 官方主页",
+      "publisher": "ekelen",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "发布牌名、描述与牌义的 REST API，链接开发者仓库和 SwaggerHub；来源标为 A. E. Waite 的1910年著作，未执行数据接口。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    },
+    {
+      "key": "tarot-doc",
+      "url": "https://github.com/ekelen/tarot-api",
+      "title": "Tarot API 开发者仓库文档",
+      "publisher": "ekelen",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "README列示按牌名、牌义关键词与随机取牌接口，随机数量上限78，并有数据文件再用说明；未下载数据，完整商业许可与素材权利未审核。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息、原始链接与自主短摘要；未取得模型训练授权。"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://apps.apple.com/au/app/mamutjitji-story/id6468971137",
+      "name": "Mamutjitji Story",
+      "kind": "consumer_app",
+      "source_key": "mamu-store",
+      "update_mode": "snapshot",
+      "summary": "Ngalia 语言及文化与科学学习应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "aboriginal-australia"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "列示 Ngalia 双语叙述、动画、游戏、歌曲与 antlion 环境学习；具体玩法未测试。",
+          "source_key": "mamu-store"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "Android"
+      ],
+      "pricing_notes": "澳大利亚 App Store 显示免费。",
+      "personal_data_notes": "商店开发者称不收集数据；实际行为未测试。",
+      "wellbeing_notes": "未独立验证产品效果；文化内容复用需另行审核。",
+      "product": {
+        "name": "Mamutjitji Story",
+        "availability": "vendor_listed",
+        "source_key": "mamu-store",
+        "context_notes": "合作与版权列 Ngalia Heritage Research Council／Kiwa；Ngalia 双语叙述与 English 商店界面元数据分开，公司 AI 业务不证明该应用用 AI。"
+      },
+      "additional_source_keys": [
+        "dilji"
+      ],
+      "field_sources": {
+        "platforms": "dilji"
+      }
+    },
+    {
+      "url": "https://jajoowarrngara.org/",
+      "name": "Jajoo Warrngara: The Culture Classroom",
+      "kind": "knowledge_platform",
+      "source_key": "jajoo",
+      "update_mode": "snapshot",
+      "summary": "面向教师、按具体 First Nations 社群组织的数字文化课堂。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "aboriginal-australia"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "社群合作课程、双语互动书、探索地图、文化协议；未进入或下载受限教学内容。",
+          "source_key": "jajoo"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "官网有免费计划与注册方案，非全部内容免账户开放，付费金额未核实。",
+      "personal_data_notes": "教师指南表单涉及姓名邮箱，课程有账户；未填表、注册或处理学生资料。",
+      "wellbeing_notes": "ICIP 内容再用需文化保管者进一步明确同意；不能外推为全部原住民文化统一课程。",
+      "product": {
+        "name": "Jajoo Warrngara: The Culture Classroom",
+        "availability": "vendor_listed",
+        "source_key": "jajoo"
+      },
+      "additional_source_keys": [
+        "sharing-edu",
+        "jajoo-faq"
+      ],
+      "field_sources": {
+        "personal_data_notes": "sharing-edu",
+        "wellbeing_notes": "sharing-edu"
+      }
+    },
+    {
+      "url": "https://inayatiyya.org/40-rules-knighthood-of-purity-app/",
+      "name": "40 Rules: Knighthood of Purity",
+      "kind": "consumer_app",
+      "source_key": "rules",
+      "update_mode": "snapshot",
+      "summary": "Inayatiyya 传承的默观进度与个人反思工具。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "sufism"
+      ],
+      "features": [
+        {
+          "slug": "daily-guidance",
+          "details": "按40条规则展开长期默观，可指定起点与重复范围；这不构成已证实的灵性成长效果。",
+          "source_key": "rules"
+        },
+        {
+          "slug": "journal",
+          "details": "商店更新记录列示可选逐日反思和个人日志，不强制输入反思。",
+          "source_key": "rules"
+        },
+        {
+          "slug": "reminders",
+          "details": "进度和提醒列示；24小时计时已改为提示而非硬性等待。",
+          "source_key": "rules"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "pricing_notes": "机构和美国 App Store 列免费；Android 当前暂停，不算已支持平台。",
+      "personal_data_notes": "介绍称本地运行，政策仍列示可能收集匿名使用和设备信息、自愿提供资料；可选里程碑通信和实际数据流未测试。",
+      "wellbeing_notes": "未独立验证产品效果；文化内容复用需另行审核。",
+      "product": {
+        "name": "40 Rules: Knighthood of Purity",
+        "availability": "vendor_listed",
+        "source_key": "rules",
+        "context_notes": "官网商店链接对应 Kathleen Johnson／RageTech 产品；不与其他40 Rules或苏菲工具合并。"
+      },
+      "additional_source_keys": [
+        "rules-store",
+        "rules-privacy"
+      ],
+      "field_sources": {
+        "languages": "rules-store",
+        "personal_data_notes": "rules-privacy"
+      }
+    },
+    {
+      "url": "https://www.zambi.com.br/",
+      "name": "Zambi",
+      "kind": "consumer_app",
+      "source_key": "zambi",
+      "update_mode": "snapshot",
+      "summary": "巴西 Candomblé／Umbanda 文化与社群应用及网页入口。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "afro-brazilian"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "厂商列示 orixás 日历，不作为全部社群统一礼仪表。",
+          "source_key": "zambi"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "音频、图书与 terreiro 地图入口；未播放、复制仪式或草药配方。",
+          "source_key": "zambi"
+        },
+        {
+          "slug": "community",
+          "details": "条款列示社群、成员空间及消息，不读取用户内容。",
+          "source_key": "zambi"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "pt-BR"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "pricing_notes": "基础内容免费，条款列可选自动续费 Premium；具体价格未核实。",
+      "personal_data_notes": "条款提及账户、公开贴文与成员会话及技术服务商；隐私页读取失败，未验证数据流。",
+      "wellbeing_notes": "条款强调实际宗教权威属于各 terreiro 与祭司，限制内容商业利用和批量提取；未取得聚合授权。",
+      "product": {
+        "name": "Zambi",
+        "availability": "vendor_listed",
+        "source_key": "zambi"
+      },
+      "additional_source_keys": [
+        "zambi-store-fail",
+        "zambi-terms",
+        "zambi-privacy-fail"
+      ],
+      "field_sources": {
+        "pricing_notes": "zambi-terms",
+        "personal_data_notes": "zambi-terms",
+        "wellbeing_notes": "zambi-terms"
+      }
+    },
+    {
+      "url": "https://telve.ai/",
+      "name": "Telve",
+      "kind": "consumer_app",
+      "source_key": "telve",
+      "update_mode": "snapshot",
+      "summary": "杯照、塔罗及梦日记的 AI 解读产品。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "turkish-coffee",
+        "tarot",
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "coffee-reading",
+          "details": "厂商列示杯照识别，先简短后完整、可朗读保存分享；识别和拒绝非杯照未测试。",
+          "source_key": "telve"
+        },
+        {
+          "slug": "tarot",
+          "details": "官网列每日牌与牌阵解释。",
+          "source_key": "telve"
+        },
+        {
+          "slug": "journal",
+          "details": "梦日记与重复符号功能为厂商自述。",
+          "source_key": "telve"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en",
+        "tr",
+        "ar",
+        "bs",
+        "sr",
+        "hr",
+        "sq",
+        "mk",
+        "el",
+        "fa",
+        "de",
+        "fr",
+        "es",
+        "ro",
+        "bg"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "官网称首次杯照免账户免费，免费账户另有额度；列10次$4.99或$6.99/月，币种和当前结账以商店为准，未购买。",
+      "personal_data_notes": "政策称杯照经服务器处理，只有主动保存才保留且不用于训练；另有账户、设备日志及两项默认关闭的Android广告选择，未测试。",
+      "wellbeing_notes": "官网定位反思娱乐；iPhone 仍审核，不算已发布；未上传杯照或接受个性解读。",
+      "product": {
+        "name": "Telve",
+        "availability": "vendor_listed",
+        "source_key": "telve",
+        "context_notes": "语言为官网列示阅读内容语言，不等于逐项测试界面；照片政策不概括为所有数据不收集。"
+      },
+      "additional_source_keys": [
+        "telve-privacy"
+      ],
+      "field_sources": {
+        "personal_data_notes": "telve-privacy"
+      }
+    },
+    {
+      "url": "https://www.intarot.com/home",
+      "name": "Intarot",
+      "kind": "web_tool",
+      "source_key": "intarot",
+      "update_mode": "snapshot",
+      "summary": "由不同图像牌组引导自我反思的塔罗网页工具。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "tarot"
+      ],
+      "features": [
+        {
+          "slug": "tarot",
+          "details": "厂商列提问、看不同图像版本的牌并反思感受；AI生成牌组不等同已验证实时对话。",
+          "source_key": "intarot"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "官网链接称免费网页应用；实际页面本轮零正文，其他收费未知。",
+      "personal_data_notes": "问题处理、留存及AI供应商未核实。",
+      "wellbeing_notes": "未独立验证产品效果；文化内容复用需另行审核。",
+      "product": {
+        "name": "Intarot",
+        "availability": "vendor_listed",
+        "source_key": "intarot"
+      },
+      "additional_source_keys": [
+        "intarot-runtime"
+      ]
+    },
+    {
+      "url": "https://www.centroxangoluzdalapa.org/estudos/",
+      "name": "Centro Xangô Luz da Lapa 学习门户",
+      "kind": "knowledge_platform",
+      "source_key": "centro",
+      "update_mode": "snapshot",
+      "summary": "特定 Umbanda 宗教中心的学习门户与公开介绍。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "afro-brazilian"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "列示成员课程、活动、进度与证书；公开微课演示称免注册且无学业进度记录，未操作演示。",
+          "source_key": "centro"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "pt-BR"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "页面列免费，但完整课程面向中心成员；未申请资格或注册。",
+      "personal_data_notes": "有入学表单和学生入口；未提供姓名邮箱或进入学生区。",
+      "wellbeing_notes": "页面70%等为示意界面，不能当作真实用户进度或学习成效；不外推全部Umbanda。",
+      "product": {
+        "name": "Centro Xangô Luz da Lapa 学习门户",
+        "availability": "vendor_listed",
+        "source_key": "centro"
+      }
+    },
+    {
+      "url": "https://tarotapi.dev/",
+      "name": "Tarot API（ekelen）",
+      "kind": "api_provider",
+      "source_key": "tarot-home",
+      "update_mode": "snapshot",
+      "summary": "Rider-Waite-Smith 牌名和牌义的开发者 REST API。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "tarot"
+      ],
+      "features": [
+        {
+          "slug": "tarot",
+          "details": "发布牌名、描述与牌义数据接口；非个性化预测或AI问答。",
+          "source_key": "tarot-home"
+        }
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://github.com/ekelen/tarot-api",
+          "source_key": "tarot-doc",
+          "auth_notes": "示例未展示认证；不能据省略认定无密钥，未调用。",
+          "licensing_notes": "README欢迎数据文件用于项目，但完整代码、文字和图片权利及商业托管条件仍待审核；未下载。"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "API"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "文档示例只需牌名、关键词或数量；未发送任何请求或用户数据。",
+      "wellbeing_notes": "未独立验证产品效果；文化内容复用需另行审核。",
+      "product": {
+        "name": "Tarot API（ekelen）",
+        "availability": "vendor_listed",
+        "source_key": "tarot-home"
+      },
+      "additional_source_keys": [
+        "tarot-doc"
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://github.com/ekelen/tarot-api",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "只核实网页与README的端点说明；未访问数据端点、下载语料、安装代码或获完整商业／训练许可。"
+        }
+      ]
+    },
+    {
+      "url": "https://fincanya.ambientapp.ai/en/chatgpt",
+      "name": "Fincanya in ChatGPT（候选）",
+      "kind": "web_tool",
+      "source_key": "fincanya-fail",
+      "update_mode": "snapshot",
+      "summary": "搜索发现的咖啡占卜入口，官方正文读取失败，发布和对接能力未核实。",
+      "ai_status": "unknown",
+      "verification_status": "candidate",
+      "traditions": [
+        "turkish-coffee"
+      ],
+      "features": [],
+      "integrations": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "未独立验证产品效果；文化内容复用需另行审核。",
+      "product": {
+        "name": "Fincanya in ChatGPT",
+        "availability": "unverified",
+        "source_key": "fincanya-fail",
+        "context_notes": "不能据入口名称推断OpenAI收录、可用MCP或公开API。"
+      }
+    },
+    {
+      "url": "https://kwasikonadu.info/apps",
+      "update_mode": "patch",
+      "source_key": "akan",
+      "summary": "作者列示公历转换、42日历法周期及出生星期相关文化学习；未试用转换。",
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "作者列示公历日期转换为 Akan 日期与42日周期。",
+          "source_key": "akan"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "作者提供出生星期、称名和相关文化语境说明，不代表全部阿坎社群统一解释。",
+          "source_key": "akan"
+        }
+      ]
+    },
+    {
+      "url": "https://sufispirituality.com/download",
+      "update_mode": "patch",
+      "source_key": "sufi",
+      "summary": "官网列示苏菲文本、引导冥想、每日智慧、离线资源及分级学习路径，使用过程未实测。",
+      "features": [
+        {
+          "slug": "daily-guidance",
+          "details": "官网列每日智慧与引文。",
+          "source_key": "sufi"
+        },
+        {
+          "slug": "meditation",
+          "details": "列引导冥想音频，可下载离线但本轮未下载。",
+          "source_key": "sufi"
+        },
+        {
+          "slug": "sacred-texts",
+          "details": "列苏菲文本、讲座、文章及分级学习路径；未确认文本版本与再用权。",
+          "source_key": "sufi"
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "slug": "ein-sof",
+      "name_zh": "Ein Sof（无限之神圣概念）",
+      "native_name": "Ein Sof",
+      "aliases": [
+        "The Infinite"
+      ],
+      "entity_type": "divine_concept",
+      "summary": "Chabad 卡巴拉问答以不可定义的无限解释 Ein Sof。",
+      "context_notes": "特定机构与传统的神学表述，不视为与独一神并列的另一位神，也不等同全部犹太教的唯一框架。",
+      "source_key": "chabad",
+      "traditions": [
+        "judaism"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "fuxi",
+      "name_zh": "伏羲",
+      "native_name": "伏羲",
+      "aliases": [
+        "伏戏",
+        "宓牺",
+        "庖牺"
+      ],
+      "entity_type": "ancestor",
+      "summary": "故宫词条将伏羲描述为古代传说中的人类始祖，与渔猎和卜八卦叙事相连。",
+      "context_notes": "按传说始祖形象记录，不当作已证实历史人物、生物祖先或预测能力依据；与女娲等实体不合并。",
+      "source_key": "fuxi",
+      "traditions": [
+        "yi"
+      ],
+      "verification_status": "source_checked"
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 46,
+      "outcome": "found",
+      "notes": "实际搜索Sefaria等线索，补查并打开Chabad机构问答，新增限定语境的Ein Sof；不采集用户评论或语料库。"
+    },
+    {
+      "query_id": 2,
+      "outcome": "found",
+      "notes": "补查打开故宫伏羲词条；八卦牌文章只返回外壳，没有按摘要建实体。"
+    },
+    {
+      "query_id": 59,
+      "outcome": "found",
+      "notes": "葡语搜索和补查取得Zambi及特定Umbanda中心门户；仪式权威和复用许可分开。"
+    },
+    {
+      "query_id": 55,
+      "outcome": "no_verified_result",
+      "notes": "英／法补查仅有已有产品、旅游或二手报道，没有可靠新Vodun数字产品正文，不混同海地Vodou或Umbanda。"
+    },
+    {
+      "query_id": 32,
+      "outcome": "no_verified_result",
+      "notes": "执行计划及多次限定博物馆补查，未取得足够Zeus新实体正文；已有Athena不重复，未用搜索摘要强建。"
+    },
+    {
+      "query_id": 75,
+      "outcome": "found",
+      "notes": "读Ngalia产品开发者、商店、SharingStories和Jajoo官网，记录特定社群与ICIP边界。"
+    },
+    {
+      "query_id": 18,
+      "outcome": "found",
+      "notes": "补查读Amaravati lay association机构文章，只记录其上座部语境，不强建创造神。"
+    },
+    {
+      "query_id": 24,
+      "outcome": "found",
+      "notes": "补查并读SikhRI具名文章，既有Ik Onkar不重复新增；个人神学文章不作全体统一解释。"
+    },
+    {
+      "query_id": 27,
+      "outcome": "found",
+      "notes": "读Intarot官网与零正文运行入口；补查到tarotapi.dev官方主页和开发者文档，未调用。"
+    },
+    {
+      "query_id": 77,
+      "outcome": "found",
+      "notes": "实际土耳其语搜索，打开Telve及政策；iPhone待审核与Android厂商列示区分。"
+    },
+    {
+      "query_id": 43,
+      "outcome": "found",
+      "notes": "读Inayatiyya官方40 Rules、商店与政策；Suufi只有泛伊斯兰介绍，不据名称认定苏菲传承。"
+    },
+    {
+      "query_id": 5,
+      "outcome": "no_verified_result",
+      "notes": "中文计划查询未取得可新建的道教AI／修习产品正文；不拿其他宗教或仅泛命理品牌代替道教来源。"
+    },
+    {
+      "query": "Umbanda aplicativo oficial estudar orixás",
+      "tradition": "afro-brazilian",
+      "language": "pt",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "取得Zambi与Centro原站，未把已收录Terreiro AI重复新增。"
+    },
+    {
+      "query": "Bénin Vodun application mobile officiel",
+      "tradition": "vodun",
+      "language": "fr",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "有二手Culture Vodun媒体报道和旅游线索，未取得可靠原产品官方正文。"
+    },
+    {
+      "query": "SharingStories Jajoo Warrngara digital learning official",
+      "tradition": "aboriginal-australia",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "读机构教育说明、Jajoo原站与FAQ，明确ICIP进一步同意要求。"
+    },
+    {
+      "query": "易经 八卦 象征 博物馆",
+      "tradition": "yi",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定npm.gov.tw、hk.art.museum、chnmuseum.cn初查未形成可靠新符号正文。"
+    },
+    {
+      "query": "Ein Sof",
+      "tradition": "judaism",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "限定chabad.org后读其FAQ解释，保留神学语境。"
+    },
+    {
+      "query": "Zeus museum god",
+      "tradition": "greco-roman",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定namuseum.gr、metmuseum.org未取得足够新Zeus正文。"
+    },
+    {
+      "query": "Sufi dhikr app Inayatiyya official",
+      "tradition": "sufism",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "找到并读机构40 Rules产品、商店及政策。"
+    },
+    {
+      "query": "Ik Onkar",
+      "tradition": "sikh",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定sikhri.org、sgpc.net的初查未形成足够新正文，后续补查取得具名文章。"
+    },
+    {
+      "query": "Zeus Olympios museum statue god",
+      "tradition": "greco-roman",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定metmuseum.org、namuseum.gr再查仍未取得足够新实体正文。"
+    },
+    {
+      "query": "八卦 伏羲 故宮 文物",
+      "tradition": "yi",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "实际打开故宫伏羲正文；台湾文献馆页面外壳不作文章内容依据。"
+    },
+    {
+      "query": "Ik Oankar",
+      "tradition": "sikh",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定sikhri.org查询本次未取得可用正文；下一次长查询后展开文章。"
+    },
+    {
+      "query": "Buddha not creator god",
+      "tradition": "theravada",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "限定amaravati.org、abhayagiri.org，读lay association文章，限定其自身语境。"
+    },
+    {
+      "query": "Zeus",
+      "tradition": "greco-roman",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限定theacropolismuseum.gr仍未取得足够直接知识正文。"
+    },
+    {
+      "query": "Ik Oankar SikhRI Sikh one creative",
+      "tradition": "sikh",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "找到SikhRI IkOankar具名文章并单独打开。"
+    },
+    {
+      "query": "tarot API documentation official github",
+      "tradition": "tarot",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "found",
+      "notes": "打开ekelen官方仓库与其相互链接的tarotapi.dev主页；没有调用示例端点。"
+    },
+    {
+      "query": "Fincanya ChatGPT MCP API official",
+      "tradition": "turkish-coffee",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "no_verified_result",
+      "notes": "未取得该产品可靠官方MCP或API文档，入口读取失败，保持候选。"
+    }
+  ],
+  "insights": []
+}

@@ -1,0 +1,120 @@
+{
+  "run_id": "2026-10-19-daily-01",
+  "run_status": "completed",
+  "counts": {
+    "search_executions": 26,
+    "site_observations": 11,
+    "entity_observations": 5,
+    "integration_checks": 1,
+    "import_receipts": 1
+  },
+  "patch_preservation": {
+    "https://aiching.app/": {
+      "unreviewed_fields": [
+        "name",
+        "kind",
+        "ai_status",
+        "verification_status",
+        "personal_data_notes",
+        "wellbeing_notes",
+        "languages",
+        "countries",
+        "platforms",
+        "traditions",
+        "integrations"
+      ],
+      "fields_preserved": true,
+      "evidence_preserved": true,
+      "product_key_preserved": true
+    },
+    "https://costarastrology.com/": {
+      "unreviewed_fields": [
+        "name",
+        "kind",
+        "ai_status",
+        "pricing_notes",
+        "languages",
+        "countries",
+        "traditions",
+        "integrations"
+      ],
+      "fields_preserved": true,
+      "evidence_preserved": true,
+      "product_key_preserved": true
+    },
+    "https://vedastro.org/": {
+      "unreviewed_fields": [
+        "name",
+        "kind",
+        "languages",
+        "countries",
+        "platforms",
+        "traditions"
+      ],
+      "fields_preserved": true,
+      "evidence_preserved": true,
+      "product_key_preserved": true
+    }
+  },
+  "payload_hash_matches_receipt": true,
+  "vedastro_integration": [
+    {
+      "site_id": 20,
+      "mode": "api",
+      "url": "https://github.com/VedAstro/vedastro-api-examples",
+      "documentation_status": "documented",
+      "commercial_permission": "unknown",
+      "credentials_status": "not_required",
+      "functional_test": "not_tested",
+      "checked_at": "2026-10-19T02:09:13+00:00",
+      "readiness": "needs_permission"
+    }
+  ],
+  "export_products": 71,
+  "candidates_excluded": true,
+  "available_inside_aggregator": false,
+  "training_examples": 0,
+  "cultures_without_verified_product": [
+    {
+      "slug": "andean",
+      "name_zh": "安第斯诸传统"
+    },
+    {
+      "slug": "daoism",
+      "name_zh": "道教"
+    },
+    {
+      "slug": "mesopotamia",
+      "name_zh": "古代两河流域传统"
+    }
+  ],
+  "post_backup": "C:\\Users\\ac_marko_test\\fortune-db\\backups\\20261019-101008-5d4ae6ee.sqlite3",
+  "post_backup_integrity": "ok",
+  "before_after_counts": {
+    "sites": {
+      "before": 70,
+      "after": 78
+    },
+    "products": {
+      "before": 69,
+      "after": 77
+    },
+    "entities": {
+      "before": 38,
+      "after": 43
+    },
+    "sources": {
+      "before": 158,
+      "after": 183
+    },
+    "search_executions": {
+      "before": 113,
+      "after": 139
+    },
+    "training_examples": {
+      "before": 0,
+      "after": 0
+    }
+  },
+  "pre_backup_integrity": "ok"
+}

@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.d(t,{z:function(){return o}});var n=r(85893),a=r(99369),i=r(90512);let o=e=>{let{className:t,shengxiao:r,size:o="lg"}=e;if(r){let e=(0,a.gM)(r);return(0,n.jsx)("img",{src:"/images/chinese-zodiac/".concat(e,"@2x.png"),alt:r,className:(0,i.Z)("sm"===o?"h-9 w-9":"lg"===o?"h-10 w-10":"h-16 w-16",t)})}return null}})

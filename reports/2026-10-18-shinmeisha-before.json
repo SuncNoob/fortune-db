@@ -1,0 +1,74 @@
+{
+  "sites": [
+    {
+      "url": "https://shinmeisha.or.jp/omikuji/",
+      "name": "所澤神明社 Web 御神签",
+      "kind": "web_tool",
+      "summary": "日本神社官网的在线御神签。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "",
+      "languages": [
+        "ja"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "source_key": "existing-source-18",
+      "traditions": [
+        "shinto"
+      ],
+      "features": [
+        {
+          "slug": "omikuji",
+          "details": "",
+          "source_key": "existing-source-18"
+        },
+        {
+          "slug": "prayer",
+          "details": "",
+          "source_key": "existing-source-18"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-df364f30eef25b288bc8",
+        "name": "所澤神明社 Web 御神签",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-18"
+      },
+      "field_sources": {
+        "summary": "existing-source-18",
+        "ai_status": "existing-source-18",
+        "verification_status": "existing-source-18",
+        "languages": "existing-source-18",
+        "countries": "existing-source-18",
+        "platforms": "existing-source-18",
+        "pricing_notes": "existing-source-18",
+        "personal_data_notes": "existing-source-18",
+        "wellbeing_notes": "existing-source-18"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-18",
+      "url": "https://www.shinmeisha.or.jp/omikuji/",
+      "title": "所澤神明社网络御神签",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "神社官网提供祈祷后的网页抽签入口。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

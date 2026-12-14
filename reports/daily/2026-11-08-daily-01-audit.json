@@ -1,0 +1,103 @@
+{
+  "run_id": "2026-11-08-daily-01",
+  "patches": [
+    {
+      "url": "https://kwasikonadu.info/apps",
+      "changed_fields": [
+        "summary",
+        "features"
+      ],
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true
+    },
+    {
+      "url": "https://jainapp.com/",
+      "action": "blocked; no mutation",
+      "all_fields_and_evidence_unchanged": true
+    },
+    {
+      "url": "https://sufispirituality.com/download",
+      "changed_fields": [
+        "summary",
+        "features"
+      ],
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true
+    }
+  ],
+  "receipt_hash_matches": true,
+  "receipt": {
+    "entities_in_batch": 2,
+    "new_entities": 2,
+    "new_sites": 9,
+    "new_sources": 29,
+    "replayed": false,
+    "run_id": "2026-11-08-daily-01",
+    "sites_in_batch": 11
+  },
+  "app_products": 94,
+  "all_aggregator_capabilities_disabled": true,
+  "new_candidate_excluded": true,
+  "new_api_checks": [
+    {
+      "site_id": 103,
+      "mode": "api",
+      "url": "https://github.com/ekelen/tarot-api",
+      "documentation_status": "documented",
+      "commercial_permission": "unknown",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested",
+      "checked_at": "2026-11-08T01:02:19+00:00",
+      "readiness": "needs_permission"
+    }
+  ],
+  "backups": [
+    {
+      "path": "C:\\Users\\ac_marko_test\\fortune-db\\backups\\20261108-085725-6cd534a9.sqlite3",
+      "integrity": "ok",
+      "run_status": "not_started"
+    },
+    {
+      "path": "C:\\Users\\ac_marko_test\\fortune-db\\backups\\20261108-090534-455348cb.sqlite3",
+      "integrity": "ok",
+      "run_status": "completed"
+    }
+  ],
+  "counts": {
+    "sites": 104,
+    "traditions": 39,
+    "entities": 55,
+    "features": 22,
+    "sources": 276,
+    "search_queries": 182,
+    "search_executions": 212,
+    "research_runs": 11,
+    "site_observations": 137,
+    "insights": 12,
+    "training_examples": 0,
+    "products": 103,
+    "field_claims": 1441,
+    "entity_observations": 37,
+    "integration_checks": 18,
+    "import_receipts": 10,
+    "verified_sites": 96,
+    "documented_api_sites": 11,
+    "cultures_with_verified_sites": 39,
+    "trial_ready_integrations": 1
+  },
+  "final_verification": {
+    "status": "passed",
+    "checked_at": "2026-11-08T01:09:59+00:00",
+    "json_files_checked": 15,
+    "markdown_reports_checked": 3,
+    "export_table_counts_match_database": true,
+    "receipt_hash_matches": true,
+    "query_executions": 28,
+    "app_products": 94,
+    "candidate_excluded": true,
+    "training_examples": 0,
+    "integrity": "ok",
+    "foreign_key_errors": [],
+    "running_runs": []
+  }
+}

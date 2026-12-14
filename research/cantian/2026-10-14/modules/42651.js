@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.d(t,{h:function(){return l}});var n=r(67294),a=r(73935),i=r(75320),o=r(9981),s=r(85893),l=n.forwardRef((e,t)=>{let{container:r,...l}=e,[c,u]=n.useState(!1);(0,o.b)(()=>u(!0),[]);let d=r||c&&globalThis?.document?.body;return d?a.createPortal((0,s.jsx)(i.WV.div,{...l,ref:t}),d):null});l.displayName="Portal"})

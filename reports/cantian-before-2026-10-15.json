@@ -1,0 +1,68 @@
+{
+  "sites": [
+    {
+      "url": "https://cantian.ai/",
+      "name": "Cantian AI",
+      "kind": "consumer_app",
+      "summary": "以八字资料支持个性化 AI 陪伴的应用。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "应用商店显示免费及应用内购买。",
+      "personal_data_notes": "厂商称处理八字、个人资料与对话记忆；隐私条款待进一步核实。",
+      "wellbeing_notes": "",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS"
+      ],
+      "source_key": "existing-source-5",
+      "traditions": [
+        "bazi",
+        "yi"
+      ],
+      "features": [
+        {
+          "slug": "ai-dialogue",
+          "details": "",
+          "source_key": "existing-source-5"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-ca8c7eaafc8f7041d554",
+        "name": "Cantian AI",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-5"
+      },
+      "field_sources": {
+        "summary": "existing-source-5",
+        "ai_status": "existing-source-5",
+        "verification_status": "existing-source-5",
+        "languages": "existing-source-5",
+        "countries": "existing-source-5",
+        "platforms": "existing-source-5",
+        "pricing_notes": "existing-source-5",
+        "personal_data_notes": "existing-source-5",
+        "wellbeing_notes": "existing-source-5"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-5",
+      "url": "https://apps.apple.com/us/app/cantian-ai-bazi-i-ching-ai/id6746296534",
+      "title": "Cantian AI 官方应用商店说明",
+      "publisher": "",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "厂商称以八字信息建立个性化 AI 对话，并有多种角色与记忆功能；商店展示应用内购买。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

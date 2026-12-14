@@ -1,0 +1,63 @@
+{
+  "run_id": "2026-10-18-daily-01",
+  "run_status": "completed",
+  "counts": {
+    "search_executions": 21,
+    "site_observations": 12,
+    "entity_observations": 5,
+    "integration_checks": 1,
+    "import_receipts": 1
+  },
+  "patch_preservation": {
+    "shinmeisha": {
+      "fields_preserved": true,
+      "evidence_preserved": true,
+      "product_key_preserved": true
+    },
+    "faladdin": {
+      "fields_preserved": true,
+      "evidence_preserved": true,
+      "product_key_preserved": true
+    },
+    "astro": {
+      "fields_preserved": true,
+      "evidence_preserved": true,
+      "product_key_preserved": true
+    }
+  },
+  "payload_hash_matches_receipt": true,
+  "sdk_integration": [
+    {
+      "site_id": 70,
+      "mode": "sdk",
+      "url": "https://astro.com/swisseph/swephprg.htm",
+      "documentation_status": "documented",
+      "commercial_permission": "unknown",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested",
+      "checked_at": "2026-10-18T01:05:25+00:00",
+      "readiness": "needs_permission"
+    }
+  ],
+  "export_products": 62,
+  "all_new_products_exported": true,
+  "candidates_excluded": true,
+  "available_inside_aggregator": false,
+  "training_examples": 0,
+  "cultures_without_verified_product": [
+    {
+      "slug": "andean",
+      "name_zh": "安第斯诸传统"
+    },
+    {
+      "slug": "daoism",
+      "name_zh": "道教"
+    },
+    {
+      "slug": "mesopotamia",
+      "name_zh": "古代两河流域传统"
+    }
+  ],
+  "post_backup": "C:\\Users\\ac_marko_test\\fortune-db\\backups\\20261018-090833-ee30f0ae.sqlite3",
+  "post_backup_integrity": "ok"
+}

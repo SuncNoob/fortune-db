@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-12-14-daily-01",
+  "sites_in_batch": 10,
+  "entities_in_batch": 6,
+  "new_sites": 7,
+  "new_entities": 6,
+  "new_sources": 40,
+  "replayed": false
+}

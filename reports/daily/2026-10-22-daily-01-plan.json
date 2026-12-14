@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-10-22T02:23:07+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 64,
+      "tradition_slug": "maya",
+      "language": "en",
+      "query": "Maya gods museum official",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "玛雅诸传统",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 34,
+      "tradition_slug": "celtic",
+      "language": "en",
+      "query": "Celtic deity museum Brigid",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "凯尔特诸传统",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 42,
+      "tradition_slug": "islam",
+      "language": "en",
+      "query": "Allah divine names official Islamic institution",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "伊斯兰传统",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 52,
+      "tradition_slug": "yoruba-ifa",
+      "language": "en",
+      "query": "Orunmila Ifa UNESCO official",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "约鲁巴 Ifá 与 Òrìṣà",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 4,
+      "tradition_slug": "bazi",
+      "language": "zh",
+      "query": "八字 紫微斗数 API 开发 文档",
+      "purpose": "integration",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "八字与紫微斗数",
+      "verified_sites": 5,
+      "last_executed": null
+    },
+    {
+      "id": 15,
+      "tradition_slug": "tibetan-buddhism",
+      "language": "en",
+      "query": "Tibetan Buddhism meditation app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "藏传佛教",
+      "verified_sites": 2,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 71,
+      "tradition_slug": "maori",
+      "language": "en",
+      "query": "Māori spiritual cultural learning app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "毛利诸传统",
+      "verified_sites": 2,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 23,
+      "tradition_slug": "sikh",
+      "language": "en",
+      "query": "Sikh Gurbani app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "锡克教",
+      "verified_sites": 1,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 25,
+      "tradition_slug": "western-astrology",
+      "language": "en",
+      "query": "AI astrology horoscope app official website",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "西方占星",
+      "verified_sites": 11,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 77,
+      "tradition_slug": "turkish-coffee",
+      "language": "tr",
+      "query": "Türk kahvesi fal yapay zeka uygulama resmi",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 4,
+      "last_executed": "2026-10-18T01:05:25+00:00"
+    },
+    {
+      "id": 66,
+      "tradition_slug": "nahua",
+      "language": "es",
+      "query": "Quetzalcoatl museo oficial",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "纳瓦诸传统",
+      "verified_sites": 3,
+      "last_executed": null
+    },
+    {
+      "id": 38,
+      "tradition_slug": "wicca",
+      "language": "en",
+      "query": "Wicca official organization beliefs deity",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "威卡与当代异教",
+      "verified_sites": 2,
+      "last_executed": null
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 21,
+      "name": "OpenIfá",
+      "url": "https://openifa.com/consult",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 1,
+      "name": "Labyrinthos",
+      "url": "https://labyrinthos.co/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 2,
+      "name": "NanYi / YiMatrix（卜瓜）",
+      "url": "https://nayi.net/en",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "memoryPuzzle": "passed",
+  "choiceEffects": "passed",
+  "progressiveText": "passed",
+  "culturalLink": "passed",
+  "collection": "passed",
+  "layouts": [
+    {
+      "width": 320,
+      "scrollWidth": 288,
+      "clientWidth": 288,
+      "buttonHeights": [
+        79,
+        79,
+        79
+      ]
+    },
+    {
+      "width": 736,
+      "scrollWidth": 704,
+      "clientWidth": 704,
+      "buttonHeights": [
+        79,
+        79,
+        79
+      ]
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 992,
+      "clientWidth": 992,
+      "buttonHeights": [
+        79,
+        79,
+        79
+      ]
+    }
+  ],
+  "consoleErrors": []
+}

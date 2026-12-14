@@ -1,0 +1,1 @@
+(function(e,t,r){r.d(t,{Z:function(){return n}});let n=(0,r(31134).Z)("ChevronUp",[["path",{d:"m18 15-6-6-6 6",key:"153udz"}]])})

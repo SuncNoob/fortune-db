@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-10-15T01:02:17+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 6,
+      "tradition_slug": "daoism",
+      "language": "zh",
+      "query": "道教 三清 神祇 宫观 官网",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "道教",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 23,
+      "tradition_slug": "sikh",
+      "language": "en",
+      "query": "Sikh Gurbani app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "锡克教",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 32,
+      "tradition_slug": "greco-roman",
+      "language": "en",
+      "query": "Greek Roman gods museum Athena Zeus",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "古希腊与古罗马传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 47,
+      "tradition_slug": "zoroastrian",
+      "language": "en",
+      "query": "Zoroastrian prayer app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "琐罗亚斯德教",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 55,
+      "tradition_slug": "vodun",
+      "language": "en",
+      "query": "Vodun spiritual app Benin official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "西非 Vodun 诸传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 61,
+      "tradition_slug": "haitian-vodou",
+      "language": "fr",
+      "query": "Vodou Haiti spiritual app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "海地 Vodou",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 73,
+      "tradition_slug": "hawaiian",
+      "language": "en",
+      "query": "Hawaiian cultural spiritual app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "夏威夷原住民传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 13,
+      "tradition_slug": "zen",
+      "language": "en",
+      "query": "Zen Buddhist mindfulness meditation app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "禅宗与正念实践",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 78,
+      "tradition_slug": "turkish-coffee",
+      "language": "en",
+      "query": "coffee fortune telling app API official",
+      "purpose": "integration",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 28,
+      "tradition_slug": "tarot",
+      "language": "en",
+      "query": "tarot card symbolism museum history",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "塔罗与雷诺曼",
+      "verified_sites": 3,
+      "last_executed": null
+    },
+    {
+      "id": 11,
+      "tradition_slug": "saju",
+      "language": "ko",
+      "query": "사주 AI 운세 앱 공식",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "韩国四柱与民俗实践",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 22,
+      "tradition_slug": "jain",
+      "language": "en",
+      "query": "Jain tirthankara museum official",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "耆那教",
+      "verified_sites": 1,
+      "last_executed": null
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 4,
+      "name": "I Ching AI",
+      "url": "https://ichingai.info/en/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 5,
+      "name": "Cantian AI",
+      "url": "https://cantian.ai/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 6,
+      "name": "AstroSage AI",
+      "url": "https://astrosage.com/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    }
+  ]
+}

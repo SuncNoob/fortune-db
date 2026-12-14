@@ -1,0 +1,1 @@
+(function(n,t,u){(window.__NEXT_P=window.__NEXT_P||[]).push(["/chat/[agentId]/[[...threadId]]",function(){return u(90376)}])})

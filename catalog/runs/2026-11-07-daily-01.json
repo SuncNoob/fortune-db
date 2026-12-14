@@ -1,0 +1,1084 @@
+{
+  "format_version": 1,
+  "run_id": "2026-11-07-daily-01",
+  "observed_at": "2026-11-07T08:06:09+00:00",
+  "status": "completed",
+  "notes": "实际执行12个计划与10个补充查询，保留22条查询执行。新增7个有官方资料和发布入口的产品／资源及1个候选，局部复核3个旧网站，新增5个文化实体。CDLI补充古代两河资料入口，不代表完整文化覆盖；Prokerala和Sefaria更新发布状态。AstroLogics许可仅指自有应用显示输出等条款范围，禁止原始API转售；所有新复核接口未测试。没有购买、开户、联系合作、提交个人数据、训练或回填缺失日期。",
+  "sources": [
+    {
+      "key": "myth-store-fail",
+      "url": "https://play.google.com/store/apps/details?id=app.mythologynow.client",
+      "title": "MythologyNow 商店入口读取失败",
+      "publisher": "MythologyNow / Google Play",
+      "source_kind": "official_store",
+      "access_status": "blocked",
+      "summary": "从原站 HTML 中取得实际商店链接，原站 HTTP 200；商店页在搜索工具中无法读取。保留厂商列示状态，不声称安装或验证发布版本。",
+      "training_rights": "unknown",
+      "rights_notes": "只记录公开入口与访问状态，不下载或复制音频、图像、脚本。"
+    },
+    {
+      "key": "yao",
+      "url": "https://yaowise.com/en/",
+      "title": "YaoWise 本轮复核",
+      "publisher": "YaoWise",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网列示写问题后六次触控起卦、AI 解读和日历提醒；自述不将输入用于训练，并可删除或申请导出。语言段落枚举四种但称五种，未据此扩增语种。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "prok",
+      "url": "https://api.prokerala.com/",
+      "title": "Prokerala Astrology API 本轮复核",
+      "publisher": "Ennexa Technologies / Prokerala",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示占星、历法与白标服务及开发入口；免费层为每月 5000 credits、每分钟 5 次请求，credits 不直接等同完整报告次数。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "prok-guide",
+      "url": "https://api.prokerala.com/getting-started",
+      "title": "Prokerala Getting Started",
+      "publisher": "Prokerala",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "说明 OAuth Client Credentials、令牌地址和客户端凭证；列示 OpenAPI、参考客户端及 WordPress 插件。未获取凭证或调用。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "prok-terms",
+      "url": "https://api.prokerala.com/tos",
+      "title": "Prokerala API Terms of Service",
+      "publisher": "Ennexa Technologies / Prokerala",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "条款允许合规应用向终端用户显示数据，同时限制为竞争性 API／数据库所作的提取、复制或训练及独立转售。具体聚合用途仍需按适用条款核实。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "sef-home",
+      "url": "https://sefaria.org/",
+      "title": "Sefaria 图书馆本轮复核",
+      "publisher": "Sefaria",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "根地址重定向至官方 texts 页面，可读经典分类、主题和学习日程入口；无需把图书馆发布状态继续留为未知。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "sef-doc",
+      "url": "https://developers.sefaria.org/reference/getting-started",
+      "title": "Sefaria API Getting Started 本轮复核",
+      "publisher": "Sefaria",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "官方文档说明当前已记录接口无需密钥或授权，列示版本、关联、日程、主题和语言路径；个别文本版本的再用权不能据开放接口推断。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "cdli-home",
+      "url": "https://cdli.earth/",
+      "title": "CDLI 官方资料库",
+      "publisher": "Cuneiform Digital Library Initiative",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "公开楔形文字资料的检索、书目与历史亮点入口，包含古代两河文献研究资料；属于文化知识基础设施。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "cdli-doc",
+      "url": "https://cdli.earth/docs/api",
+      "title": "CDLI REST API",
+      "publisher": "Cuneiform Digital Library Initiative",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "列示元数据 JSON、链接数据、书目及铭文等输出，并支持内容协商和部分文件扩展名。只读文档，未下载语料或试调。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "cdli-terms",
+      "url": "https://cdli.earth/terms-of-use",
+      "title": "CDLI Terms of Use",
+      "publisher": "Cuneiform Digital Library Initiative",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "图像商业再用需项目或权利人事先书面许可；转写和翻译说明按通常学术规范再用并注明出处。没有取得整个商业聚合用途或训练授权。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "astro-west",
+      "url": "https://developers.astrologics.in/reference/western",
+      "title": "AstroLogics Western API reference",
+      "publisher": "AstroLogics / Brainguru Technologies",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "列示热带黄道、多种宫制、出生图、合盘及行运；未知出生时间时依文档将角度和宫位设空，JSON 带元数据与警告。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "astro-guide",
+      "url": "https://developers.astrologics.in/docs/quickstart",
+      "title": "AstroLogics Quickstart",
+      "publisher": "AstroLogics / Brainguru Technologies",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "测试密钥需免费账户，Bearer 认证；说明测试／生产及 engine_version、credits_charged 等字段。未开户、取密钥或调用。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "astro-terms",
+      "url": "https://developers.astrologics.in/legal/terms",
+      "title": "AstroLogics Terms of Service",
+      "publisher": "Brainguru Technologies Private Limited",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "2026-10-29 版条款允许在自有产品向用户展示并缓存输出，禁止竞争性原始 API 转售、绕限和特定用途；用户出生资料需合法基础，付费计划地域另有限定。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。",
+      "published_at": "2026-10-29"
+    },
+    {
+      "key": "astro-retention-fail",
+      "url": "https://developers.astrologics.in/docs/caching-and-data-retention",
+      "title": "AstroLogics 数据保留文档读取未完成",
+      "publisher": "AstroLogics",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "从 quickstart 的 Caching and data retention 链接打开失败；没有据标题推断供应商保存或删除出生资料的机制。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "myth",
+      "url": "https://www.mythologynow.app/en",
+      "title": "MythologyNow 官方介绍",
+      "publisher": "MythologyNow",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示希腊、北欧和埃及神话的短音频、漫画、完成故事解锁收藏卡及 AI oracle；六种示例音频语言可见，未播放或复制故事。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "easy",
+      "url": "https://easyjue.com/",
+      "title": "易決官方介绍",
+      "publisher": "易決",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网列示先整理问题，再选择起卦方式，输出局势与行动提示；可免登录起卦，登录后首次完整解读免费，AI 对应经典依据为厂商自述。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "easy-privacy-fail",
+      "url": "https://easyjue.com/privacy",
+      "title": "易決隐私政策读取失败",
+      "publisher": "易決",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "从官网隐私链接打开，工具返回 Cache miss；不能核实留存、第三方 AI 数据流或删除行为。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "six",
+      "url": "https://www.sixyao.cn/",
+      "title": "AI六爻官方产品页",
+      "publisher": "北京易行合一科技",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网声称六爻结合大模型并列示鸿蒙、Android 下载入口；iOS 标即将上线。所谓克服幻觉、客观公正和准确性没有独立验证。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "six-store-fail",
+      "url": "https://app.xiaomi.com/detail/1726113",
+      "title": "AI六爻小米入口读取失败",
+      "publisher": "小米应用商店",
+      "source_kind": "official_store",
+      "access_status": "blocked",
+      "summary": "从产品官网跟随链接，商店页超时；未验证该商店版本、兼容性或下载过程。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "soto-list",
+      "url": "https://www.sotozen-net.or.jp/propagation/appli",
+      "title": "曹洞宗官方应用目录",
+      "publisher": "曹洞宗宗務庁",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "目录列示免费曹洞宗経典及旧系统兼容提醒；另有心のノート和梅花流练习工具，本轮只对经典应用建档。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "soto-store",
+      "url": "https://play.google.com/store/apps/details?hl=ja&id=jp.or.sotoshu",
+      "title": "曹洞宗経典 Google Play",
+      "publisher": "曹洞宗",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列示经书阅读、书签、滑动翻页、缩放与寺院查询链接；最后更新显示 2014 年，数据安全栏自述不收集和不分享，实际兼容性未测。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "camino",
+      "url": "https://caminomedio.org/en/prensa/la-comunidad-soto-zen-camino-medio-lanza-su-nueva-aplicacion-movil-para-acompanar-la-practica-meditativa/",
+      "title": "Camino Medio 官方应用发布介绍",
+      "publisher": "Comunidad Soto Zen Camino Medio",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "社群列示在线共修室、带铃计时、日历、提醒、可选练习日记及学习资源，称免费无广告，提供两大商店链接。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。",
+      "published_at": "2025-12-13"
+    },
+    {
+      "key": "camino-store",
+      "url": "https://apps.apple.com/us/app/camino-medio/id6755344349",
+      "title": "Camino Medio App Store",
+      "publisher": "Sam Soriano / CSZCM",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "官网链接的商店显示免费、iPhone／iPad、English 语言元数据和西班牙文介绍；更新记录有可选日记，开发者声明不收集数据。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "ulukau-fail",
+      "url": "https://ulukau.org/",
+      "title": "Ulukau 原站读取失败",
+      "publisher": "Ulukau",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "实际打开原站返回 403；有大学资料指南佐证，但原站正文未读到，保留候选。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "ulukau-guide",
+      "url": "https://hilo.hawaii.edu/library/guides/hawaiian-collection/ulukau",
+      "title": "UH Hilo 图书馆 Ulukau 指南",
+      "publisher": "University of Hawaiʻi at Hilo",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "大学图书馆介绍 Ulukau 的报纸、辞典、书籍与音乐档案，涉及夏威夷语言、地方名与文化学习；不是原站再用许可。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "akan",
+      "url": "https://kwasikonadu.info/apps",
+      "title": "Kwasi Konadu 应用介绍查询依据",
+      "publisher": "Dr Kwasi Konadu",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "查询命中已收录 Akan Calendar，作者介绍公历转换与 42 日历法学习；另列翻译应用线索，未强行新增或合并产品。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "dine",
+      "url": "https://opvp.navajo-nsn.gov/260118-guardians-of-hozho-our-sacred-mountains/",
+      "title": "Guardians of Hózhó",
+      "publisher": "Navajo Nation Office of the President",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "公开声明把四座圣山称为生活中的亲属，强调土地、责任与保护；只记录其文化边界，不复制仪式、图像或转作可消费的神谕。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。",
+      "published_at": "2026-01-18"
+    },
+    {
+      "key": "jain",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2009/jain-manuscript-painting/photo-gallery",
+      "title": "Peaceful Conquerors Jain Manuscript Painting",
+      "publisher": "The Metropolitan Museum of Art",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "旧展览图录提供 jina 与 tirthankara 的艺术语境；不把解脱导师随意归为创造神，当前分类尚不适合直接强建实体。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "ra",
+      "url": "https://egyptianmuseum.org/deities-ra",
+      "title": "Ra 博物馆介绍",
+      "publisher": "Rosicrucian Egyptian Museum",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "博物馆介绍 Ra 与太阳、王权、光的关联及 Amun-Ra、Ra-Horakhty 等复合神形式；不将相关神祇在目录中简单合并。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "osiris",
+      "url": "https://egyptianmuseum.org/deities-osiris",
+      "title": "Osiris 博物馆介绍",
+      "publisher": "Rosicrucian Egyptian Museum",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "博物馆以死者、来世与王权叙事解释 Osiris，内容属于神话及历史信仰语境。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "norse",
+      "url": "https://www.sea.museum/en/learn/resource/vikings",
+      "title": "Vikings and the Viking Age 教育资料",
+      "publisher": "Australian National Maritime Museum",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "教育资料列示 Frey 又名 Yngvi，与和平、生育及雨和日照相关，并称其父为海神 Njörd；不与 Freyja 合并。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "christian",
+      "url": "https://www.churchofengland.org/faith/what-we-believe",
+      "title": "What we believe",
+      "publisher": "The Church of England",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "教会说明独一神、圣父圣子圣灵及耶稣的信仰关系；作为圣公会机构表述保存，不把三个位格拆为三神。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    },
+    {
+      "key": "episcopal-fail",
+      "url": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
+      "title": "Episcopal 信仰页读取失败",
+      "publisher": "The Episcopal Church",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "实际打开工具报错，后续使用可读的 Church of England 官方内容；不凭搜索摘要升级实体。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开链接与自主短摘要；没有取得模型训练授权。"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://cdli.earth/",
+      "name": "Cuneiform Digital Library Initiative（CDLI）",
+      "kind": "knowledge_platform",
+      "source_key": "cdli-home",
+      "update_mode": "snapshot",
+      "summary": "古代两河等楔形文字资料库及公开接口文档。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "mesopotamia"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "楔形文献、历史亮点、检索与书目资料，不是在线占卜。",
+          "source_key": "cdli-home"
+        }
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://cdli.earth/docs/api",
+          "source_key": "cdli-doc",
+          "auth_notes": "文档列示内容协商；认证条件和运行行为未实测。",
+          "licensing_notes": "条款区分图像商业许可与文字学术再用，不作为整个商业产品或训练的授权。"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web",
+        "API"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "文化研究基础设施；图像商业再用与学术文字再用条件分开审核。",
+      "product": {
+        "name": "Cuneiform Digital Library Initiative（CDLI）",
+        "availability": "vendor_listed",
+        "source_key": "cdli-home"
+      },
+      "additional_source_keys": [
+        "cdli-doc",
+        "cdli-terms"
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://cdli.earth/docs/api",
+          "commercial_permission": "unknown",
+          "permission_source_key": "cdli-terms",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "按拟用的元数据、转写、图像分别审查。未执行数据接口或批量抓取。"
+        }
+      ]
+    },
+    {
+      "url": "https://developers.astrologics.in/reference/western",
+      "name": "AstroLogics Western API",
+      "kind": "api_provider",
+      "source_key": "astro-west",
+      "update_mode": "snapshot",
+      "summary": "西方占星计算 API；已读技术指南及有条件的输出使用条款。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "热带黄道和多种宫制；未知时刻时文档规定留空角度、宫位与警告。",
+          "source_key": "astro-west"
+        },
+        {
+          "slug": "compatibility",
+          "details": "列示 synastry 与 composite，未调用。",
+          "source_key": "astro-west"
+        }
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://developers.astrologics.in/reference/western",
+          "source_key": "astro-west",
+          "auth_notes": "测试／生产均需服务端 Bearer 密钥；没有开户或取凭证。",
+          "licensing_notes": "条款允许自有产品展示和缓存输出；禁止转售竞争性原始 API、绕限及列明的用途，付费地域与项目范围仍须匹配。"
+        }
+      ],
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "countries": [],
+      "platforms": [
+        "API"
+      ],
+      "pricing_notes": "测试密钥需免费账户；文档称测试不计费但有每日额度。付费可售地区及计划需另核实。",
+      "personal_data_notes": "需出生日期、地点，时间允许未知；输入用户资料需适当依据。数据保留文档本轮读取失败。",
+      "wellbeing_notes": "功能与效果未独立验证；文化审核待完成。",
+      "product": {
+        "name": "AstroLogics Western API",
+        "availability": "vendor_listed",
+        "source_key": "astro-west"
+      },
+      "additional_source_keys": [
+        "astro-guide",
+        "astro-terms",
+        "astro-retention-fail"
+      ],
+      "field_sources": {
+        "pricing_notes": "astro-guide",
+        "personal_data_notes": "astro-terms"
+      },
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://developers.astrologics.in/reference/western",
+          "commercial_permission": "permitted",
+          "permission_source_key": "astro-terms",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "permitted 限条款第4节的自有应用向终端用户展示／缓存输出，不包括原始 API 转售、语料提取或训练；需满足条款和地域，未取得账户凭证。"
+        }
+      ]
+    },
+    {
+      "url": "https://www.mythologynow.app/en",
+      "name": "MythologyNow",
+      "kind": "consumer_app",
+      "source_key": "myth",
+      "update_mode": "snapshot",
+      "summary": "神话音频、漫画、收藏卡与厂商自述 AI 问答应用。",
+      "additional_source_keys": ["myth-store-fail"],
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "greco-roman",
+        "norse",
+        "egypt"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "官网列示短音频、漫画、角色关系与完成故事后解锁收藏卡；未播放或测试解锁。",
+          "source_key": "myth"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "官网声称 oracle 可回答神话问题并引用古典来源；引用准确性未核实。",
+          "source_key": "myth"
+        }
+      ],
+      "integrations": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "问答输入、画像、保存及模型供应商未核实。",
+      "wellbeing_notes": "当前列示希腊、北欧和埃及内容；不能据营销名称推断覆盖所有神话或具有医疗作用。",
+      "product": {
+        "name": "MythologyNow",
+        "availability": "vendor_listed",
+        "source_key": "myth",
+        "context_notes": "六语音频示例不自动等于六语完整界面；不保存脚本、音频、艺术图片或生成答复。"
+      }
+    },
+    {
+      "url": "https://easyjue.com/",
+      "name": "易決 EasyJue",
+      "kind": "web_tool",
+      "source_key": "easy",
+      "update_mode": "snapshot",
+      "summary": "面向问题整理与自我反思的易经 AI 网页工具。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "yi"
+      ],
+      "features": [
+        {
+          "slug": "iching",
+          "details": "列示先整理问题、选择铜钱／大衍／梅花等方式，再看本卦变卦与行动提示。",
+          "source_key": "easy"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "官网有每日卦入口；不宣称预测经过验证。",
+          "source_key": "easy"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "zh-Hant"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "官网称免登录起卦，登录后首次完整解读免费；后续费用未核实。",
+      "personal_data_notes": "使用问题和账户记录；隐私页读取失败，留存及第三方处理未知。",
+      "wellbeing_notes": "专业资源优先和逐句依据为官网自述，未验证危机识别、安全干预或解读真实性。",
+      "product": {
+        "name": "易決 EasyJue",
+        "availability": "vendor_listed",
+        "source_key": "easy"
+      },
+      "additional_source_keys": [
+        "easy-privacy-fail"
+      ]
+    },
+    {
+      "url": "https://www.sixyao.cn/",
+      "name": "AI六爻（易行合一）",
+      "kind": "consumer_app",
+      "source_key": "six",
+      "update_mode": "snapshot",
+      "summary": "六爻与大模型解读的厂商列示产品。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "yi"
+      ],
+      "features": [
+        {
+          "slug": "iching",
+          "details": "厂商称六爻结合大模型进行情境解释，实际起卦和解读未试。",
+          "source_key": "six"
+        }
+      ],
+      "integrations": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "Android",
+        "HarmonyOS"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "提问、账户和模型数据流未核实。",
+      "wellbeing_notes": "官网无幻觉、客观及准确宣传未独立验证；iOS 明确为即将上线，不算当前支持平台。",
+      "product": {
+        "name": "AI六爻（易行合一）",
+        "availability": "vendor_listed",
+        "source_key": "six"
+      },
+      "additional_source_keys": [
+        "six-store-fail"
+      ]
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=ja&id=jp.or.sotoshu",
+      "name": "曹洞宗経典",
+      "kind": "consumer_app",
+      "source_key": "soto-store",
+      "update_mode": "snapshot",
+      "summary": "曹洞宗官方经书阅读应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "zen"
+      ],
+      "features": [
+        {
+          "slug": "sacred-texts",
+          "details": "官方经书阅读，书签、滑动翻页和缩放；未复制经文。",
+          "source_key": "soto-store"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "链接教义和坐禅寺院查询。",
+          "source_key": "soto-store"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "ja"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "宗务庁目录列为免费；系统版本可能影响下载。",
+      "personal_data_notes": "商店开发者自述不收集和不分享数据，未实测。",
+      "wellbeing_notes": "商店最后更新日期较早，旧系统兼容和电子书替代入口需实际使用时复核；不作宗教体验或疗效验证。",
+      "product": {
+        "name": "曹洞宗経典",
+        "availability": "vendor_listed",
+        "source_key": "soto-store"
+      },
+      "additional_source_keys": [
+        "soto-list"
+      ],
+      "field_sources": {
+        "pricing_notes": "soto-list"
+      }
+    },
+    {
+      "url": "https://apps.apple.com/us/app/camino-medio/id6755344349",
+      "name": "Camino Medio",
+      "kind": "consumer_app",
+      "source_key": "camino-store",
+      "update_mode": "snapshot",
+      "summary": "Camino Medio 曹洞禅社群的练习支持应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "zen"
+      ],
+      "features": [
+        {
+          "slug": "meditation",
+          "details": "官方列示在线坐禅共修和带铃计时器；未进入共修室。",
+          "source_key": "camino-store"
+        },
+        {
+          "slug": "calendar",
+          "details": "社群活动和退修日历。",
+          "source_key": "camino-store"
+        },
+        {
+          "slug": "reminders",
+          "details": "练习提醒，为邀请暂停的功能描述。",
+          "source_key": "camino-store"
+        },
+        {
+          "slug": "journal",
+          "details": "官网及商店更新记录列示可选练习日记；存储方式未验证。",
+          "source_key": "camino-store"
+        }
+      ],
+      "integrations": [],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "Android"
+      ],
+      "pricing_notes": "美国 App Store 免费，社群官网称无广告。",
+      "personal_data_notes": "商店声明不收集数据；日记、在线共修及成员区的具体存储与权限没有实测。",
+      "wellbeing_notes": "特定社群的禅修与教育资源，不推断全部禅宗传承或临床效果。",
+      "product": {
+        "name": "Camino Medio",
+        "availability": "vendor_listed",
+        "source_key": "camino-store",
+        "context_notes": "官方社群链接指向 Sam Soriano 开发、CSZCM 版权应用，保留一致身份；网站多语菜单不当作完整界面语种。"
+      },
+      "additional_source_keys": [
+        "camino"
+      ],
+      "field_sources": {
+        "platforms": "camino",
+        "pricing_notes": "camino",
+        "languages": "camino-store"
+      }
+    },
+    {
+      "url": "https://ulukau.org/",
+      "name": "Ulukau（候选）",
+      "kind": "knowledge_platform",
+      "source_key": "ulukau-fail",
+      "update_mode": "snapshot",
+      "summary": "有 UH Hilo 图书馆指南佐证的夏威夷语言文化资料库；原站 403，正文未核实。",
+      "ai_status": "unknown",
+      "verification_status": "candidate",
+      "traditions": [
+        "hawaiian"
+      ],
+      "features": [],
+      "integrations": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "功能与效果未独立验证；文化审核待完成。",
+      "product": {
+        "name": "Ulukau",
+        "availability": "unverified",
+        "source_key": "ulukau-fail",
+        "context_notes": "机构指南和原站访问状态分开；排除应用导出。"
+      },
+      "additional_source_keys": [
+        "ulukau-guide"
+      ]
+    },
+    {
+      "url": "https://yaowise.com/en/",
+      "update_mode": "patch",
+      "source_key": "yao",
+      "summary": "官网列示写下问题、六次触控起卦、AI 解读及日历提醒，操作未实测。",
+      "features": [
+        {
+          "slug": "iching",
+          "details": "写下一件经历的事，轻触六次起一卦，再查看 AI 解读；厂商流程未测试。",
+          "source_key": "yao"
+        },
+        {
+          "slug": "reminders",
+          "details": "官网列示智能日历的时点提醒。",
+          "source_key": "yao"
+        }
+      ]
+    },
+    {
+      "url": "https://api.prokerala.com/",
+      "update_mode": "patch",
+      "source_key": "prok",
+      "additional_source_keys": [
+        "prok-guide",
+        "prok-terms"
+      ],
+      "summary": "已读官方占星与历法 API 产品、现行指南及用途条款；未取得凭证或调用。",
+      "pricing_notes": "免费层列示 ₹0、5000 credits/月及5请求/分钟；调用成本不能简单当作5000份报告，付费价格和税按当前套餐核实。",
+      "personal_data_notes": "涉及用户出生信息等输入；具体用途需审查授权与隐私，未提交个人数据。",
+      "field_sources": {
+        "personal_data_notes": "prok-terms"
+      },
+      "product": {
+        "key": "product-4f2b0d90eeaf9e327e0e",
+        "availability": "vendor_listed",
+        "source_key": "prok"
+      },
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://api.prokerala.com/getting-started",
+          "auth_notes": "OAuth Client Credentials，需 client_id 与 client_secret；令牌端点 /token，未取得凭证。",
+          "licensing_notes": "可合规向终端用户展示；竞争性 API、数据库和系统提取等受限，具体聚合用途仍待核实。",
+          "source_key": "prok-guide"
+        }
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://api.prokerala.com/getting-started",
+          "commercial_permission": "unknown",
+          "permission_source_key": "prok-terms",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "未对本项目聚合模式确认许可；条款限制竞争性数据库／API与提取。当前接入URL改用已读指南，旧URL保存在历史观察。"
+        }
+      ]
+    },
+    {
+      "url": "https://sefaria.org/",
+      "update_mode": "patch",
+      "source_key": "sef-home",
+      "additional_source_keys": [
+        "sef-doc"
+      ],
+      "summary": "已读 Sefaria 图书馆、主题和学习日程入口，以及无需密钥的已记录开发接口。",
+      "product": {
+        "key": "product-1d4c038d82b1ab18fe0e",
+        "availability": "vendor_listed",
+        "source_key": "sef-home"
+      },
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://developers.sefaria.org/reference/getting-started",
+          "auth_notes": "官方称目前已记录端点无需 API key、token 或授权；未调用。",
+          "licensing_notes": "逐版本核实文本和翻译许可，公开接口不等于商业重发或训练授权。",
+          "source_key": "sef-doc"
+        }
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://developers.sefaria.org/reference/getting-started",
+          "commercial_permission": "unknown",
+          "credentials_status": "not_required",
+          "functional_test": "not_tested",
+          "notes": "认证结论仅适用文档当前已记录接口；没有读取语料或取得版本级商业再用许可。"
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "slug": "ra",
+      "name_zh": "拉（Ra）",
+      "native_name": "Ra",
+      "aliases": [],
+      "entity_type": "deity",
+      "summary": "博物馆将 Ra 与古埃及太阳、天界、王权和光联系。",
+      "context_notes": "复合神形式按历史语境分别处理，不直接把 Amun、Horus 与 Ra 合并，也不把现代解读当预测。",
+      "source_key": "ra",
+      "traditions": [
+        "egypt"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "osiris",
+      "name_zh": "奥西里斯",
+      "native_name": "Osiris",
+      "aliases": [],
+      "entity_type": "deity",
+      "summary": "博物馆以死者和来世领域解释 Osiris 的神祇身份。",
+      "context_notes": "所读是博物馆概述中的古埃及神话；死亡与再生叙事不当作医学机制或现实效果。",
+      "source_key": "osiris",
+      "traditions": [
+        "egypt"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "frey",
+      "name_zh": "弗雷（Frey）",
+      "native_name": "Frey",
+      "aliases": [
+        "Yngvi"
+      ],
+      "entity_type": "deity",
+      "summary": "海事博物馆教育资料把 Frey 与和平、生育、雨和日照联系。",
+      "context_notes": "不与已收录 Freyja 合并，现代北欧异教各社群仍需分别审核。",
+      "source_key": "norse",
+      "traditions": [
+        "norse"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "njord",
+      "name_zh": "尼约德（Njörd）",
+      "native_name": "Njörd",
+      "aliases": [],
+      "entity_type": "deity",
+      "summary": "同一博物馆资料称 Njörd 为海神及 Frey 的父亲。",
+      "context_notes": "只录入原文明确关系，未从姓名或相似职能扩写家族树与现代仪式。",
+      "source_key": "norse",
+      "traditions": [
+        "norse"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "holy-trinity-anglican",
+      "name_zh": "三位一体（圣公会表述）",
+      "native_name": "Father, Son and Holy Spirit",
+      "aliases": [],
+      "entity_type": "divine_concept",
+      "summary": "英格兰教会以圣父、圣子、圣灵说明独一神信仰。",
+      "context_notes": "不拆成三位独立神，不抹平不同基督宗教的神学差异；宗教自我说明不作为科学论证。",
+      "source_key": "christian",
+      "traditions": [
+        "christian"
+      ],
+      "verification_status": "source_checked"
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 58,
+      "outcome": "found",
+      "notes": "打开 Rosicrucian Egyptian Museum 的 Ra、Osiris 正文，新增二实体；已有 Isis 不重复。"
+    },
+    {
+      "query_id": 30,
+      "outcome": "found",
+      "notes": "打开澳大利亚海事博物馆北欧教育资料，新增 Frey 与 Njörd，不与 Freyja 合并。"
+    },
+    {
+      "query_id": 40,
+      "outcome": "found",
+      "notes": "Episcopal 页失败，另读英格兰教会信仰正文，记录三位一体的机构表述。"
+    },
+    {
+      "query_id": 70,
+      "outcome": "found",
+      "notes": "补查后读 Diné 政府公开圣山声明，保存文化边界，不将 living relatives 强行归为现有神祇类型。"
+    },
+    {
+      "query_id": 1,
+      "outcome": "found",
+      "notes": "读易決和 AI六爻官方介绍，复核 YaoWise；厂商宣称与流程实测分开。"
+    },
+    {
+      "query_id": 73,
+      "outcome": "no_verified_result",
+      "notes": "补查得到 Ulukau 大学指南，但原站403，仅候选；没有新已读原站的夏威夷产品。"
+    },
+    {
+      "query_id": 22,
+      "outcome": "found",
+      "notes": "补查并打开 Met 耆那艺术旧图录；不把 jina／tirthankara 强建为创造神。"
+    },
+    {
+      "query_id": 13,
+      "outcome": "found",
+      "notes": "读 Camino Medio 社群、商店和日本曹洞宗目录及经典应用；不同产品分别识别。"
+    },
+    {
+      "query_id": 26,
+      "outcome": "found",
+      "notes": "读 AstroLogics 西方接口、quickstart和条款，另复核Prokerala；无凭证或调用。"
+    },
+    {
+      "query_id": 78,
+      "outcome": "no_verified_result",
+      "notes": "实际查询未找到可靠新增咖啡占卜官方API文档；旧产品或二手说法不作接口证据。"
+    },
+    {
+      "query_id": 53,
+      "outcome": "found",
+      "notes": "读 Kwasi Konadu 作者应用页，命中已收录 Akan Calendar；未硬凑新产品。"
+    },
+    {
+      "query_id": 31,
+      "outcome": "found",
+      "notes": "读 MythologyNow 原站列示音频、漫画、解锁卡与AI oracle；只记录厂商功能，不复制神话改写脚本。"
+    },
+    {
+      "query": "Cuneiform Digital Library Initiative API documentation official",
+      "tradition": "mesopotamia",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "found",
+      "notes": "读CDLI原站、REST指南和条款；只新增文化研究基础设施，不宣称两河信仰已完整覆盖。"
+    },
+    {
+      "query": "Diné spiritual traditions museum",
+      "tradition": "dine",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "限域navajo-nsn.gov、nmai.si.edu的初次补查未形成新的合适实体正文。"
+    },
+    {
+      "query": "Hawaiian app cultural Hawaiian language official",
+      "tradition": "hawaiian",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "产生文化机构与资料库线索，随后原站仍403，不能升级。"
+    },
+    {
+      "query": "Akan calendar app Kwasi Konadu spirituality",
+      "tradition": "akan",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "读作者介绍，保留其历法说明为本轮来源，未新增同名产品。"
+    },
+    {
+      "query": "Soto Zen meditation app official",
+      "tradition": "zen",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "读 Camino Medio 正式社群发布页及链接商店，另得到曹洞宗原站。"
+    },
+    {
+      "query": "Diné sacred mountains",
+      "tradition": "dine",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "限定navajo-nsn.gov与nmai.si.edu；实际读政府公开声明，不提取受限实践。"
+    },
+    {
+      "query": "Jina Mahavira tirthankara",
+      "tradition": "jain",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "限定metmuseum.org并打开图录，只作文化资料，不误套现有神祇类型。"
+    },
+    {
+      "query": "Ulukau Hawaiian electronic library official",
+      "tradition": "hawaiian",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "UH Hilo指南可读，Ulukau原站403；候选与机构依据分开。"
+    },
+    {
+      "query": "kahve falı API resmi dokümantasyon",
+      "tradition": "turkish-coffee",
+      "language": "tr",
+      "purpose": "integration",
+      "outcome": "no_verified_result",
+      "notes": "土耳其语补查没有得到合格新接口；一般咖啡／社交API不当占卜接口。"
+    },
+    {
+      "query": "曹洞宗 アプリ こころの修行",
+      "tradition": "zen",
+      "language": "ja",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "日语搜索后读官方目录与曹洞宗経典商店；不将心の鏡、心のノート与经典阅读合并。"
+    }
+  ],
+  "insights": []
+}

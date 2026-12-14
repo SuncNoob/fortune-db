@@ -1,0 +1,88 @@
+{
+  "sites": [
+    {
+      "url": "https://astrosage.com/",
+      "name": "AstroSage AI",
+      "kind": "consumer_app",
+      "summary": "吠陀占星产品与 AI 占星师入口。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "排盘相关出生数据字段、保存规则及跨境处理待核实。",
+      "wellbeing_notes": "",
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "source_key": "existing-source-6",
+      "traditions": [
+        "hindu"
+      ],
+      "features": [
+        {
+          "slug": "ai-dialogue",
+          "details": "",
+          "source_key": "existing-source-6"
+        },
+        {
+          "slug": "birth-chart",
+          "details": "",
+          "source_key": "existing-source-6"
+        },
+        {
+          "slug": "calendar",
+          "details": "",
+          "source_key": "existing-source-6"
+        },
+        {
+          "slug": "compatibility",
+          "details": "",
+          "source_key": "existing-source-6"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "",
+          "source_key": "existing-source-6"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-8e8fcb66c12cc255d3c3",
+        "name": "AstroSage AI",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-6"
+      },
+      "field_sources": {
+        "summary": "existing-source-6",
+        "ai_status": "existing-source-6",
+        "verification_status": "existing-source-6",
+        "languages": "existing-source-6",
+        "countries": "existing-source-6",
+        "platforms": "existing-source-6",
+        "pricing_notes": "existing-source-6",
+        "personal_data_notes": "existing-source-6",
+        "wellbeing_notes": "existing-source-6"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-6",
+      "url": "https://www.astrosage.com/",
+      "title": "AstroSage AI 官网",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "官网展示吠陀占星、排盘、配对、历法与 AI 占星师相关入口。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

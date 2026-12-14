@@ -1,0 +1,50 @@
+{
+  "type": "CHIP",
+  "label": {
+    "zh": "黄大仙灵签",
+    "en": "Wong Tai Sin Stick",
+    "zh-TW": "黃大仙靈籤",
+    "ja": "黄大仙神籤",
+    "ko": "황대선 영첨",
+    "vi": "Linh xăm Wong Tai Sin"
+  },
+  "costCredit": 0,
+  "placeholder": {
+    "zh": "输入想问的事",
+    "en": "What would you like to ask?",
+    "zh-TW": "輸入想問的事",
+    "ja": "占いたいことを入力",
+    "ko": "궁금한 일을 입력하세요",
+    "vi": "Nhập điều bạn muốn hỏi"
+  },
+  "icon": "https://asset.cantian.ai/dev/skill_icon_1775294721106_49e1sx.svg",
+  "image": "https://asset.cantian.ai/main/banner_1780972191408_7qgjom.webp",
+  "title": {
+    "zh": "黄大仙灵签",
+    "en": "Wong Tai Sin Fortune Stick",
+    "zh-TW": "黃大仙靈籤",
+    "ja": "黄大仙おみくじ",
+    "ko": "황대선 영첨",
+    "vi": "Linh xăm Wong Tai Sin"
+  },
+  "subtitle": {
+    "zh": "看看黄大仙怎么说",
+    "en": "See what Wong Tai Sin says",
+    "zh-TW": "看看黃大仙怎麼說",
+    "ja": "黄大仙がどう示すか見る",
+    "ko": "황대선이 어떻게 말하는지 보기",
+    "vi": "Thử xem Wong Tai Sin nói gì"
+  },
+  "description": {
+    "zh": "诚心一问，求一支黄大仙灵签。\n看签文里的启示，\n也看这件事接下来会怎么走。",
+    "en": "Ask with sincerity and draw a Wong Tai Sin fortune stick.\nRead the message in the verse,\nand see where this situation may be heading.",
+    "zh-TW": "誠心一問，求一支黃大仙靈籤。\n看籤文裡的啟示，\n也看這件事接下來會怎麼走。",
+    "ja": "心を静かにして一つ問い、黄大仙のおみくじを引きます。\n籤文に込められた示しを読み、\nこの先の流れを見ていきます。",
+    "ko": "마음을 가다듬고 한 가지를 물어보세요.\n황대선 영첨의 뜻을 읽고,\n이 일이 앞으로 어떻게 흘러갈지 살펴봅니다.",
+    "vi": "Thành tâm một câu hỏi, cầu một quẻ linh xăm Wong Tai Sin.\nXem lời khai thị trong quẻ,\nvà xem việc này sắp tới sẽ đi theo hướng nào."
+  },
+  "createdAt": "2026-04-07T09:36:02.809Z",
+  "updatedAt": "2026-06-09T02:29:53.607Z",
+  "instruction": "function:Create_wongtaisin_stick_asset",
+  "id": "wongtaisinStick"
+}

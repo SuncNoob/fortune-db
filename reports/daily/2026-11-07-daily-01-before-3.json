@@ -1,0 +1,96 @@
+{
+  "sites": [
+    {
+      "url": "https://sefaria.org/",
+      "name": "Sefaria",
+      "kind": "knowledge_platform",
+      "summary": "犹太经典数字图书馆与开发者接口。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "",
+      "languages": [
+        "en",
+        "he"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web",
+        "API"
+      ],
+      "source_key": "existing-source-13",
+      "traditions": [
+        "judaism"
+      ],
+      "features": [
+        {
+          "slug": "prayer",
+          "details": "",
+          "source_key": "existing-source-13"
+        },
+        {
+          "slug": "sacred-texts",
+          "details": "",
+          "source_key": "existing-source-13"
+        }
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://developers.sefaria.org/reference/getting-started",
+          "auth_notes": "接口与权限细节尚未实测。",
+          "licensing_notes": "具体文本版本许可需逐项确认；开放平台不意味着所有文本都可训练。",
+          "source_key": "existing-source-14"
+        }
+      ],
+      "product": {
+        "key": "product-1d4c038d82b1ab18fe0e",
+        "name": "Sefaria",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-13"
+      },
+      "field_sources": {
+        "summary": "existing-source-13",
+        "ai_status": "existing-source-13",
+        "verification_status": "existing-source-13",
+        "languages": "existing-source-13",
+        "countries": "existing-source-13",
+        "platforms": "existing-source-13",
+        "pricing_notes": "existing-source-13",
+        "personal_data_notes": "existing-source-13",
+        "wellbeing_notes": "existing-source-13"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-13",
+      "url": "https://www.sefaria.org/texts",
+      "title": "Sefaria 经典库",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "提供犹太经典、卡巴拉及礼仪资料库，页面支持希伯来语与英语。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "existing-source-14",
+      "url": "https://developers.sefaria.org/reference/getting-started",
+      "title": "Sefaria API 入门",
+      "publisher": "",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "官方提供经典查询 API 入门与接口参考。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

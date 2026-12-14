@@ -1,0 +1,1 @@
+(function(e,t,r){var n=r(85893);t.Z=()=>(0,n.jsx)("div",{className:"flex-center fixed inset-0 z-[60] bg-[rgba(0,0,0,0.5)]",children:(0,n.jsx)("div",{className:"flex-center w-full",children:(0,n.jsx)("img",{src:"/images/loading.webp",alt:"",width:30,height:30,className:"animate-spin360"})})})})

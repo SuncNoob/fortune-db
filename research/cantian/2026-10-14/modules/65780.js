@@ -1,0 +1,1 @@
+(function(e){e.exports={h1:"text_h1__16sqv",h2:"text_h2__3F3CR",h3:"text_h3__Z0M3t",h4:"text_h4__baPOY",h5:"text_h5__CZhuM",h6:"text_h6__dFSTi",h7:"text_h7__a8v2v",title_big:"text_title_big__hjjqk",body_big:"text_body_big__tClUh",body_medium:"text_body_medium__cb8N5",body_small:"text_body_small__HVBBa",tip_small:"text_tip_small__BCojE",tip_xsmall:"text_tip_xsmall__qucxE"}})

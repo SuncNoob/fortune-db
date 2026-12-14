@@ -1,0 +1,82 @@
+{
+  "sites": [
+    {
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "name": "Terreiro Oráculo IA e Axé",
+      "kind": "consumer_app",
+      "summary": "面向 Umbanda、Candomblé 等传统的学习与 AI 神谕应用。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "应用商店有内购说明；金额未核实。",
+      "personal_data_notes": "开发者申报可收集应用活动，可申请删除；尚未实测。",
+      "wellbeing_notes": "传统指导与草药内容不作为已验证的治疗服务。",
+      "languages": [
+        "pt"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "source_key": "existing-source-34",
+      "traditions": [
+        "afro-brazilian"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "",
+          "source_key": "existing-source-34"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "",
+          "source_key": "existing-source-34"
+        },
+        {
+          "slug": "deity-knowledge",
+          "details": "",
+          "source_key": "existing-source-34"
+        },
+        {
+          "slug": "journal",
+          "details": "",
+          "source_key": "existing-source-34"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "terreiro-app",
+        "name": "Terreiro Oráculo IA e Axé",
+        "availability": "vendor_listed",
+        "context_notes": "",
+        "source_key": "existing-source-34"
+      },
+      "field_sources": {
+        "summary": "existing-source-34",
+        "ai_status": "existing-source-34",
+        "verification_status": "existing-source-34",
+        "languages": "existing-source-34",
+        "countries": "existing-source-34",
+        "platforms": "existing-source-34",
+        "pricing_notes": "existing-source-34",
+        "personal_data_notes": "existing-source-34",
+        "wellbeing_notes": "existing-source-34"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-34",
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "title": "Terreiro 官方应用商店页",
+      "publisher": "",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:31:30+00:00",
+      "published_at": null,
+      "summary": "厂商介绍巴西非洲裔传统学习、AI 神谕、日常提示、引导旅程和私人日记。商店说明可申请删除数据。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

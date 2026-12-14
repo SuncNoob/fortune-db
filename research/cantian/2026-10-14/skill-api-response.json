@@ -1,0 +1,869 @@
+{
+  "code": 1,
+  "data": {
+    "results": [
+      {
+        "type": "INSTRUCTION",
+        "label": {
+          "zh": "2027年度报告",
+          "en": "2027 Annual Report",
+          "zh-TW": "2027年度報告",
+          "ja": "2027年運勢",
+          "ko": "2027 연간 운세",
+          "vi": "Báo cáo năm 2027"
+        },
+        "instruction": "ANNUAL_REPORT_2027",
+        "costCredit": 200,
+        "icon": "https://asset.cantian.ai/main/skill_icon_1790393774266_jhdkji.svg",
+        "title": {
+          "zh": "2027年度报告",
+          "en": "2027 Annual Report",
+          "zh-TW": "2027年度報告",
+          "ja": "2027年運勢レポート",
+          "ko": "2027 연간 운세 보고서",
+          "vi": "Báo cáo vận trình 2027"
+        },
+        "subtitle": {
+          "zh": "看清全年趋势与关键节点",
+          "en": "See your year's trends and turning points",
+          "zh-TW": "看清全年趨勢與關鍵節點",
+          "ja": "一年の流れと転機をひと目で",
+          "ko": "한 해의 흐름과 전환점을 한눈에",
+          "vi": "Nhìn rõ xu hướng và bước ngoặt trong năm"
+        },
+        "description": {
+          "zh": "丁未羊年的机遇与转折，\n化作一份专属年度报告，\n看清事业、财富、感情与每月节奏。",
+          "en": "The opportunities and turning points of the Dingwei Goat year,\nshaped into your personal annual report,\nrevealing the rhythm of career, wealth, relationships, and each month.",
+          "zh-TW": "丁未羊年的機遇與轉折，\n化作一份專屬年度報告，\n看清事業、財富、感情與每月節奏。",
+          "ja": "丁未・未年の好機と転機を、\nあなただけの年間レポートに。\n仕事、金運、恋愛、月ごとの流れを読み解きます。",
+          "ko": "정미 양의 해에 찾아올 기회와 전환점을,\n나만의 연간 보고서에 담아,\n일과 재물, 관계, 월별 흐름을 살펴봅니다.",
+          "vi": "Cơ hội và bước ngoặt trong năm Đinh Mùi,\nđược kết thành báo cáo thường niên dành riêng cho bạn,\nlàm rõ công việc, tài lộc, tình cảm và nhịp vận từng tháng."
+        },
+        "components": [
+          {
+            "type": "PROFILE_SELECTOR",
+            "field": "profileId",
+            "optional": false,
+            "minItems": 1,
+            "maxItems": 1
+          }
+        ],
+        "createdAt": "2026-09-26T03:36:19.569Z",
+        "updatedAt": "2026-09-26T04:37:25.115Z",
+        "image": "https://asset.cantian.ai/main/banner_1790397441815_hx5x9u.webp",
+        "id": "annualReport2027"
+      },
+      {
+        "type": "INSTRUCTION",
+        "label": {
+          "zh": "2027开运壁纸",
+          "en": "2027 Lucky Wallpaper",
+          "zh-TW": "2027開運壁紙",
+          "ja": "2027開運壁紙",
+          "ko": "2027 행운 배경화면",
+          "vi": "Hình nền khai vận 2027"
+        },
+        "instruction": "MONEY_WALLPAPER_2027",
+        "costCredit": 10,
+        "icon": "https://asset.cantian.ai/main/skill_icon_1790393565687_rnv0qc.svg",
+        "image": "https://asset.cantian.ai/main/banner_1790393600900_d00p4o.webp",
+        "title": {
+          "zh": "2027开运壁纸",
+          "en": "2027 Lucky Wallpaper",
+          "zh-TW": "2027開運壁紙",
+          "ja": "2027開運壁紙",
+          "ko": "2027 행운 배경화면",
+          "vi": "Hình nền khai vận 2027"
+        },
+        "subtitle": {
+          "zh": "丁未羊年，把好运慢慢聚拢",
+          "en": "Steady luck for the Dingwei Goat Year",
+          "zh-TW": "丁未羊年，讓好運慢慢聚攏",
+          "ja": "丁未の未年、運気を穏やかに引き寄せる",
+          "ko": "정미 양의 해, 행운을 차곡차곡",
+          "vi": "Đón vận may năm Đinh Mùi"
+        },
+        "description": {
+          "zh": "丁未羊年，机会渐近，稳中生长。\n生成你的专属 2027 开运壁纸，\n把八字喜用与流年气息，化成每天看得见的好运。",
+          "en": "The Dingwei Goat Year brings steady growth and timely openings.\nCreate your personal 2027 lucky wallpaper,\nshaped by your Bazi and annual energy.",
+          "zh-TW": "丁未羊年，機會漸近，穩中生長。\n生成你的專屬 2027 開運壁紙，\n把八字喜用與流年氣息，化成每天看得見的好運。",
+          "ja": "丁未の未年は、好機が近づき、着実に育つ一年。\n八字と流年の流れを映した、\nあなただけの2027開運壁紙を描きます。",
+          "ko": "정미 양의 해, 기회가 가까워지고 흐름이 단단해집니다.\n사주와 2027년의 기운을 담아,\n나만의 행운 배경화면을 만들어보세요.",
+          "vi": "Năm Đinh Mùi mở ra những cơ hội đến gần và đà phát triển vững vàng.\nTạo hình nền khai vận 2027 dành riêng cho bạn,\ntừ Bát Tự và dòng khí vận trong năm."
+        },
+        "components": [
+          {
+            "type": "PROFILE_SELECTOR",
+            "field": "profileId",
+            "optional": false,
+            "minItems": 1,
+            "maxItems": 1
+          },
+          {
+            "type": "OPTION",
+            "field": "style",
+            "optional": false,
+            "title": {
+              "zh": "壁纸风格",
+              "en": "Wallpaper Style",
+              "zh-TW": "壁紙風格",
+              "ja": "壁紙スタイル",
+              "ko": "배경화면 스타일",
+              "vi": "Phong cách hình nền"
+            },
+            "minItems": 1,
+            "maxItems": 1,
+            "options": [
+              {
+                "value": "landscape",
+                "label": {
+                  "zh": "风景",
+                  "en": "Landscape",
+                  "zh-TW": "風景",
+                  "ja": "風景",
+                  "ko": "풍경",
+                  "vi": "Phong cảnh"
+                }
+              },
+              {
+                "value": "minimal",
+                "label": {
+                  "zh": "极简",
+                  "en": "Minimal",
+                  "zh-TW": "極簡",
+                  "ja": "ミニマル",
+                  "ko": "미니멀",
+                  "vi": "Tối giản"
+                }
+              },
+              {
+                "value": "cartoon",
+                "label": {
+                  "zh": "卡通",
+                  "en": "Cartoon",
+                  "zh-TW": "卡通",
+                  "ja": "カートゥーン",
+                  "ko": "카툰",
+                  "vi": "Hoạt hình"
+                }
+              },
+              {
+                "value": "lingwen",
+                "label": {
+                  "zh": "灵纹",
+                  "en": "Mystic Sigil",
+                  "zh-TW": "靈紋",
+                  "ja": "霊紋",
+                  "ko": "영적 문양",
+                  "vi": "Linh văn"
+                }
+              },
+              {
+                "value": "abstract",
+                "label": {
+                  "zh": "抽象",
+                  "en": "Abstract",
+                  "zh-TW": "抽象",
+                  "ja": "抽象",
+                  "ko": "추상",
+                  "vi": "Trừu tượng"
+                }
+              }
+            ]
+          }
+        ],
+        "createdAt": "2026-09-26T03:33:28.897Z",
+        "updatedAt": "2026-09-26T03:33:28.897Z",
+        "id": "moneyWallpaper2027"
+      },
+      {
+        "components": [
+          {
+            "type": "PROFILE_SELECTOR",
+            "field": "profileIds",
+            "optional": false,
+            "minItems": 2,
+            "maxItems": 2
+          }
+        ],
+        "costCredit": 100,
+        "description": {
+          "zh": "两张八字相遇，\n吸引与牵绊，皆在其中，\n远近之间，自有分寸。",
+          "en": "When two Bazi charts meet,\nthe pull and the friction come to light —\nbetween closeness and distance, a rhythm of their own.",
+          "zh-TW": "兩張八字相遇，\n吸引與牽絆，皆在其中，\n遠近之間，自有分寸。",
+          "ja": "二人の八字が出会うとき、\n惹かれ合いと、ためらいが浮かび、\n近さと遠さに、二人の間合いが宿る。",
+          "ko": "두 사람의 사주가 만나면,\n끌림과 엇갈림이 드러나고,\n가까움과 멂 사이, 그만의 결이 있습니다.",
+          "vi": "Khi hai lá Bát tự gặp nhau,\nsức hút và những vướng mắc hiện ra,\ngiữa gần và xa, có nhịp riêng của mình."
+        },
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1782872099089_tvx3v7.svg",
+        "image": "https://asset.cantian.ai/dev/banner_1780018817239_9331ec.webp",
+        "instruction": "LOVE_MATCH",
+        "label": {
+          "zh": "缘分合盘",
+          "en": "Love Match",
+          "zh-TW": "緣分合盤",
+          "ja": "恋愛相性",
+          "ko": "사랑 궁합",
+          "vi": "Hợp duyên tình cảm"
+        },
+        "placeholder": {
+          "zh": "选择两份八字档案",
+          "en": "Choose two profiles",
+          "zh-TW": "選兩份八字檔案",
+          "ja": "二人の八字を選択",
+          "ko": "두 사주 프로필 선택",
+          "vi": "Chọn hai hồ sơ Bát Tự"
+        },
+        "subtitle": {
+          "zh": "一阴一阳，方成天地",
+          "en": "Yin and yang make a world",
+          "zh-TW": "一陰一陽，方成天地",
+          "ja": "陰と陽があって、天地は成る",
+          "ko": "음과 양이 만나 세상이 됩니다",
+          "vi": "Âm dương hòa hợp, trời đất thành hình"
+        },
+        "title": {
+          "zh": "缘分合盘",
+          "en": "Love Match Report",
+          "zh-TW": "緣分合盤",
+          "ja": "恋愛相性レポート",
+          "ko": "사랑 궁합 리포트",
+          "vi": "Báo cáo hợp duyên"
+        },
+        "type": "INSTRUCTION",
+        "createdAt": "2026-07-04T02:21:59.021Z",
+        "updatedAt": "2026-07-06T04:42:50.254Z",
+        "id": "loveMatch"
+      },
+      {
+        "type": "INSTRUCTION",
+        "label": {
+          "en": "Wealth Report",
+          "ja": "財運診断",
+          "ko": "재물 진단",
+          "vi": "Báo cáo tài vận",
+          "zh": "财富诊断",
+          "zh-TW": "財富診斷"
+        },
+        "instruction": "RICH_ANALYSIS",
+        "costCredit": 50,
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1782872119298_2wjs05.svg",
+        "image": "https://asset.cantian.ai/dev/banner_1782869983301_ba8hxk.webp",
+        "title": {
+          "en": "Wealth Diagnosis",
+          "ja": "財運診断",
+          "ko": "재물 진단",
+          "vi": "Chẩn đoán tài vận",
+          "zh": "财富诊断",
+          "zh-TW": "財富診斷"
+        },
+        "subtitle": {
+          "en": "How much wealth is yours to hold",
+          "ja": "あなたの財は、どれほど",
+          "ko": "당신의 재물은 얼마나",
+          "vi": "Tài lộc của bạn, nhiều đến đâu",
+          "zh": "你的财，能有多少",
+          "zh-TW": "你的財，能有多少"
+        },
+        "description": {
+          "en": "The swells and ebbs within your Bazi,\ndrawn into a portrait of your wealth —\nhow much, and when it crests.",
+          "ja": "八字に息づく財の満ち引きが、\n一幅の絵図へと姿を変え、\nその多寡と、満ちる時を映す。",
+          "ko": "사주에 흐르는 재물의 성쇠가,\n한 폭의 그림으로 펼쳐져,\n크기도, 무르익는 때도 드러납니다.",
+          "vi": "Những nhịp đầy vơi trong Bát tự,\nhóa thành một bức tranh tài lộc,\nbao nhiêu, và khi nào viên mãn.",
+          "zh": "八字里的丰盈与聚散，\n化作一幅财富的图景，\n几多几少，何时最盛。",
+          "zh-TW": "八字裡的豐盈與聚散，\n化作一幅財富的圖景，\n幾多幾少，何時最盛。"
+        },
+        "components": [
+          {
+            "field": "profileId",
+            "maxItems": 1,
+            "minItems": 1,
+            "optional": false,
+            "type": "PROFILE_SELECTOR"
+          }
+        ],
+        "createdAt": "2026-05-26T03:06:26.368Z",
+        "updatedAt": "2026-07-04T02:21:41.224Z",
+        "id": "richAnalysis"
+      },
+      {
+        "type": "CHIP",
+        "label": {
+          "zh": "黄大仙灵签",
+          "en": "Wong Tai Sin Stick",
+          "zh-TW": "黃大仙靈籤",
+          "ja": "黄大仙神籤",
+          "ko": "황대선 영첨",
+          "vi": "Linh xăm Wong Tai Sin"
+        },
+        "costCredit": 0,
+        "placeholder": {
+          "zh": "输入想问的事",
+          "en": "What would you like to ask?",
+          "zh-TW": "輸入想問的事",
+          "ja": "占いたいことを入力",
+          "ko": "궁금한 일을 입력하세요",
+          "vi": "Nhập điều bạn muốn hỏi"
+        },
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1775294721106_49e1sx.svg",
+        "image": "https://asset.cantian.ai/main/banner_1780972191408_7qgjom.webp",
+        "title": {
+          "zh": "黄大仙灵签",
+          "en": "Wong Tai Sin Fortune Stick",
+          "zh-TW": "黃大仙靈籤",
+          "ja": "黄大仙おみくじ",
+          "ko": "황대선 영첨",
+          "vi": "Linh xăm Wong Tai Sin"
+        },
+        "subtitle": {
+          "zh": "看看黄大仙怎么说",
+          "en": "See what Wong Tai Sin says",
+          "zh-TW": "看看黃大仙怎麼說",
+          "ja": "黄大仙がどう示すか見る",
+          "ko": "황대선이 어떻게 말하는지 보기",
+          "vi": "Thử xem Wong Tai Sin nói gì"
+        },
+        "description": {
+          "zh": "诚心一问，求一支黄大仙灵签。\n看签文里的启示，\n也看这件事接下来会怎么走。",
+          "en": "Ask with sincerity and draw a Wong Tai Sin fortune stick.\nRead the message in the verse,\nand see where this situation may be heading.",
+          "zh-TW": "誠心一問，求一支黃大仙靈籤。\n看籤文裡的啟示，\n也看這件事接下來會怎麼走。",
+          "ja": "心を静かにして一つ問い、黄大仙のおみくじを引きます。\n籤文に込められた示しを読み、\nこの先の流れを見ていきます。",
+          "ko": "마음을 가다듬고 한 가지를 물어보세요.\n황대선 영첨의 뜻을 읽고,\n이 일이 앞으로 어떻게 흘러갈지 살펴봅니다.",
+          "vi": "Thành tâm một câu hỏi, cầu một quẻ linh xăm Wong Tai Sin.\nXem lời khai thị trong quẻ,\nvà xem việc này sắp tới sẽ đi theo hướng nào."
+        },
+        "createdAt": "2026-04-07T09:36:02.809Z",
+        "updatedAt": "2026-06-09T02:29:53.607Z",
+        "instruction": "function:Create_wongtaisin_stick_asset",
+        "id": "wongtaisinStick"
+      },
+      {
+        "type": "CHIP",
+        "label": {
+          "zh": "参天灵签",
+          "en": "Cantian Fortune Stick",
+          "zh-TW": "參天靈籤",
+          "ja": "参天おみくじ",
+          "ko": "참천 영첨",
+          "vi": "Linh xăm Cantian"
+        },
+        "costCredit": 0,
+        "placeholder": {
+          "zh": "输入想问的事",
+          "en": "What would you like to ask?",
+          "zh-TW": "輸入想問的事",
+          "ja": "聞きたいことを入力",
+          "ko": "궁금한 일을 입력하세요",
+          "vi": "Nhập điều bạn muốn hỏi"
+        },
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1775294635037_l7qudj.svg",
+        "image": "https://asset.cantian.ai/main/banner_1780972234900_mmpqiq.webp",
+        "title": {
+          "zh": "参天灵签",
+          "en": "Cantian Fortune Stick",
+          "zh-TW": "參天靈籤",
+          "ja": "参天おみくじ",
+          "ko": "참천 영첨",
+          "vi": "Linh xăm Cantian"
+        },
+        "subtitle": {
+          "zh": "参天给您的小提醒",
+          "en": "A special note from Cantian",
+          "zh-TW": "參天給您的小提醒",
+          "ja": "参天からの小さなお知らせ",
+          "ko": "참천이 전하는 작은 알림",
+          "vi": "Lời nhắc nhỏ từ Cantian"
+        },
+        "description": {
+          "zh": "诚心一问，抽一支参天灵签。\n看签文里的提示，\n也看这件事接下来会怎么走。",
+          "en": "Ask with sincerity and draw a Cantian fortune stick.\nRead the message in the verse,\nand see where this situation may be heading.",
+          "zh-TW": "誠心一問，抽一支參天靈籤。\n看籤文裡的提示，\n也看這件事接下來會怎麼走。",
+          "ja": "心を静かにして一つ問い、参天のおみくじを引きます。\n籤文に込められた示しを読み、\nこの先の流れを見ていきます。",
+          "ko": "마음을 가다듬고 한 가지를 물어보세요.\n참천 영첨의 뜻을 읽고,\n이 일이 앞으로 어떻게 흘러갈지 살펴봅니다.",
+          "vi": "Thành tâm một câu hỏi, rút một quẻ linh xăm Cantian.\nXem lời nhắc trong quẻ,\nvà xem việc này sắp tới sẽ đi theo hướng nào."
+        },
+        "createdAt": "2026-04-07T09:35:51.083Z",
+        "updatedAt": "2026-06-18T05:15:10.443Z",
+        "instruction": "function:Create_stick_asset",
+        "id": "stick"
+      },
+      {
+        "type": "INSTRUCTION",
+        "label": {
+          "zh": "2026开运壁纸",
+          "en": "2026 Luck Wallpaper",
+          "zh-TW": "2026開運壁紙",
+          "ja": "2026開運壁紙",
+          "ko": "2026 행운 배경화면",
+          "vi": "Hình nền khai vận 2026"
+        },
+        "instruction": "MONEY_WALLPAPER_2026",
+        "costCredit": 10,
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1775294966707_tyrlih.svg",
+        "image": "https://asset.cantian.ai/main/banner_1780972279438_5ciddv.webp",
+        "title": {
+          "zh": "2026开运壁纸",
+          "en": "2026 Luck Wallpaper",
+          "zh-TW": "2026開運壁紙",
+          "ja": "2026開運壁紙",
+          "ko": "2026 행운 배경화면",
+          "vi": "Hình nền khai vận 2026"
+        },
+        "description": {
+          "zh": "丙午马年将至，\n生成专属 2026 开运壁纸，\n把你的八字信号，放进每天看得见的画面里。",
+          "en": "As the Year of the Bingwu Horse approaches,\ncreate your personal 2026 luck wallpaper,\nand place your Bazi signals where you see them every day.",
+          "zh-TW": "丙午馬年將至，\n生成專屬 2026 開運壁紙，\n把你的八字信號，放進每天看得見的畫面裡。",
+          "ja": "丙午の午年に向けて、\n2026年のための開運壁紙を作成。\n八字からのサインを、毎日目にする画面に映します。",
+          "ko": "병오 말의 해를 앞두고,\n2026년 전용 행운 배경화면을 만들고,\n사주에서 온 신호를 매일 보는 화면에 담아드립니다.",
+          "vi": "Năm Bính Ngọ sắp đến,\ntạo hình nền khai vận 2026 dành riêng cho bạn,\nđặt tín hiệu Bát Tự của bạn vào khung hình bạn nhìn thấy mỗi ngày."
+        },
+        "components": [
+          {
+            "type": "PROFILE_SELECTOR",
+            "field": "profileId",
+            "optional": false,
+            "minItems": 1,
+            "maxItems": 1
+          },
+          {
+            "type": "OPTION",
+            "field": "style",
+            "optional": false,
+            "title": {
+              "zh": "壁纸风格",
+              "en": "Wallpaper Style",
+              "zh-TW": "壁紙風格",
+              "ja": "作風",
+              "ko": "배경화면 스타일",
+              "vi": "Phong cách hình nền"
+            },
+            "minItems": 1,
+            "maxItems": 1,
+            "options": [
+              {
+                "value": "landscape",
+                "label": {
+                  "zh": "风景",
+                  "en": "Landscape",
+                  "zh-TW": "風景",
+                  "ja": "風景",
+                  "ko": "풍경",
+                  "vi": "Phong cảnh"
+                }
+              },
+              {
+                "value": "minimal",
+                "label": {
+                  "zh": "极简",
+                  "en": "Minimal",
+                  "zh-TW": "極簡",
+                  "ja": "ミニマル",
+                  "ko": "미니멀",
+                  "vi": "Tối giản"
+                }
+              },
+              {
+                "value": "cartoon",
+                "label": {
+                  "zh": "卡通",
+                  "en": "Cartoon",
+                  "zh-TW": "卡通",
+                  "ja": "カートゥーン",
+                  "ko": "카툰",
+                  "vi": "Hoạt hình"
+                }
+              },
+              {
+                "value": "lingwen",
+                "label": {
+                  "zh": "灵纹",
+                  "en": "Mystic Sigil",
+                  "zh-TW": "靈紋",
+                  "ja": "霊紋",
+                  "ko": "영적 문양",
+                  "vi": "Linh văn"
+                }
+              },
+              {
+                "value": "abstract",
+                "label": {
+                  "zh": "抽象",
+                  "en": "Abstract",
+                  "zh-TW": "抽象",
+                  "ja": "抽象",
+                  "ko": "추상",
+                  "vi": "Trừu tượng"
+                }
+              }
+            ]
+          }
+        ],
+        "createdAt": "2026-04-07T09:35:35.273Z",
+        "updatedAt": "2026-06-12T08:50:00.917Z",
+        "subtitle": {
+          "zh": "丙午马年，壁纸助你一臂之力",
+          "en": "A wallpaper boost for the Bingwu Horse Year",
+          "zh-TW": "丙午馬年，桌布助你一臂之力",
+          "ja": "丙午の午年、壁紙があなたをそっと後押し",
+          "ko": "병오 말의 해, 배경화면이 당신에게 힘을 보탭니다",
+          "vi": "Năm Bính Ngọ, hình nền sẽ tiếp thêm may mắn cho bạn"
+        },
+        "id": "moneyWallpaper2026"
+      },
+      {
+        "type": "INSTRUCTION",
+        "label": {
+          "zh": "风水头像",
+          "en": "Fengshui Avatar",
+          "zh-TW": "風水頭像",
+          "ja": "開運アイコン",
+          "ko": "행운 프로필",
+          "vi": "Avatar phong thủy"
+        },
+        "instruction": "BAZI_AVATAR",
+        "costCredit": 10,
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1775294939712_xd4mbt.svg",
+        "image": "https://asset.cantian.ai/main/banner_1780972324744_4chr4u.webp",
+        "title": {
+          "zh": "风水头像",
+          "en": "Lucky Avatar",
+          "zh-TW": "風水頭像",
+          "ja": "開運アイコン",
+          "ko": "행운 프로필",
+          "vi": "Avatar phong thủy"
+        },
+        "description": {
+          "zh": "换一张头像，也换一层气场。\n结合八字与风水偏好，生成更适合你的头像，\n把好运、个性与存在感，放进每天都会被看见的画面里。",
+          "en": "Change your avatar, change your energy.\nUsing your Bazi and feng shui cues, create a profile image that fits you better,\nand place luck, personality, and presence into the picture people see every day.",
+          "zh-TW": "換一張頭像，也換一層氣場。\n結合八字與風水偏好，生成更適合你的頭像，\n把好運、個性與存在感，放進每天都會被看見的畫面裡。",
+          "ja": "アイコンを変えると、印象も気の流れも変わります。\n八字と風水の手がかりをもとに、あなたに合う開運アイコンを作成。\n運の流れも個性も、毎日見られる一枚に映します。",
+          "ko": "프로필 하나만 바꿔도 분위기는 달라집니다.\n사주와 풍수의 힌트를 바탕으로 더 잘 맞는 행운 프로필을 만들고,\n운과 개성, 존재감을 매일 보이는 화면에 담아드립니다.",
+          "vi": "Đổi một tấm avatar, cũng đổi một tầng khí trường.\nKết hợp Bát Tự và thiên hướng phong thủy để tạo avatar hợp với bạn hơn,\nđưa vận may, cá tính và sức hiện diện vào khung hình bạn nhìn thấy mỗi ngày."
+        },
+        "components": [
+          {
+            "type": "OPTION",
+            "field": "style",
+            "optional": false,
+            "title": {
+              "zh": "头像风格",
+              "en": "Avatar Style",
+              "zh-TW": "頭像風格",
+              "ja": "作風",
+              "ko": "프로필 스타일",
+              "vi": "Phong cách avatar"
+            },
+            "minItems": 1,
+            "maxItems": 1,
+            "options": [
+              {
+                "value": "landscape",
+                "label": {
+                  "zh": "风景",
+                  "en": "Landscape",
+                  "zh-TW": "風景",
+                  "ja": "風景",
+                  "ko": "풍경",
+                  "vi": "Phong cảnh"
+                }
+              },
+              {
+                "value": "cartoon",
+                "label": {
+                  "zh": "卡通",
+                  "en": "Cartoon",
+                  "zh-TW": "卡通",
+                  "ja": "カートゥーン",
+                  "ko": "카툰",
+                  "vi": "Hoạt hình"
+                }
+              },
+              {
+                "value": "portrait",
+                "label": {
+                  "zh": "人物",
+                  "en": "Portrait",
+                  "zh-TW": "人物",
+                  "ja": "人物",
+                  "ko": "인물",
+                  "vi": "Nhân vật"
+                }
+              },
+              {
+                "value": "lingwen",
+                "label": {
+                  "zh": "灵纹",
+                  "en": "Mystic Sigil",
+                  "zh-TW": "靈紋",
+                  "ja": "霊紋",
+                  "ko": "영적 문양",
+                  "vi": "Linh văn"
+                }
+              },
+              {
+                "value": "abstract",
+                "label": {
+                  "zh": "抽象",
+                  "en": "Abstract",
+                  "zh-TW": "抽象",
+                  "ja": "抽象",
+                  "ko": "추상",
+                  "vi": "Trừu tượng"
+                }
+              }
+            ]
+          },
+          {
+            "type": "PROFILE_SELECTOR",
+            "field": "profileId",
+            "optional": false,
+            "minItems": 1,
+            "maxItems": 1
+          }
+        ],
+        "createdAt": "2026-04-07T09:35:21.141Z",
+        "updatedAt": "2026-06-12T08:50:42.654Z",
+        "subtitle": {
+          "zh": "五行专属好运头像",
+          "en": "Your Five Elements lucky avatar",
+          "zh-TW": "五行專屬好運頭像",
+          "ja": "五行専属の開運アイコン",
+          "ko": "오행 전용 행운 프로필",
+          "vi": "Ảnh đại diện may mắn theo Ngũ hành"
+        },
+        "id": "baziAvatar"
+      },
+      {
+        "type": "INSTRUCTION",
+        "label": {
+          "zh": "人生K线",
+          "en": "Life Trend",
+          "zh-TW": "人生K線",
+          "ja": "人生グラフ",
+          "ko": "인생 차트",
+          "vi": "K-line cuộc đời"
+        },
+        "instruction": "LIFE_KLINE",
+        "costCredit": 20,
+        "placeholder": {
+          "zh": "想重点看哪个年龄段的走势？(选填)",
+          "en": "Any specific age range you want to focus on? (Optional)",
+          "zh-TW": "想重點看哪個年齡段的走勢？(選填)",
+          "ja": "特に注目したい年代はありますか？（任意）",
+          "ko": "특별히 집중해서 보고 싶은 연령대가 있나요? (선택 사항)",
+          "vi": "Bạn muốn xem xu hướng ở độ tuổi nào? (không bắt buộc)"
+        },
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1775294877796_f8kj50.svg",
+        "image": "https://asset.cantian.ai/main/banner_1780972364637_ep1rk9.webp",
+        "title": {
+          "zh": "人生K线图",
+          "en": "Life Trend Chart",
+          "zh-TW": "人生K線圖",
+          "ja": "人生トレンドチャート",
+          "ko": "인생 흐름 차트",
+          "vi": "Biểu đồ K-line cuộc đời"
+        },
+        "subtitle": {
+          "zh": "一图看懂你的命运节奏",
+          "en": "See the rhythm of your life at a glance",
+          "zh-TW": "一圖看懂你的命運節奏",
+          "ja": "ひと目でわかる人生の流れ",
+          "ko": "한눈에 보는 인생의 흐름",
+          "vi": "Một hình để hiểu nhịp vận mệnh của bạn"
+        },
+        "description": {
+          "zh": "八字里的起伏与转机，\n化作你的人生K线，\n高低之间，自有节奏。",
+          "en": "The rises and turning points in your Bazi,\nbecome a chart of your life,\nrevealing the rhythm behind your path.",
+          "zh-TW": "八字裡的起伏與轉機，\n化作你的人生K線，\n高低之間，自有節奏。",
+          "ja": "八字に刻まれた浮き沈みと転機を、\n人生の流れとして映し出します。\nそのリズムが、ひと目で見えてきます。",
+          "ko": "사주에 담긴 기복과 전환점을,\n인생의 흐름 차트로 비춰드립니다.\n오르내림 속에도 흐름은 있습니다.",
+          "vi": "Những biến động và cơ hội trong Bát Tự,\nhóa thành K-line cuộc đời của bạn,\ngiữa đỉnh và đáy, tự có nhịp điệu riêng."
+        },
+        "components": [
+          {
+            "type": "PROFILE_SELECTOR",
+            "field": "profileId",
+            "optional": false,
+            "minItems": 1,
+            "maxItems": 1
+          }
+        ],
+        "createdAt": "2026-04-07T09:35:06.412Z",
+        "updatedAt": "2026-06-09T02:32:47.310Z",
+        "id": "kline"
+      },
+      {
+        "type": "INSTRUCTION",
+        "label": {
+          "zh": "「前世」故事",
+          "en": "Past Life",
+          "zh-TW": "「前世」故事",
+          "ja": "「前世」物語",
+          "ko": "「전생」 이야기",
+          "vi": "Câu chuyện \"tiền kiếp\""
+        },
+        "instruction": "PAST_LIFE",
+        "costCredit": 20,
+        "placeholder": {
+          "zh": "有没有哪个朝代或场景让你觉得特别熟悉？(选填)",
+          "en": "Any era or setting you feel inexplicably drawn to? (Optional)",
+          "zh-TW": "有沒有哪個朝代或場景讓你覺得特別熟悉？(選填)",
+          "ja": "なぜか懐かしく感じる時代や風景はありますか？（任意）",
+          "ko": "왠지 모르게 익숙하게 느껴지는 시대나 배경이 있나요? (선택 사항)",
+          "vi": "Bạn có thấy quen thuộc với triều đại hoặc bối cảnh nào không? (không bắt buộc)"
+        },
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1775294843405_k9u10p.svg",
+        "image": "https://asset.cantian.ai/main/banner_1780972389860_trrnj0.webp",
+        "title": {
+          "zh": "你的「前世」故事",
+          "en": "Your Past Life Story",
+          "zh-TW": "你的「前世」故事",
+          "ja": "あなたの「前世」物語",
+          "ko": "당신의 「전생」 이야기",
+          "vi": "Câu chuyện \"tiền kiếp\" của bạn"
+        },
+        "subtitle": {
+          "zh": "看看前世你是谁",
+          "en": "Discover who you were before",
+          "zh-TW": "看看前世你是誰",
+          "ja": "前世のあなたを見てみましょう",
+          "ko": "전생의 당신을 만나보세요",
+          "vi": "Thử xem tiền kiếp bạn là ai"
+        },
+        "description": {
+          "zh": "八字藏着未散的旧梦，\n映出你的「前世」身影，\n前缘未远，故事重开。",
+          "en": "Your Bazi may hold echoes of an unfinished dream,\nrevealing a glimpse of your past life,\nand a story that still lingers.",
+          "zh-TW": "八字藏著未散的舊夢，\n映出你的「前世」身影，\n前緣未遠，故事重開。",
+          "ja": "八字に残る古い縁をたどり、\nあなたの「前世」の姿を映し出します。\nまだ終わらない物語が見えてきます。",
+          "ko": "팔자에 남은 오래된 인연을 따라,\n당신의 「전생」 모습을 비춰드립니다.\n끝나지 않은 이야기가 다시 열립니다.",
+          "vi": "Bát Tự cất giữ những giấc mơ cũ chưa tan,\nphản chiếu bóng hình \"tiền kiếp\" của bạn,\ntiền duyên chưa xa, câu chuyện mở lại."
+        },
+        "components": [
+          {
+            "type": "PROFILE_SELECTOR",
+            "field": "profileId",
+            "optional": false,
+            "minItems": 1,
+            "maxItems": 1
+          }
+        ],
+        "createdAt": "2026-04-07T09:34:50.351Z",
+        "updatedAt": "2026-06-09T02:33:12.034Z",
+        "id": "pastlife"
+      },
+      {
+        "type": "INSTRUCTION",
+        "label": {
+          "zh": "灵魂伴侣",
+          "en": "Soulmate",
+          "zh-TW": "靈魂伴侶",
+          "ja": "ソウルメイト",
+          "ko": "소울메이트",
+          "vi": "Tri kỷ linh hồn"
+        },
+        "instruction": "PARTNER_PORTRAIT",
+        "costCredit": 10,
+        "placeholder": {
+          "zh": "期待TA有什么特别的气质或风格吗？(选填)",
+          "en": "Any specific vibe or style you expect? (Optional)",
+          "zh-TW": "期待TA有什麼特別的氣質或風格嗎？(選填)",
+          "ja": "期待する特別な雰囲気やスタイルはありますか？（任意）",
+          "ko": "기대하는 특별한 분위기나 스타일이 있나요? (선택 사항)",
+          "vi": "Bạn kỳ vọng người ấy có khí chất hoặc phong cách đặc biệt nào không? (không bắt buộc)"
+        },
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1775294794035_nkn638.svg",
+        "image": "https://asset.cantian.ai/main/banner_1780972428158_pzb461.webp",
+        "title": {
+          "zh": "画出你的灵魂伴侣",
+          "en": "Draw Your Soulmate",
+          "zh-TW": "畫出你的靈魂伴侶",
+          "ja": "ソウルメイトを描く",
+          "ko": "소울메이트 그리기",
+          "vi": "Vẽ tri kỷ linh hồn của bạn"
+        },
+        "subtitle": {
+          "zh": "看看你命中注定的那个TA",
+          "en": "See your destined soulmate",
+          "zh-TW": "看看你命中注定的那個TA",
+          "ja": "運命の人を見てみましょう",
+          "ko": "운명적인 당신의 짝을 만나보세요",
+          "vi": "Thử xem TA định mệnh của bạn"
+        },
+        "description": {
+          "zh": "基于您的八字档案，\\n由参天AI为您勾勒出缘分另一半，\\n缘，妙不可言！",
+          "en": "Based on your BaZi profile, let AI sketch your destined soulmate. Fate is wonderful!",
+          "zh-TW": "基於您的八字檔案，由參天AI為您勾勒出緣分另一半，緣，妙不可言！",
+          "ja": "あなたの四柱推命データに基づき、AIが運命の相手を描き出します。ご縁は不思議なものです！",
+          "ko": "사주 데이터를 바탕으로 AI가 운명의 짝을 그려드립니다. 인연은 참으로 묘합니다!",
+          "vi": "Dựa trên hồ sơ Bát Tự của bạn,\nCantian AI sẽ phác họa nửa kia duyên phận dành cho bạn,\nDuyên, thật diệu kỳ!"
+        },
+        "components": [
+          {
+            "type": "PROFILE_SELECTOR",
+            "field": "profileId",
+            "optional": false,
+            "minItems": 1,
+            "maxItems": 1
+          }
+        ],
+        "createdAt": "2026-04-07T09:34:35.623Z",
+        "updatedAt": "2026-06-09T02:33:51.494Z",
+        "id": "soulmate"
+      },
+      {
+        "type": "CHIP",
+        "label": {
+          "zh": "六爻问事",
+          "en": "I Ching Divination",
+          "zh-TW": "六爻問事",
+          "ja": "六爻占術",
+          "ko": "육효 점복",
+          "vi": "Lục Hào vấn sự"
+        },
+        "costCredit": 0,
+        "placeholder": {
+          "zh": "输入想问的事，尽量具体",
+          "en": "Ask one specific question",
+          "zh-TW": "輸入想問的事，盡量具體",
+          "ja": "占いたいことを具体的に入力",
+          "ko": "궁금한 일을 구체적으로 입력",
+          "vi": "Nhập điều bạn muốn hỏi, càng cụ thể càng tốt"
+        },
+        "icon": "https://asset.cantian.ai/dev/skill_icon_1775018553746_dhsidf.svg",
+        "image": "https://asset.cantian.ai/main/banner_1780972466584_oijjhy.webp",
+        "title": {
+          "zh": "六爻问事",
+          "en": "I Ching Oracle",
+          "zh-TW": "六爻問事",
+          "ja": "六爻占術",
+          "ko": "육효 점복",
+          "vi": "Lục Hào vấn sự"
+        },
+        "subtitle": {
+          "zh": "遇事难决，先问一卦",
+          "en": "When in Doubt, Ask the Hexagram",
+          "zh-TW": "遇事難決，先問一卦",
+          "ja": "迷ったら、まず一卦",
+          "ko": "망설일 땐 먼저 한 괘",
+          "vi": "Phân vân thì hỏi một quẻ"
+        },
+        "description": {
+          "zh": "一事一问，起一卦看眼前之事。\n看卦象里的变化，\n也看这件事接下来会怎么走。",
+          "en": "Ask one question and cast a hexagram.\nRead the changes within the oracle,\nand see where this situation may be heading.",
+          "zh-TW": "一事一問，起一卦看眼前之事。\n看卦象裡的變化，\n也看這件事接下來會怎麼走。",
+          "ja": "一つの問いに、一つの卦。\n卦に現れる変化を読み、\nこの先の流れを見ていきます。",
+          "ko": "한 가지 일을 묻고 한 번 괘를 세웁니다.\n괘에 드러난 변화를 읽고,\n이 일이 앞으로 어떻게 흘러갈지 살펴봅니다.",
+          "vi": "Một việc một hỏi, lập một quẻ để xem việc trước mắt.\nXem sự biến hóa trong quẻ,\nvà xem việc này sắp tới sẽ đi theo hướng nào."
+        },
+        "createdAt": "2026-04-07T09:34:21.854Z",
+        "updatedAt": "2026-06-12T03:38:58.423Z",
+        "instruction": "function:Create_liuyao_asset",
+        "id": "liuyao"
+      }
+    ],
+    "pagination": {
+      "limit": 12,
+      "offset": 0,
+      "total": 12
+    }
+  }
+}

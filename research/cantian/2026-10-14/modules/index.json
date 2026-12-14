@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "63840",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/63840.js",
+    "start": 139962,
+    "end": 139997,
+    "sha256": "5a6b34841ea22e9789dcfac3d7414c9861625549b50562fb7049212024199c8a",
+    "matches": []
+  },
+  {
+    "id": "60053",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/60053.js",
+    "start": 136153,
+    "end": 139955,
+    "sha256": "50c3ba841221ffc814d373a6b3ecff94948b530057ebac862d47ae891f768ce5",
+    "matches": []
+  },
+  {
+    "id": "85893",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/85893.js",
+    "start": 136111,
+    "end": 136146,
+    "sha256": "3dd88f00dea8cbe0e3098bbd07745583d16711fea4524d6ef6f5582e0bdf786f",
+    "matches": []
+  },
+  {
+    "id": "67294",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/67294.js",
+    "start": 136069,
+    "end": 136104,
+    "sha256": "75dad080cbcfc2ec939902ba60fefc59337a1289ca73a5fc1fdad309c51d30db",
+    "matches": []
+  },
+  {
+    "id": "72408",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/72408.js",
+    "start": 129711,
+    "end": 136062,
+    "sha256": "983082edf31713b7a0a276d7d831aebd9bac4cf62646022397780427e77ac84a",
+    "matches": []
+  },
+  {
+    "id": "75251",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/75251.js",
+    "start": 129121,
+    "end": 129704,
+    "sha256": "49fe09d1ae3ffc8ecfba785dd734d12c3e0f00747e6f82d9249389de478bd281",
+    "matches": []
+  },
+  {
+    "id": "73935",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/73935.js",
+    "start": 128874,
+    "end": 129114,
+    "sha256": "219b7e2e3d1c5372b4c9f58e0d9032e495f1549584c6a444ae4c455817ffdb02",
+    "matches": []
+  },
+  {
+    "id": "20745",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/20745.js",
+    "start": 128782,
+    "end": 128867,
+    "sha256": "12562d9fe05b50645d178fe79b9ad4349528d8fb0bd41fb490cee70e7ac2ce85",
+    "matches": []
+  },
+  {
+    "id": "64448",
+    "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/64448.js",
+    "start": 83,
+    "end": 128775,
+    "sha256": "ad2de0bc0bd56c6197a46dac28e2b750983d06db1093d517224d00c07afb643f",
+    "matches": []
+  },
+  {
+    "id": "61757",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/61757.js",
+    "start": 112922,
+    "end": 113624,
+    "sha256": "a6ad68005894308eefce6e713fbab5267c1dc83618955b89b79fc1e7c0ce9f11",
+    "matches": []
+  },
+  {
+    "id": "38754",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/38754.js",
+    "start": 112750,
+    "end": 112915,
+    "sha256": "762a9a0a80435916cfadf54f2aaf649be3096724b8c38b67d0c990c832bd6242",
+    "matches": []
+  },
+  {
+    "id": "72431",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/72431.js",
+    "start": 112731,
+    "end": 112743,
+    "sha256": "5ef5d1ac865d5989c69073dafa4c847fa199f1777c72dfb16a5d61104b6bc6f3",
+    "matches": []
+  },
+  {
+    "id": "92407",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/92407.js",
+    "start": 111434,
+    "end": 112724,
+    "sha256": "2c588de3e3d9f8997866905ffa984b8f0ced0e469c55e93ef28857b4ce90cbf5",
+    "matches": []
+  },
+  {
+    "id": "80676",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/80676.js",
+    "start": 111024,
+    "end": 111427,
+    "sha256": "264475bb1274a33bc95048941f104fc973b5cf014fe4499bfd4225f6ac243431",
+    "matches": []
+  },
+  {
+    "id": "79423",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/79423.js",
+    "start": 110789,
+    "end": 111017,
+    "sha256": "a9956f258103cde31d337cba7db4be1f47d1473aef7333d237239d529679fe91",
+    "matches": []
+  },
+  {
+    "id": "78018",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/78018.js",
+    "start": 103619,
+    "end": 110782,
+    "sha256": "484525c8c07233f2c93e1d9b1625b7b6ae60d467a23ec2ead984e4c1753e89a2",
+    "matches": []
+  },
+  {
+    "id": "83179",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/83179.js",
+    "start": 103447,
+    "end": 103612,
+    "sha256": "41dd511608da8dc895f63d510435078297b6a7a205d7e879eee4ce680b3b5aab",
+    "matches": []
+  },
+  {
+    "id": "99903",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/99903.js",
+    "start": 101120,
+    "end": 103440,
+    "sha256": "c8c7fe341e341966f8a892de4966795009c8d587f083f858002a5325ee2c3133",
+    "matches": []
+  },
+  {
+    "id": "35277",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/35277.js",
+    "start": 100345,
+    "end": 101113,
+    "sha256": "89cc95d8ea70107d334cb6194660567bf79b3610bf1bf285fe37e5bd802bf7b0",
+    "matches": []
+  },
+  {
+    "id": "66406",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/66406.js",
+    "start": 99979,
+    "end": 100338,
+    "sha256": "ab54e4540ecf8e3744e279a20f929c579b2422b21ae0871dee2e2eb7c131b2ae",
+    "matches": []
+  },
+  {
+    "id": "17500",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/17500.js",
+    "start": 99712,
+    "end": 99972,
+    "sha256": "7d528ec6ff190ffa0564e3393f52c6642d5ec7df18fe6c1c8b670bfae5cc20af",
+    "matches": []
+  },
+  {
+    "id": "47380",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/47380.js",
+    "start": 96651,
+    "end": 99705,
+    "sha256": "9b14800c81f78d449acfdb6d91ef752446e02c3688a5db290c4873b505a2e8f9",
+    "matches": []
+  },
+  {
+    "id": "68330",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/68330.js",
+    "start": 94187,
+    "end": 96644,
+    "sha256": "ba011645afe9c86e718179c2c47db40a1b4ce63344640c6e50e37c9403bb78dd",
+    "matches": []
+  },
+  {
+    "id": "34714",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/34714.js",
+    "start": 93673,
+    "end": 94180,
+    "sha256": "42581b637a2f652ea212c19c7b99f0d770e4ceac789f6288556f82e7c61b7d64",
+    "matches": []
+  },
+  {
+    "id": "32657",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/32657.js",
+    "start": 93456,
+    "end": 93666,
+    "sha256": "2e4bfab6d8286b8042a7ee80c0819f3ddee55bc8262d929408add1b00458ff5c",
+    "matches": []
+  },
+  {
+    "id": "40497",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/40497.js",
+    "start": 93159,
+    "end": 93449,
+    "sha256": "ac5d03b8b0f8fea854572dd88e4647cb17524c9916f716585b251c51ed175854",
+    "matches": []
+  },
+  {
+    "id": "19730",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/19730.js",
+    "start": 92300,
+    "end": 93152,
+    "sha256": "b2f6fbdeaeb9f108a697230a9f95ff38554ac794eade7e49fab0a9728ba1a6f9",
+    "matches": []
+  },
+  {
+    "id": "66777",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/66777.js",
+    "start": 92001,
+    "end": 92293,
+    "sha256": "e582ee247b009d1bc208940e247db1b3b36aed87c2c1fb8a6f5fc739a22f5926",
+    "matches": []
+  },
+  {
+    "id": "52913",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/52913.js",
+    "start": 91421,
+    "end": 91994,
+    "sha256": "1e814ba84755637573f8e3d18ef307efb3e7107df77a1bea74ffea5d2f61c4fb",
+    "matches": []
+  },
+  {
+    "id": "92122",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/92122.js",
+    "start": 91048,
+    "end": 91414,
+    "sha256": "0cb2c14290b539499c25f03b994da1be2f3746903aa8451b957a756288e36865",
+    "matches": []
+  },
+  {
+    "id": "57085",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/57085.js",
+    "start": 90802,
+    "end": 91041,
+    "sha256": "769ba0aa0aa7a4e13ef932e6fb2fafe0273235d9963ac0e3c17e63645cbaf447",
+    "matches": []
+  },
+  {
+    "id": "53955",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/53955.js",
+    "start": 90440,
+    "end": 90795,
+    "sha256": "2d7af8b3d06f0ad099416363df70b29d059a7980581077cfbdd8aec12facd8e4",
+    "matches": []
+  },
+  {
+    "id": "9936",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/9936.js",
+    "start": 90098,
+    "end": 90433,
+    "sha256": "f98ba46bd1648b8d6be1ea06f4a92a24f55cb9a047af17a65e8fcf2684ea9675",
+    "matches": []
+  },
+  {
+    "id": "69888",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/69888.js",
+    "start": 89574,
+    "end": 90092,
+    "sha256": "b3a1df22616527723d915d97388e9172574199c12c67d744be8f2aa04f01365d",
+    "matches": []
+  },
+  {
+    "id": "91417",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/91417.js",
+    "start": 88966,
+    "end": 89567,
+    "sha256": "2c799ed46f336e4551bab92fc85be1b481f48b1ee847abdf9bc6c4832b487b3c",
+    "matches": []
+  },
+  {
+    "id": "79062",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/79062.js",
+    "start": 88665,
+    "end": 88959,
+    "sha256": "d2d8d7124155c38eb16d477fb20c3a62b9998294aa25947b4ea1cb669a7d730a",
+    "matches": []
+  },
+  {
+    "id": "50631",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/50631.js",
+    "start": 88275,
+    "end": 88658,
+    "sha256": "2b4a2df60685b8c7210f2c6a6badec3d391e6567e17e33e7dd86987eb3d5c660",
+    "matches": []
+  },
+  {
+    "id": "46504",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/46504.js",
+    "start": 87201,
+    "end": 88268,
+    "sha256": "a41d1cd63de8d24ef8d1841cfd1399719f8fe7aa6fe954eab4c8220b76b77887",
+    "matches": []
+  },
+  {
+    "id": "37823",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/37823.js",
+    "start": 86941,
+    "end": 87194,
+    "sha256": "a4525bf871582a4dd0643b54b6dd15965315bd4cad7b3f211b17e38c3b2f50d3",
+    "matches": []
+  },
+  {
+    "id": "48041",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/48041.js",
+    "start": 85889,
+    "end": 86934,
+    "sha256": "5a6879903b62eb95b54ea33a9b5b2cf7e96f655711cfac8c8a3f9159208ffbb9",
+    "matches": []
+  },
+  {
+    "id": "89467",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/89467.js",
+    "start": 85230,
+    "end": 85882,
+    "sha256": "bf53f1ae271763b1bb681987f1fcb9f6dac1e7ce7ac3c019d6a63d1a6609e03e",
+    "matches": []
+  },
+  {
+    "id": "72192",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/72192.js",
+    "start": 84686,
+    "end": 85223,
+    "sha256": "a5ea3ef51d97b59eba47152807c90a9930200a2332b9ea0eb24623c0b36ed734",
+    "matches": []
+  },
+  {
+    "id": "74656",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/74656.js",
+    "start": 84458,
+    "end": 84679,
+    "sha256": "2e5e1a76a6e8029c70b42d6e7f653c4c02a70a61b59038e82e073690ec82c677",
+    "matches": []
+  },
+  {
+    "id": "76525",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/76525.js",
+    "start": 83959,
+    "end": 84451,
+    "sha256": "c6cadf425b9db30079f660ec1ff54e3d9dadde8e84e3903c1768b9a7b20867ea",
+    "matches": []
+  },
+  {
+    "id": "54551",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/54551.js",
+    "start": 83658,
+    "end": 83952,
+    "sha256": "3d0f178c218ff1bde91063a855e141d0056e76e27393af1aa8986ea9ccf6b332",
+    "matches": []
+  },
+  {
+    "id": "46286",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/46286.js",
+    "start": 83357,
+    "end": 83651,
+    "sha256": "b6b02da13181143f008a504ff0f5aa6d46e1f3bc6aaf54d2641fe6e58f7c7349",
+    "matches": []
+  },
+  {
+    "id": "3913",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/3913.js",
+    "start": 82986,
+    "end": 83350,
+    "sha256": "daa19878eca17e98bcb036e99ccadf6fe88b633d4627841c2bd3c6d1caee77ed",
+    "matches": []
+  },
+  {
+    "id": "45298",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/45298.js",
+    "start": 58983,
+    "end": 82980,
+    "sha256": "251d8f6ed69d6b3350d5fcaa0cec46f4ae98da8ac5d197344949712d8125f3b4",
+    "matches": []
+  },
+  {
+    "id": "10546",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/10546.js",
+    "start": 57625,
+    "end": 58976,
+    "sha256": "8c885d0e661f75be3c4c88caddfaa9f59c7bd4f9dd4d7f7ab61a18003757ed6b",
+    "matches": []
+  },
+  {
+    "id": "81928",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/81928.js",
+    "start": 57403,
+    "end": 57618,
+    "sha256": "1f1b17db7b26ce98c2fba7a36d67a0bef7241c507adc322e10d56337490b535a",
+    "matches": []
+  },
+  {
+    "id": "8040",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/8040.js",
+    "start": 57193,
+    "end": 57396,
+    "sha256": "be791b40bb73da1d1a0a18c505058aa5e5d59f874bfb55eaccb82745b7aa71b3",
+    "matches": []
+  },
+  {
+    "id": "60435",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/60435.js",
+    "start": 56977,
+    "end": 57187,
+    "sha256": "dd302589f84721a1c1cd742c7f8ca4b18efac168d74d72c0ea2a6f857062dedd",
+    "matches": []
+  },
+  {
+    "id": "27491",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/27491.js",
+    "start": 56645,
+    "end": 56970,
+    "sha256": "046d78765335f3e0dc120c24a4e9c3d5bfbc9b20205675714064e9dba975de1f",
+    "matches": []
+  },
+  {
+    "id": "53395",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/53395.js",
+    "start": 56290,
+    "end": 56638,
+    "sha256": "438d367f87fe8ab6dea69d46d9aae08e82fa30cc3415abbc7c75aac02935eaf4",
+    "matches": []
+  },
+  {
+    "id": "11098",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/11098.js",
+    "start": 56188,
+    "end": 56283,
+    "sha256": "91e670dab0a48732fd2568116f90d2ccf53e2f6fa05f7c6331bb3e722c5dd72d",
+    "matches": []
+  },
+  {
+    "id": "85001",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/85001.js",
+    "start": 55772,
+    "end": 56181,
+    "sha256": "5c741a1aff0dba4b93c6c0afe88c4efaaa1a73ac63cfcf04da2d413c7fdc7157",
+    "matches": []
+  },
+  {
+    "id": "50947",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/50947.js",
+    "start": 55290,
+    "end": 55765,
+    "sha256": "663c69501a32e094398836f189677dd729ef1d9aa283ae6ea5864e80e2dfae79",
+    "matches": []
+  },
+  {
+    "id": "65997",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/65997.js",
+    "start": 54856,
+    "end": 55283,
+    "sha256": "b37ed972f743d625b115424bb42fcf918fc8c23b1696ce371ac195afb787de3a",
+    "matches": []
+  },
+  {
+    "id": "96594",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/96594.js",
+    "start": 54153,
+    "end": 54849,
+    "sha256": "26c5cd9fab8135a924a96e29f17ed67d49a63e1b2e900afecf5864b83b48ca4f",
+    "matches": []
+  },
+  {
+    "id": "23945",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/23945.js",
+    "start": 53895,
+    "end": 54146,
+    "sha256": "c0cfff7d3d6d37031f89205a266aabe442657394777a72c3a08b6cc8d7ac2a64",
+    "matches": []
+  },
+  {
+    "id": "54165",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/54165.js",
+    "start": 53542,
+    "end": 53888,
+    "sha256": "f3c8f9cf61b9b53b8d28d6f9de2ab10f885a7082dcf56acdee12f5fd2cd4711d",
+    "matches": []
+  },
+  {
+    "id": "95612",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/95612.js",
+    "start": 53128,
+    "end": 53535,
+    "sha256": "e58f57c6ed8bfe9edb32d9b66feb5fb7a793b2288efa75de04c1caec24aaf498",
+    "matches": []
+  },
+  {
+    "id": "22608",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/22608.js",
+    "start": 52740,
+    "end": 53121,
+    "sha256": "91966208fcb45377e594e1f31d0ea39a00dd58f2b236b67f14173b2fb12a78c9",
+    "matches": []
+  },
+  {
+    "id": "23867",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/23867.js",
+    "start": 50570,
+    "end": 52733,
+    "sha256": "d60ae519254ca3aa419fae5975181776c92acb3396591419d677554099205ccf",
+    "matches": []
+  },
+  {
+    "id": "71515",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/71515.js",
+    "start": 50345,
+    "end": 50563,
+    "sha256": "f622f4f58b8cfc926b9ba811b3d38f55bdac0291adceeed58bd414c13447f135",
+    "matches": []
+  },
+  {
+    "id": "51435",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/51435.js",
+    "start": 50068,
+    "end": 50338,
+    "sha256": "38e342a89fc1291e44ae87306bee68b1ed70cb6bd22fc41aa1e122629120e706",
+    "matches": []
+  },
+  {
+    "id": "42929",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/42929.js",
+    "start": 44556,
+    "end": 50061,
+    "sha256": "702d5bc59146f223d41a631e52409df41ed70a45a4badadcec96c92a31318be6",
+    "matches": []
+  },
+  {
+    "id": "42989",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/42989.js",
+    "start": 43424,
+    "end": 44549,
+    "sha256": "eebfbefd92221e0fc6b88023a83d0a86ab879687758e0a94bf3b670168adf5c9",
+    "matches": []
+  },
+  {
+    "id": "60257",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/60257.js",
+    "start": 42859,
+    "end": 43417,
+    "sha256": "d713ac5051ac8e7db7573d7067609ae405744c6273e9b00a6ef0d722f45ae77c",
+    "matches": []
+  },
+  {
+    "id": "48214",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/48214.js",
+    "start": 42606,
+    "end": 42852,
+    "sha256": "a8bcf3a77795fcfb4f581c52b87f3edb29e6b4470c0de490133f49c0d101f3c9",
+    "matches": []
+  },
+  {
+    "id": "88995",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/88995.js",
+    "start": 42384,
+    "end": 42599,
+    "sha256": "61d02a24a64c5f34f63a7adcfdc21404eaf3aceaeeea0f2b80ec7f80ed7eb563",
+    "matches": []
+  },
+  {
+    "id": "2111",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/2111.js",
+    "start": 40230,
+    "end": 42377,
+    "sha256": "4b56dcf19af8717ddb9fc07849fab3f24c05694803677d9653cd7effe2f536a8",
+    "matches": []
+  },
+  {
+    "id": "33802",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/33802.js",
+    "start": 39546,
+    "end": 40224,
+    "sha256": "86c02d68c9e6d0ea97268a8a07b9aea431d7e52b791e0fc439570d8235765c6e",
+    "matches": []
+  },
+  {
+    "id": "41530",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/41530.js",
+    "start": 38954,
+    "end": 39539,
+    "sha256": "ff71d8f83d2b6950f909af05256de09c6694af13316dca019c6ea929e0fb75fe",
+    "matches": []
+  },
+  {
+    "id": "97178",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/97178.js",
+    "start": 38604,
+    "end": 38947,
+    "sha256": "f3cfad5e7b283069e2f052dbc36e6ebd6e8578cf60157f230dc2f92a97e4e20d",
+    "matches": []
+  },
+  {
+    "id": "68140",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/68140.js",
+    "start": 37959,
+    "end": 38597,
+    "sha256": "4a18c8127704378c7df16c05f5f552dad687efdf24a8ee27413e21b73dfea9f0",
+    "matches": []
+  },
+  {
+    "id": "21152",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/21152.js",
+    "start": 36953,
+    "end": 37952,
+    "sha256": "d4d22c4e09252ab7d11f85572ea4f48dc1cf4dd49de16cf4314211d7af76317e",
+    "matches": []
+  },
+  {
+    "id": "93436",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/93436.js",
+    "start": 36340,
+    "end": 36946,
+    "sha256": "ad99d88bfa435ceeb3ec1ec97f405798cb5c6e43113d1e3765f8cf4759d164c4",
+    "matches": []
+  },
+  {
+    "id": "23381",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/23381.js",
+    "start": 32546,
+    "end": 36333,
+    "sha256": "2fdd4ce20cc5997ffcc99af25e99e4fb1fc5efd0128bdca386637c427677f5ff",
+    "matches": []
+  },
+  {
+    "id": "43079",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/43079.js",
+    "start": 30024,
+    "end": 32539,
+    "sha256": "8dff7cb300f48c06700e5e745b87f715ccc72b837a70a9ab46a892cf9ac75b71",
+    "matches": []
+  },
+  {
+    "id": "49856",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/49856.js",
+    "start": 26178,
+    "end": 30017,
+    "sha256": "0b6ca2b9e9dfd0579bdc2c1a56b310f4a354c16ddf965c467f8412b4142e55a5",
+    "matches": []
+  },
+  {
+    "id": "46494",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/46494.js",
+    "start": 25082,
+    "end": 26171,
+    "sha256": "4a7ae24035734b50166ae0ab2be2f6c91cffcf2e176238ec46d0f92d66e8b467",
+    "matches": []
+  },
+  {
+    "id": "36075",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/36075.js",
+    "start": 23617,
+    "end": 25075,
+    "sha256": "ba2a43afcfff45fafd68ded46f1d9e81fc5f528628cf3a7b4d0ba8fbda2ed9a9",
+    "matches": []
+  },
+  {
+    "id": "84474",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/84474.js",
+    "start": 22777,
+    "end": 23610,
+    "sha256": "51c7d7b7a93474f62a619f754a0dcb4f631207eb7089b922c027d489bd2d4637",
+    "matches": []
+  },
+  {
+    "id": "68324",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/68324.js",
+    "start": 22177,
+    "end": 22770,
+    "sha256": "ceca2beb6041e21e06b008dd69ec8f4b70b580a248cc11ad8819dcc0b63da647",
+    "matches": []
+  },
+  {
+    "id": "30646",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/30646.js",
+    "start": 21762,
+    "end": 22170,
+    "sha256": "e60184e786b61086f91e71ba4b32a1fcd6a80b815111b61eeee701a64941caa0",
+    "matches": []
+  },
+  {
+    "id": "16144",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/16144.js",
+    "start": 21130,
+    "end": 21755,
+    "sha256": "7ba2a53cb5de68bfd34cc5f716721fe57b40aa273e33298fce4e31e56c73c594",
+    "matches": []
+  },
+  {
+    "id": "66808",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/66808.js",
+    "start": 20517,
+    "end": 21123,
+    "sha256": "8416a1abc0350ab50946edcf9a838c11894ec1c695db5b0e6d2ef879c8c7c5f1",
+    "matches": []
+  },
+  {
+    "id": "23419",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/23419.js",
+    "start": 18796,
+    "end": 20510,
+    "sha256": "8f26fa95ad98c3ee37fbe777d8ea1aca34f74719be7b23279c4221c0a5ff9649",
+    "matches": []
+  },
+  {
+    "id": "67022",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/67022.js",
+    "start": 18278,
+    "end": 18789,
+    "sha256": "e31c63474156f27784efe1071d2647e64b750e3dbc0e89d2119353b56c05f2cb",
+    "matches": []
+  },
+  {
+    "id": "98337",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/98337.js",
+    "start": 17727,
+    "end": 18271,
+    "sha256": "572645048278d524e243bf0fe4a13f4b1a11efcddb71a0fced897ab4ebacbf8b",
+    "matches": []
+  },
+  {
+    "id": "43136",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/43136.js",
+    "start": 17255,
+    "end": 17720,
+    "sha256": "e7b2c813d38173cee02d373fa6f9c509e9625a9e6d70e346506071e1043817e7",
+    "matches": []
+  },
+  {
+    "id": "89930",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/89930.js",
+    "start": 7807,
+    "end": 17248,
+    "sha256": "e1adf600f47c048af075336ad763c24158643656bb3834e1a0b83758085468df",
+    "matches": []
+  },
+  {
+    "id": "6913",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/6913.js",
+    "start": 5383,
+    "end": 7800,
+    "sha256": "0db205a6fb6cc1e2f54e450d23a733f4cff0ba0f272c3c30fff71e4f3d6dc195",
+    "matches": []
+  },
+  {
+    "id": "91149",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/91149.js",
+    "start": 4943,
+    "end": 5377,
+    "sha256": "f958fa963435cfd9982b500b89b8eb9c1b91cf96dc810ac9c64fad24ecb8d786",
+    "matches": []
+  },
+  {
+    "id": "4166",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/4166.js",
+    "start": 4429,
+    "end": 4936,
+    "sha256": "6b282ad575ec76c846a2ffbccf469a7b5da46d72f900109a6fd0cf4f2659ec63",
+    "matches": []
+  },
+  {
+    "id": "84920",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/84920.js",
+    "start": 3398,
+    "end": 4423,
+    "sha256": "db9a6f8f1c47b6c0f50a672972ded87fb59b451175c08e448fe7afc1a6de6c03",
+    "matches": []
+  },
+  {
+    "id": "17169",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/17169.js",
+    "start": 2711,
+    "end": 3391,
+    "sha256": "c9015e22466220aaebe9b37e58023d64ff41a409aea0a5b890669d7ef4737753",
+    "matches": []
+  },
+  {
+    "id": "65490",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/65490.js",
+    "start": 2159,
+    "end": 2704,
+    "sha256": "f579c283a2eec114bb8e15e8192360cb3dc8bfcd74d5c790b86196dcb184204c",
+    "matches": []
+  },
+  {
+    "id": "89470",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/89470.js",
+    "start": 1671,
+    "end": 2152,
+    "sha256": "77453014c242cae6ffb61cd39bae4f2f8b33b91dfde063de3724e2301e0c315e",
+    "matches": []
+  },
+  {
+    "id": "40037",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/40037.js",
+    "start": 276,
+    "end": 1664,
+    "sha256": "cb740a5c0ccff15e1dde4f66061746a2e2c617c6d08cf1be8813bfbc1ec32364",
+    "matches": []
+  },
+  {
+    "id": "84878",
+    "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/84878.js",
+    "start": 69,
+    "end": 269,
+    "sha256": "4280f492ecdb78947582c299f7656f7848d61d28f48294f84b8354f3a51846b3",
+    "matches": []
+  },
+  {
+    "id": "31993",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/31993.js",
+    "start": 563699,
+    "end": 564355,
+    "sha256": "1797014e37723ae05b2e1f4f29c9c5eff3ca1fcdf2e935648147a314fe8ba3e8",
+    "matches": []
+  },
+  {
+    "id": "26613",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/26613.js",
+    "start": 356211,
+    "end": 563692,
+    "sha256": "ec2da1dbd4805722cad6e246d86155ae7114166aa5188de0521ac79575139663",
+    "matches": []
+  },
+  {
+    "id": "64712",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/64712.js",
+    "start": 323047,
+    "end": 356204,
+    "sha256": "a48076c6b5a43b93abfd032138c550a5f74c33c9714243b814a8d9b092a50fa7",
+    "matches": []
+  },
+  {
+    "id": "67421",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/67421.js",
+    "start": 312735,
+    "end": 323040,
+    "sha256": "85db55ebd4a9da2ffe76c5d80cb93fe58a727abb871ea3bd214abcaf0dc142ce",
+    "matches": []
+  },
+  {
+    "id": "90512",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/90512.js",
+    "start": 312303,
+    "end": 312728,
+    "sha256": "32241fec01c10b6534fbfa357f2a27808b7a22fade47e1d79bfb929dda591e88",
+    "matches": []
+  },
+  {
+    "id": "12003",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/12003.js",
+    "start": 311481,
+    "end": 312296,
+    "sha256": "427c51fde97d41fedbf9d240fac00024659ba11351402491e62e1e5f4d218b1c",
+    "matches": []
+  },
+  {
+    "id": "96219",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/96219.js",
+    "start": 311066,
+    "end": 311474,
+    "sha256": "b95cc8338cb2fc3075927a35038e6b7e0e632ce95d0b31bd8b3da64fb601b2bc",
+    "matches": []
+  },
+  {
+    "id": "7546",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/7546.js",
+    "start": 310532,
+    "end": 311059,
+    "sha256": "2ac3be2e476ec859b322e523dec589e40d984d693a8b2076fea52937c95728bb",
+    "matches": []
+  },
+  {
+    "id": "9981",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/9981.js",
+    "start": 310402,
+    "end": 310526,
+    "sha256": "89ff4135a13a2f10edc45affe52060b1e82d90aaef8a95513f87af27af506e18",
+    "matches": []
+  },
+  {
+    "id": "77342",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/77342.js",
+    "start": 309406,
+    "end": 310396,
+    "sha256": "0888cbf198f1b758137879ac4c4cc1ae40877daf61a9f5af13596e4d8c03088e",
+    "matches": []
+  },
+  {
+    "id": "79698",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/79698.js",
+    "start": 309208,
+    "end": 309399,
+    "sha256": "c4aafe0807ce82f439758541681a335fbff633579951cda900b262e308902227",
+    "matches": []
+  },
+  {
+    "id": "66908",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/66908.js",
+    "start": 301807,
+    "end": 309201,
+    "sha256": "ab5ff1c48904a3c290cc4714697cda7b6c0de5c3d4d761a8bbfc95d934dd4f1f",
+    "matches": []
+  },
+  {
+    "id": "88426",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/88426.js",
+    "start": 300179,
+    "end": 301800,
+    "sha256": "08804ece10063eb993408b644b616d292dc5c527eed29445ad22a0e6c1cf53d5",
+    "matches": []
+  },
+  {
+    "id": "75320",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/75320.js",
+    "start": 299618,
+    "end": 300172,
+    "sha256": "0f07bc030c77f9f8635cf4f4a82b68bb0786616f302b878319b05e3013db343f",
+    "matches": []
+  },
+  {
+    "id": "29115",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/29115.js",
+    "start": 297609,
+    "end": 299611,
+    "sha256": "e0c92875f475a651b08c21ca21b6f88c8d78529b29e5c40384cbf9d795c2e821",
+    "matches": []
+  },
+  {
+    "id": "42651",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/42651.js",
+    "start": 297264,
+    "end": 297602,
+    "sha256": "822d9bad09c2d65670463695309744ed1ed5b4fdd11d4862c838aec6f3eb1d68",
+    "matches": []
+  },
+  {
+    "id": "53990",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/53990.js",
+    "start": 271212,
+    "end": 297257,
+    "sha256": "1c7901f96a2d352556f97b59796e74b30e9b865cb30178558dec4309c5b929a8",
+    "matches": [
+      "sticky"
+    ]
+  },
+  {
+    "id": "86419",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/86419.js",
+    "start": 266374,
+    "end": 271205,
+    "sha256": "6cd16cfbf9d60fe948220458cdd8adac07b5689cf9c44281e01bda63336b52d6",
+    "matches": []
+  },
+  {
+    "id": "91276",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/91276.js",
+    "start": 266100,
+    "end": 266367,
+    "sha256": "94dd568dd560fae49f71b1202dd2b88d2dfc79afd3b227ad28bdd8d74b4014fa",
+    "matches": []
+  },
+  {
+    "id": "95420",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/95420.js",
+    "start": 262979,
+    "end": 266093,
+    "sha256": "86fd2a92ff15ac1c4c8fed8b7d0edb5652a17923e8c7411df8d1484f503adeb7",
+    "matches": []
+  },
+  {
+    "id": "27552",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/27552.js",
+    "start": 262358,
+    "end": 262972,
+    "sha256": "9ab602ef1df975071671a38a1f57349c53bd8886cc75c004b6f8224b58f16f30",
+    "matches": []
+  },
+  {
+    "id": "46063",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/46063.js",
+    "start": 258721,
+    "end": 262351,
+    "sha256": "49b75402dff6778f69f319a4d8b5c89e3de9cc896c521d647d7d368802c8121e",
+    "matches": []
+  },
+  {
+    "id": "78990",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/78990.js",
+    "start": 258437,
+    "end": 258714,
+    "sha256": "01dbcd93799629edd90c9fc89bb3a5962c02955b9f15767834ef894bca59ff44",
+    "matches": []
+  },
+  {
+    "id": "12854",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/12854.js",
+    "start": 252961,
+    "end": 258430,
+    "sha256": "91f4d9d835c4137bed5deb4a6fc6fc2c0fa17dcef1a6579d32d6525deec8be00",
+    "matches": []
+  },
+  {
+    "id": "25360",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/25360.js",
+    "start": 251612,
+    "end": 252954,
+    "sha256": "16b1ff16c713800686973bbc3aeb3e440515743801a17b11ff8c65a81e61f662",
+    "matches": []
+  },
+  {
+    "id": "28771",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/28771.js",
+    "start": 251180,
+    "end": 251605,
+    "sha256": "b9e218118a1b64a12cf931dae991365345ac7d7939ee2ec0e54666d94b69d75d",
+    "matches": []
+  },
+  {
+    "id": "36206",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/36206.js",
+    "start": 250913,
+    "end": 251173,
+    "sha256": "f1ae38e6755960c8b326413f66178607219c5383991814f4c456fda2ff8dd1af",
+    "matches": []
+  },
+  {
+    "id": "93967",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/93967.js",
+    "start": 250284,
+    "end": 250906,
+    "sha256": "696a63743adea270a280456e34ba744d1c4f0ad21f287dab27db3eb99c5b3423",
+    "matches": []
+  },
+  {
+    "id": "71739",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/71739.js",
+    "start": 250142,
+    "end": 250277,
+    "sha256": "9d41bf17a5b99e8f3e74714a478766b1b18e02eed650eb94c83b120f87d8af04",
+    "matches": []
+  },
+  {
+    "id": "69328",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/69328.js",
+    "start": 247987,
+    "end": 250135,
+    "sha256": "42119356e93402eea2a1ff0c32ef7fad1a6cf5c0bc99e8e696e29c864ef8d24d",
+    "matches": []
+  },
+  {
+    "id": "6223",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/6223.js",
+    "start": 237202,
+    "end": 247980,
+    "sha256": "31b6bce97c62813d2a3c5a58ab2ef6ecd52734ecb8b55ab67a91f23905c7469a",
+    "matches": []
+  },
+  {
+    "id": "59864",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/59864.js",
+    "start": 237148,
+    "end": 237196,
+    "sha256": "b130b08bfd2e3426e3ad841fb6283f1883c7d4e2b1993999f11a79ae799bb47a",
+    "matches": []
+  },
+  {
+    "id": "69921",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/69921.js",
+    "start": 235004,
+    "end": 237141,
+    "sha256": "c65a6a8fc7338d26aecf52eeaf940e4ffb8ccb44fcca873f1827b504d4cf1716",
+    "matches": []
+  },
+  {
+    "id": "97005",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/97005.js",
+    "start": 230835,
+    "end": 234997,
+    "sha256": "557bbf685068bd0f26c14f1c1dd4f09c083ecf8a4cc3ea39177ef12c9d601e47",
+    "matches": []
+  },
+  {
+    "id": "10026",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/10026.js",
+    "start": 229258,
+    "end": 230828,
+    "sha256": "40c426d968efc9fd9029a11c92affc73eec4b195c2ca84da5463a1b4188e039b",
+    "matches": []
+  },
+  {
+    "id": "51022",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/51022.js",
+    "start": 228180,
+    "end": 229251,
+    "sha256": "c71e08716d7c777c78c22660b82dc18aa0f5d0ffcce94ef990f38462f45788d9",
+    "matches": []
+  },
+  {
+    "id": "62286",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/62286.js",
+    "start": 226601,
+    "end": 228173,
+    "sha256": "4d9c180a7567a2ac1c2fd2ac11791f6b8e3491888f19c5bb6d20d1d9fd2f9668",
+    "matches": []
+  },
+  {
+    "id": "4298",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/4298.js",
+    "start": 226559,
+    "end": 226594,
+    "sha256": "7b27a9dd296294e393c12838acfc556875a6370fa574421aed737b1dc8f93727",
+    "matches": []
+  },
+  {
+    "id": "11163",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/11163.js",
+    "start": 226518,
+    "end": 226553,
+    "sha256": "9e2107c88032fb81b587cdc3f09378ee5edea0fe684a3f622b5bf64d2845b842",
+    "matches": []
+  },
+  {
+    "id": "9008",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/9008.js",
+    "start": 226476,
+    "end": 226511,
+    "sha256": "ec8cea8a798b1f56eac21ddd6730ac36f6c8314c39174a09643b2bda4f973e0c",
+    "matches": []
+  },
+  {
+    "id": "77663",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/77663.js",
+    "start": 224584,
+    "end": 226470,
+    "sha256": "595c333f6aeb3136f12c3ac7a08acefd33bdd959997334560c6160897e185dbc",
+    "matches": []
+  },
+  {
+    "id": "229",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/229.js",
+    "start": 224619,
+    "end": 226271,
+    "sha256": "06c34c4978637aa79e11e0f35ec3b6feda611d7ca33f13b96fd33b85131e4e1d",
+    "matches": []
+  },
+  {
+    "id": "80215",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/80215.js",
+    "start": 224565,
+    "end": 224577,
+    "sha256": "5ef5d1ac865d5989c69073dafa4c847fa199f1777c72dfb16a5d61104b6bc6f3",
+    "matches": []
+  },
+  {
+    "id": "3878",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/3878.js",
+    "start": 224546,
+    "end": 224558,
+    "sha256": "5ef5d1ac865d5989c69073dafa4c847fa199f1777c72dfb16a5d61104b6bc6f3",
+    "matches": []
+  },
+  {
+    "id": "65780",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/65780.js",
+    "start": 224166,
+    "end": 224540,
+    "sha256": "82e46ece007dd35dded4f573b1266e604d7e36a4742653bba2e5a00390c85c3e",
+    "matches": []
+  },
+  {
+    "id": "8866",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/8866.js",
+    "start": 224002,
+    "end": 224159,
+    "sha256": "49959f61a4fd9a92d76f2aaac6856c69f32e47eae4ad7a567963df749a24ed45",
+    "matches": []
+  },
+  {
+    "id": "26325",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/26325.js",
+    "start": 223809,
+    "end": 223996,
+    "sha256": "6ec0598a57eb81bb470259f33b39cd5232380a6d246918802e74793fa27f332e",
+    "matches": []
+  },
+  {
+    "id": "46054",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/46054.js",
+    "start": 223605,
+    "end": 223802,
+    "sha256": "114ac7d1f57035d57cd419e15d5e68e69cc9026d06f1fd3366c640931cb7e762",
+    "matches": []
+  },
+  {
+    "id": "64665",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/64665.js",
+    "start": 223012,
+    "end": 223598,
+    "sha256": "2be61dd6c2a8e765270b8f124e827e124c0c7ff047b5c6162462e638b66dd021",
+    "matches": []
+  },
+  {
+    "id": "78719",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/78719.js",
+    "start": 221516,
+    "end": 223005,
+    "sha256": "8abb7649a062ddd04394d021c0ce502077bf85605719e122824656fce853a059",
+    "matches": []
+  },
+  {
+    "id": "7109",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/7109.js",
+    "start": 216989,
+    "end": 221509,
+    "sha256": "113e8c20c02d7fe23e7f07ad872c8fbdd0c853a6ce6498cd71fa6e52c89abe09",
+    "matches": []
+  },
+  {
+    "id": "58981",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/58981.js",
+    "start": 211493,
+    "end": 216983,
+    "sha256": "eefa2be904d928a9b5121fd7003b69cc80274139dfc4b5ae4c659d05942d4b2c",
+    "matches": []
+  },
+  {
+    "id": "55156",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/55156.js",
+    "start": 191200,
+    "end": 211486,
+    "sha256": "55e9b6c93000c9348bc35bad751bfcf92e4c8dfa56ad26650ee20ae6ebe6eac5",
+    "matches": [
+      "sticky"
+    ]
+  },
+  {
+    "id": "49803",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/49803.js",
+    "start": 190222,
+    "end": 191193,
+    "sha256": "33f85c70a203821070619b679c1be32e7d411382727bdbbd5b4cabea30899cfd",
+    "matches": []
+  },
+  {
+    "id": "34639",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/34639.js",
+    "start": 189971,
+    "end": 190215,
+    "sha256": "5e063485dadc8df1faf8f5e446a059876187c3e262596b3f30c8017204f55409",
+    "matches": []
+  },
+  {
+    "id": "43553",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/43553.js",
+    "start": 189665,
+    "end": 189964,
+    "sha256": "c1f48edd237c71c40e3bd230f74cd477a0e3bed030f43e28aa6bd7db59aaa2c7",
+    "matches": []
+  },
+  {
+    "id": "80387",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/80387.js",
+    "start": 185860,
+    "end": 189658,
+    "sha256": "3dd4a44b5c67e05a6ba7909e0cb243c39e05820c82298b6596b8df30929b9918",
+    "matches": []
+  },
+  {
+    "id": "74480",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/74480.js",
+    "start": 185598,
+    "end": 185853,
+    "sha256": "c466a8322cccca4da632c332634b45e068298443346d7d885cfd146f743aa10f",
+    "matches": []
+  },
+  {
+    "id": "74537",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/74537.js",
+    "start": 184037,
+    "end": 185591,
+    "sha256": "caa65df90ee7822889fb533625581ad256e5c20dd708ed2717f4c7cba1641889",
+    "matches": []
+  },
+  {
+    "id": "446",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/446.js",
+    "start": 178904,
+    "end": 184030,
+    "sha256": "b5ec12353cfab45ff0aa41e5d8b41cb35901b08329eb4ebdee1108d5b577e5cd",
+    "matches": []
+  },
+  {
+    "id": "58479",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/58479.js",
+    "start": 178471,
+    "end": 178899,
+    "sha256": "9c9e6ca80f725e44932f84cfd66beb67021a60d13d804f956d8147bf4c80c195",
+    "matches": []
+  },
+  {
+    "id": "87506",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/87506.js",
+    "start": 176790,
+    "end": 178464,
+    "sha256": "7e3fc709e2c9cc4d7d086e2b651579a4308d1c6d7d2a54205e2cb96bef4fc69e",
+    "matches": []
+  },
+  {
+    "id": "99369",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/99369.js",
+    "start": 176243,
+    "end": 176783,
+    "sha256": "95177c9c450ade0d8b9b58bc0a457caa951f382ad4c38aaad8c489646040981a",
+    "matches": []
+  },
+  {
+    "id": "78436",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/78436.js",
+    "start": 175805,
+    "end": 176236,
+    "sha256": "c735c389576c09c8721b4d053c998dbd8cf775d842d402bb352fefc734108526",
+    "matches": []
+  },
+  {
+    "id": "72361",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/72361.js",
+    "start": 175564,
+    "end": 175798,
+    "sha256": "df952a767bbdb554cebd8937a7ee218a54c60505c08069b28074e01968de3bdf",
+    "matches": []
+  },
+  {
+    "id": "6826",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/6826.js",
+    "start": 174590,
+    "end": 175557,
+    "sha256": "14470062d97fe1058ac4fd39cf69997e50dfe2d7bb4177edbd40162cc52b98e5",
+    "matches": []
+  },
+  {
+    "id": "59823",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/59823.js",
+    "start": 174056,
+    "end": 174584,
+    "sha256": "7235a54959f59f6d5d6fba8c2290909c7163ba8b3759a90f9bd6d284d37ba468",
+    "matches": []
+  },
+  {
+    "id": "12715",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/12715.js",
+    "start": 172972,
+    "end": 174049,
+    "sha256": "dfcbe23f2d27fdf3a4060dfc937f015023c9b4b6648030073744c4b2edc6cd29",
+    "matches": []
+  },
+  {
+    "id": "90556",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/90556.js",
+    "start": 171196,
+    "end": 172965,
+    "sha256": "fc06a703aefadb5c6bb5d66efd74b9c6866a31fc759ac9db957cd87e5a51f70f",
+    "matches": []
+  },
+  {
+    "id": "83394",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/83394.js",
+    "start": 167754,
+    "end": 171189,
+    "sha256": "d347c60c074f1c509869ea87831b1b9116334164786b4d18aad2aaada88acd51",
+    "matches": []
+  },
+  {
+    "id": "67973",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/67973.js",
+    "start": 167095,
+    "end": 167747,
+    "sha256": "8dcdf2f2aae9dd5ed3d497c7f9118a6be339e86eb2de5bc155085eedbb3e3995",
+    "matches": []
+  },
+  {
+    "id": "90526",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/90526.js",
+    "start": 158190,
+    "end": 167088,
+    "sha256": "637da44b78fcd422c488745c89dd534a2a3c41a921dc0d020913e1b8abb51bcb",
+    "matches": []
+  },
+  {
+    "id": "34243",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/34243.js",
+    "start": 157005,
+    "end": 158183,
+    "sha256": "5854b96b784b2bcc2800a36e79f46705811cf72fb88705a233d0d2afa83b3048",
+    "matches": []
+  },
+  {
+    "id": "26431",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/26431.js",
+    "start": 156319,
+    "end": 156998,
+    "sha256": "5fdfa397adaef1efcbbb51c842018fe8424423dbae162b66e2668f068191d28b",
+    "matches": []
+  },
+  {
+    "id": "36228",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/36228.js",
+    "start": 155552,
+    "end": 156312,
+    "sha256": "7d8d8ab9fdd5208d06b85bb2bd806775927d5aed1ecced8f298116eb9ac27d25",
+    "matches": []
+  },
+  {
+    "id": "39282",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/39282.js",
+    "start": 154723,
+    "end": 155545,
+    "sha256": "91493ae62758d4c8260d52c4dd7e8d5e813f3a27f12d82a4fd3b8033988d4157",
+    "matches": []
+  },
+  {
+    "id": "88860",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/88860.js",
+    "start": 154096,
+    "end": 154716,
+    "sha256": "950d077a7fa4f499cf5dc548a604f925ac98f9d9b7a265e57e4942ed696f8d7c",
+    "matches": []
+  },
+  {
+    "id": "5305",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/5305.js",
+    "start": 151977,
+    "end": 154089,
+    "sha256": "242ea1264fc072ef372440ba992ff36b19cfdd017a329208ac8a43e19098852e",
+    "matches": []
+  },
+  {
+    "id": "98778",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/98778.js",
+    "start": 150670,
+    "end": 151971,
+    "sha256": "b6d4c61bb5c1870a382a5df0c83aff8a00b8a4ec5d642c0cae56980555b0de79",
+    "matches": []
+  },
+  {
+    "id": "96762",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/96762.js",
+    "start": 149211,
+    "end": 150663,
+    "sha256": "6b401c89c35ebf6049a0676d3e58b11bfcd2e962d4f41dc8528df8b8a5e3e9b8",
+    "matches": []
+  },
+  {
+    "id": "71334",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/71334.js",
+    "start": 144584,
+    "end": 149204,
+    "sha256": "6ec2a1f15779a500f5d78499fed915ac4bfee67f3ff0ffa86e037f14e3d41717",
+    "matches": []
+  },
+  {
+    "id": "80682",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/80682.js",
+    "start": 143676,
+    "end": 144577,
+    "sha256": "503f3d68b51cb02ac39dd9af2633434172d317c63b467416293053363afd6231",
+    "matches": []
+  },
+  {
+    "id": "38210",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/38210.js",
+    "start": 142185,
+    "end": 143669,
+    "sha256": "f9c0e92de7a415d2be4b3e51b31b1339dc43b25bc58df62090e0cecfd8ca07f5",
+    "matches": []
+  },
+  {
+    "id": "15160",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/15160.js",
+    "start": 140660,
+    "end": 142178,
+    "sha256": "5578b20d7902391b545df134dd3d46a41ae65053713a7036eee740ef0073c45b",
+    "matches": []
+  },
+  {
+    "id": "9339",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/9339.js",
+    "start": 139427,
+    "end": 140653,
+    "sha256": "faf5856058ac3f4e1844dd0ade45d176c45d002bc3b9095bf4448b86b09e9bb2",
+    "matches": []
+  },
+  {
+    "id": "4908",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/4908.js",
+    "start": 129022,
+    "end": 139421,
+    "sha256": "b8dab87a388c8582de5c63529e7182ea6ff9a1f5d8253ec6f771aaa6d601356b",
+    "matches": []
+  },
+  {
+    "id": "82070",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/82070.js",
+    "start": 128558,
+    "end": 129016,
+    "sha256": "cadc5a4fbd64c7bc82f6038d12123ff39599f8490257312822740a2c5b1cd3ba",
+    "matches": []
+  },
+  {
+    "id": "11462",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/11462.js",
+    "start": 123487,
+    "end": 128551,
+    "sha256": "1c8acb39b7fbc8c30d48c22d45cc2346d66435a2e2e3f5e0fc598a695fd40d81",
+    "matches": []
+  },
+  {
+    "id": "61322",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/61322.js",
+    "start": 115790,
+    "end": 123480,
+    "sha256": "92d09dd50c7044bae6ec5f29615e4b99a6691f2a753c5182f8e0f986943c6329",
+    "matches": []
+  },
+  {
+    "id": "36376",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/36376.js",
+    "start": 112095,
+    "end": 115783,
+    "sha256": "a60af9330d9b33ca63f975ccfcfb9396a7a600c063ade11d32ed9c3bca972856",
+    "matches": []
+  },
+  {
+    "id": "62750",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/62750.js",
+    "start": 109667,
+    "end": 112088,
+    "sha256": "6165c942a5b6e50ec53e2a2e46cb192cd3d19dc85c36b30b9f164e71f4d08d37",
+    "matches": []
+  },
+  {
+    "id": "98573",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/98573.js",
+    "start": 107934,
+    "end": 109660,
+    "sha256": "4607340a7cdc306428be92c54bbf1f9a803f09b2dc8c1225ecaa0daa0a131e59",
+    "matches": []
+  },
+  {
+    "id": "46783",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/46783.js",
+    "start": 107585,
+    "end": 107927,
+    "sha256": "286cb60b8fcf0178a08935413d5b649c4067ef003daa9960da0298567e4759b0",
+    "matches": []
+  },
+  {
+    "id": "86288",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/86288.js",
+    "start": 106060,
+    "end": 107578,
+    "sha256": "dfaee3fc0f6dc5b17219f1d5e58456d0578dd7eb82f47aa3dc5f364c815d52ec",
+    "matches": []
+  },
+  {
+    "id": "98461",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/98461.js",
+    "start": 105774,
+    "end": 106053,
+    "sha256": "0c7514c84e0b8811ea4613168bfdf32e3979dcc78a7866b3abedb977d941c16f",
+    "matches": []
+  },
+  {
+    "id": "69622",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/69622.js",
+    "start": 105495,
+    "end": 105767,
+    "sha256": "589631470788a951a0ceb7cc9659e51ead0293135b21b821312abd2b9aed8e4a",
+    "matches": []
+  },
+  {
+    "id": "72895",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/72895.js",
+    "start": 105221,
+    "end": 105488,
+    "sha256": "7cebdd145870fe76b4403014f490b720d58f68aa60f2fd9770b927fb49cccb92",
+    "matches": []
+  },
+  {
+    "id": "70575",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/70575.js",
+    "start": 104898,
+    "end": 105214,
+    "sha256": "0311416059d68154a062e9eaac3cd2fbd2fbc7ae1305ba4b057c19b83af8f0f7",
+    "matches": []
+  },
+  {
+    "id": "19169",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/19169.js",
+    "start": 104618,
+    "end": 104891,
+    "sha256": "1baf301405b10cfb912d7e6f40ea5a0443ecc47f678e539a1e6e0e983d0b73ac",
+    "matches": []
+  },
+  {
+    "id": "79946",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/79946.js",
+    "start": 104338,
+    "end": 104611,
+    "sha256": "6159df323e1e80a37c14e3bff6b57fb02b05eb33a23a2a04262431ab3e4f471f",
+    "matches": []
+  },
+  {
+    "id": "48748",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/48748.js",
+    "start": 103871,
+    "end": 104331,
+    "sha256": "9195b4e78ab2bfb2fc077669636d5366494cf1e95bb6189fc1914c29169317ad",
+    "matches": []
+  },
+  {
+    "id": "19341",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/19341.js",
+    "start": 103578,
+    "end": 103864,
+    "sha256": "073ca85ccd1f4a940402dff6e499889e56368638abd04cf660b6423ab65a3f28",
+    "matches": []
+  },
+  {
+    "id": "5539",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/5539.js",
+    "start": 103049,
+    "end": 103571,
+    "sha256": "f08626bbc0e99849960de47cdb44c9fea487407d52b7455f42b81b14b11b49cd",
+    "matches": []
+  },
+  {
+    "id": "2808",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/2808.js",
+    "start": 102947,
+    "end": 103043,
+    "sha256": "61229f07305f78192e5037ff72db6af1926398673013db0288636226064b3e42",
+    "matches": []
+  },
+  {
+    "id": "58291",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/58291.js",
+    "start": 102859,
+    "end": 102941,
+    "sha256": "d3855aba449a269188feb79dad9ff81ff49594253381cae028fc2fc82917b1c2",
+    "matches": []
+  },
+  {
+    "id": "70719",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/70719.js",
+    "start": 102403,
+    "end": 102852,
+    "sha256": "4dfe772dd18b926b0928e39ec6835c319df351452c28c13c1b6457d52b42290a",
+    "matches": []
+  },
+  {
+    "id": "19598",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/19598.js",
+    "start": 89874,
+    "end": 102396,
+    "sha256": "d6034b5831e2fc99735baafefe19bb6cad3640adb58701a031c92b330b1ef879",
+    "matches": []
+  },
+  {
+    "id": "36203",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/36203.js",
+    "start": 67215,
+    "end": 89867,
+    "sha256": "30d67e03ff919a0b5ba44bc4aa657b19ca23f5367ee4a409a4ae47e7dabcbeb1",
+    "matches": [
+      "sticky"
+    ]
+  },
+  {
+    "id": "44296",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/44296.js",
+    "start": 67065,
+    "end": 67208,
+    "sha256": "212ca2b8af107b0c317c49a0330832ef815f846cb17b911c8e703504cdb98775",
+    "matches": []
+  },
+  {
+    "id": "6172",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/6172.js",
+    "start": 61234,
+    "end": 67058,
+    "sha256": "82f609a58f03c0c6fe5bc56a1dac0ee00b473bc5f2a90df8cb0d034d9dbe5b01",
+    "matches": []
+  },
+  {
+    "id": "62190",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/62190.js",
+    "start": 61061,
+    "end": 61228,
+    "sha256": "57861c47f5fb19ecad6e84be4b2e347a16faf0e24e49653774c8ae03b39f7d01",
+    "matches": []
+  },
+  {
+    "id": "62934",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/62934.js",
+    "start": 60789,
+    "end": 61054,
+    "sha256": "d2c26842d040d5d3f8a783723d816853956df404c94a614a3fc191168ec78de1",
+    "matches": []
+  },
+  {
+    "id": "37864",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/37864.js",
+    "start": 60412,
+    "end": 60782,
+    "sha256": "4b55f1788134cb41583ad8edf8a8fa82e688fea9538e8e8e22de09b87ef9dc59",
+    "matches": []
+  },
+  {
+    "id": "74442",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/74442.js",
+    "start": 60073,
+    "end": 60405,
+    "sha256": "bfdb3fef69f84716806f1401ba7bbab6b5cd6095768dc3a293d635a2777aa151",
+    "matches": []
+  },
+  {
+    "id": "33058",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/33058.js",
+    "start": 59545,
+    "end": 60066,
+    "sha256": "7015fc9e0abfece9759af82ce613954f11d8801d2acb3caea350b245c5c6bd3b",
+    "matches": []
+  },
+  {
+    "id": "76194",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/76194.js",
+    "start": 59275,
+    "end": 59538,
+    "sha256": "d2fd240381286afb3ef1c422aab32246877e0fcc4f2a27719ab6d0f42a9d6de2",
+    "matches": []
+  },
+  {
+    "id": "36127",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/36127.js",
+    "start": 59083,
+    "end": 59268,
+    "sha256": "c3d0cf2d8994ffc52af76fcfd9372c922a5f1f6699b8e22617648e07d5bd6f7c",
+    "matches": []
+  },
+  {
+    "id": "4270",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/4270.js",
+    "start": 58910,
+    "end": 59076,
+    "sha256": "92d45ae0a923dd841b2c241810cc5058a231cf5241d11fa86a42cdc3b683637c",
+    "matches": []
+  },
+  {
+    "id": "7656",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/7656.js",
+    "start": 58744,
+    "end": 58904,
+    "sha256": "9bed08eef89f676004e3b0bcb7749846b39213bf04a25dbc05dbbec176170418",
+    "matches": []
+  },
+  {
+    "id": "68203",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/68203.js",
+    "start": 58502,
+    "end": 58738,
+    "sha256": "f42eba2ed88e4e7c299c41cb0b025d7757611037287988e89ed12edf9a850ac7",
+    "matches": []
+  },
+  {
+    "id": "18178",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/18178.js",
+    "start": 58137,
+    "end": 58495,
+    "sha256": "fb12c76f2d715fd902a17aaeca90b290661ed15fcb63937e659c8cdd9d483984",
+    "matches": []
+  },
+  {
+    "id": "18117",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/18117.js",
+    "start": 57801,
+    "end": 58130,
+    "sha256": "31760c63594e1c7897e37a29538ec5fea4733c37dec2c8bf1070df73d862e2c2",
+    "matches": []
+  },
+  {
+    "id": "16215",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/16215.js",
+    "start": 57492,
+    "end": 57794,
+    "sha256": "9726caa02ad2af212d35f4498ab97ff3fdb2caf44a4936edb801629875d0a72a",
+    "matches": []
+  },
+  {
+    "id": "69073",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/69073.js",
+    "start": 57116,
+    "end": 57485,
+    "sha256": "79d08e9175e2ee01c9173645a4e76598545ced83a307e46ea32f7f0dcce9745a",
+    "matches": []
+  },
+  {
+    "id": "2553",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/2553.js",
+    "start": 56764,
+    "end": 57109,
+    "sha256": "5bca15631cb2bbd6bd8bb21dd6b9c606766b5a714d34ceb42957a410771abbba",
+    "matches": []
+  },
+  {
+    "id": "19069",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/19069.js",
+    "start": 56519,
+    "end": 56758,
+    "sha256": "fee86a1cb0e42a224090f23181eb0593bff2a59a51d58a1324c2efade3e312e9",
+    "matches": []
+  },
+  {
+    "id": "19024",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/19024.js",
+    "start": 56106,
+    "end": 56512,
+    "sha256": "d17bf2644b829f85bb3feac074ee0e1a1390b097f1e12d44e55e9239bc0bd4de",
+    "matches": []
+  },
+  {
+    "id": "83473",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/83473.js",
+    "start": 55840,
+    "end": 56099,
+    "sha256": "87646282bb5711036bfce9b5c78949339388b1b783c5b563221e5111caf25748",
+    "matches": []
+  },
+  {
+    "id": "4307",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/4307.js",
+    "start": 55691,
+    "end": 55833,
+    "sha256": "218f73a7d321aad7948407684613ba16bfb793e9287997136dd7b4490408ff99",
+    "matches": []
+  },
+  {
+    "id": "42171",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/42171.js",
+    "start": 55545,
+    "end": 55685,
+    "sha256": "53383db77749ddce926f2f9a846702e736f48c9a40d54ea8f2fe3b68691ab907",
+    "matches": []
+  },
+  {
+    "id": "55412",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/55412.js",
+    "start": 55360,
+    "end": 55538,
+    "sha256": "f1880e7178c3d3d7ff8b912cd4c96cbca54c64623935093f862fde24ac602cb3",
+    "matches": []
+  },
+  {
+    "id": "31134",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/31134.js",
+    "start": 54304,
+    "end": 55353,
+    "sha256": "d15dc36761311f8b51dc6f1e9c6460007aea280ef2f732030703a61bb8c0cc2f",
+    "matches": []
+  },
+  {
+    "id": "6840",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/6840.js",
+    "start": 54199,
+    "end": 54297,
+    "sha256": "7358f0e02b846ef9707363666ba90180155e26c1abf85c68ff500dcd2b787ecf",
+    "matches": []
+  },
+  {
+    "id": "83454",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/83454.js",
+    "start": 54034,
+    "end": 54193,
+    "sha256": "e943fcf26044d7e98a5877c5d1670319d58d8a5af30b3c2b64e1511685d9e469",
+    "matches": []
+  },
+  {
+    "id": "16887",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/16887.js",
+    "start": 2577,
+    "end": 54027,
+    "sha256": "29913b5bff5b6cf554a1dd006bd7bc5075bb36144d3055135451582b297b6158",
+    "matches": []
+  },
+  {
+    "id": "14293",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/14293.js",
+    "start": 2520,
+    "end": 2570,
+    "sha256": "64eadd4a8ed11813b79f9b7e45d8240e785728e01c5956e1c9c167d4e9496d42",
+    "matches": []
+  },
+  {
+    "id": "8679",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/8679.js",
+    "start": 1534,
+    "end": 2513,
+    "sha256": "c7c5be72a07e7b1e385eac826a63eed432d2e623ea9f11357cb74ad19516eb6a",
+    "matches": []
+  },
+  {
+    "id": "23541",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/23541.js",
+    "start": 70,
+    "end": 1528,
+    "sha256": "8e5bec907274ae4c291f0c964ef54f7bf2f68db77b1d02c34f4bb5c7e6ee9ff6",
+    "matches": []
+  },
+  {
+    "id": "85872",
+    "url": "https://app.cantian.ai/_next/static/chunks/8498-a59c77968d2eb1c3.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/8498-a59c77968d2eb1c3.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/85872.js",
+    "start": 348,
+    "end": 18676,
+    "sha256": "20ad2e7451902aec2c960efbea4e136652aa21841a06468be693db6d1119110c",
+    "matches": [
+      "sticky"
+    ]
+  },
+  {
+    "id": "15432",
+    "url": "https://app.cantian.ai/_next/static/chunks/8498-a59c77968d2eb1c3.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/8498-a59c77968d2eb1c3.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/15432.js",
+    "start": 214,
+    "end": 341,
+    "sha256": "64c9ddcd76e6c962622f437c9fb686fa72ab5b0b9ec9e2e8e1d30e7dcf3650d9",
+    "matches": []
+  },
+  {
+    "id": "78865",
+    "url": "https://app.cantian.ai/_next/static/chunks/8498-a59c77968d2eb1c3.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/8498-a59c77968d2eb1c3.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/78865.js",
+    "start": 83,
+    "end": 207,
+    "sha256": "2c92bd1a5477720b230a4a457bbc9a416913ba6ee5cbffa712de12dda9a6684d",
+    "matches": []
+  },
+  {
+    "id": "4350",
+    "url": "https://app.cantian.ai/_next/static/chunks/4685-f9ff7ef431f61673.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/4685-f9ff7ef431f61673.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/4350.js",
+    "start": 5394,
+    "end": 8609,
+    "sha256": "9145c008eab78a2541d3ef03575e0cfea858de583f006f4310253d4786f7c96c",
+    "matches": []
+  },
+  {
+    "id": "34685",
+    "url": "https://app.cantian.ai/_next/static/chunks/4685-f9ff7ef431f61673.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/4685-f9ff7ef431f61673.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/34685.js",
+    "start": 83,
+    "end": 5388,
+    "sha256": "7d83942c9c96b7c5dec865e1b39ea71a330135c5e7d2235e5b6a5cca772bf8d4",
+    "matches": []
+  },
+  {
+    "id": "57898",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/57898.js",
+    "start": 26109,
+    "end": 26360,
+    "sha256": "e0fbbd5986937157bbad496b61d6dc420f799564b0b0350f6d4eec944e16706e",
+    "matches": []
+  },
+  {
+    "id": "65936",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/65936.js",
+    "start": 24872,
+    "end": 26102,
+    "sha256": "2b37993cc836ccb32a561c80b7a25049ad31a47ac889e8bfdfe5ae6a5bbe0da5",
+    "matches": []
+  },
+  {
+    "id": "50197",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/50197.js",
+    "start": 24288,
+    "end": 24865,
+    "sha256": "5e090c4a336708944d3c99d3bee76f65c4d66459f766a8dc9056b5b5aa1c2af4",
+    "matches": []
+  },
+  {
+    "id": "52546",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/52546.js",
+    "start": 21789,
+    "end": 24281,
+    "sha256": "e3c7f05561ffca4e918cb08c21716a09d2dccfafd12283ab8677b13de2a47425",
+    "matches": []
+  },
+  {
+    "id": "64042",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/64042.js",
+    "start": 17950,
+    "end": 21782,
+    "sha256": "12b5d48e109851344651e231788a2e2ed1bf553df3c5ad9f26f0789debf3f8a6",
+    "matches": []
+  },
+  {
+    "id": "47176",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/47176.js",
+    "start": 11723,
+    "end": 17943,
+    "sha256": "bfb82fdedae72d57c41c6b288bf31b01de843c2357a62978c0450cb276610d64",
+    "matches": []
+  },
+  {
+    "id": "30173",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/30173.js",
+    "start": 11398,
+    "end": 11716,
+    "sha256": "2145e7783eeee97778aa367e95ebbd32b44147f0efd099fe0c195440d5f56b84",
+    "matches": []
+  },
+  {
+    "id": "51597",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/51597.js",
+    "start": 10957,
+    "end": 11391,
+    "sha256": "cd3d2fa747dd50f8c44df46f2235be7efa2132abb450ba04ed0b94a1a367b337",
+    "matches": []
+  },
+  {
+    "id": "62253",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/62253.js",
+    "start": 9680,
+    "end": 10950,
+    "sha256": "d6a39a369fd14247e5b18a7e72beca7fa3eb5f516fdfcb564b70cd0746572088",
+    "matches": []
+  },
+  {
+    "id": "50301",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/50301.js",
+    "start": 9388,
+    "end": 9673,
+    "sha256": "e5b6d5db6108f75f7115d6dbf1a19942e77d7606086607295044216faaf624f7",
+    "matches": []
+  },
+  {
+    "id": "11119",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/11119.js",
+    "start": 959,
+    "end": 9381,
+    "sha256": "2aa08761b0ec2e08446d2e28555eb20a6efb4b564998d94f52d5886c8fcaf6b8",
+    "matches": []
+  },
+  {
+    "id": "89561",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/89561.js",
+    "start": 758,
+    "end": 952,
+    "sha256": "b03e5bf4ca0ec066fbb6ef882db8edf5da30ce4ad3f1bd9c478011be38318c94",
+    "matches": []
+  },
+  {
+    "id": "23603",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/23603.js",
+    "start": 448,
+    "end": 751,
+    "sha256": "ac6eb944fa56b8d7f7250828d08f4a624daf964418cc97316c5fdd4d56b56e93",
+    "matches": []
+  },
+  {
+    "id": "78497",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/78497.js",
+    "start": 186,
+    "end": 441,
+    "sha256": "341259493d9e2d7de785c9f9d19842a782fa910dd8ec2e9ef06d37d8221cc8e4",
+    "matches": []
+  },
+  {
+    "id": "89299",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D/chat-eabf709b40d380cf.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/chat-scripts/files/isolated/source-7-8483c323610705fd46d8888d0f5eff95e2f016a885f188434130692163087bab.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/89299.js",
+    "start": 70,
+    "end": 179,
+    "sha256": "c32fa516dc98391d99bf6b02828eb8efd4898331078e5e304a53c88fa1f536de",
+    "matches": []
+  },
+  {
+    "id": "5152",
+    "url": "https://app.cantian.ai/_next/static/chunks/8847-6cdb43e1962fcfa7.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/8847-6cdb43e1962fcfa7.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/5152.js",
+    "start": 10185,
+    "end": 10220,
+    "sha256": "9288a77442f7240ddafe97b2a7ea934b21f78b46ebcb1f0c1c1cb88e0373cf2e",
+    "matches": []
+  },
+  {
+    "id": "35708",
+    "url": "https://app.cantian.ai/_next/static/chunks/8847-6cdb43e1962fcfa7.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/8847-6cdb43e1962fcfa7.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/35708.js",
+    "start": 8166,
+    "end": 10179,
+    "sha256": "3b83c8c36a06a518a8512a1f6675a0fcd12f77db10b9a5a37a011c25c1d23b3b",
+    "matches": []
+  },
+  {
+    "id": "35161",
+    "url": "https://app.cantian.ai/_next/static/chunks/8847-6cdb43e1962fcfa7.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/8847-6cdb43e1962fcfa7.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/35161.js",
+    "start": 7644,
+    "end": 8159,
+    "sha256": "185fd41f39c558978e27292cd4c3a20330c146a53716bbaf86e49ac0aaa773e9",
+    "matches": [
+      "assetId"
+    ]
+  },
+  {
+    "id": "98847",
+    "url": "https://app.cantian.ai/_next/static/chunks/8847-6cdb43e1962fcfa7.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/8847-6cdb43e1962fcfa7.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/98847.js",
+    "start": 4781,
+    "end": 7637,
+    "sha256": "d0eb3fda5304009b93d926a1e52bf51181c4c1e477e8178280d374a8e4497e1d",
+    "matches": [
+      "assetId"
+    ]
+  },
+  {
+    "id": "35491",
+    "url": "https://app.cantian.ai/_next/static/chunks/8847-6cdb43e1962fcfa7.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/8847-6cdb43e1962fcfa7.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/35491.js",
+    "start": 1378,
+    "end": 4157,
+    "sha256": "2ce3a4d7f902ec23696ce0485d4f42d59add5c02bdc2a0f391f1a085e706f1b9",
+    "matches": []
+  },
+  {
+    "id": "1159",
+    "url": "https://app.cantian.ai/_next/static/chunks/8847-6cdb43e1962fcfa7.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/8847-6cdb43e1962fcfa7.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/1159.js",
+    "start": 1154,
+    "end": 1371,
+    "sha256": "a7e5d35fff46356028cd4099d2f9816257af39a15565e083a448e19370e49850",
+    "matches": []
+  },
+  {
+    "id": "32602",
+    "url": "https://app.cantian.ai/_next/static/chunks/8847-6cdb43e1962fcfa7.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/8847-6cdb43e1962fcfa7.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/32602.js",
+    "start": 70,
+    "end": 1148,
+    "sha256": "eb7573976b277aa05134cbc99c87f75ce74a0252d3222c34ca55f35f0b8a0b9d",
+    "matches": []
+  },
+  {
+    "id": "90376",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/chat/%5BagentId%5D/%5B%5B...threadId%5D%5D-aadc4c4c95a5e135.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/[[...threadId]]-aadc4c4c95a5e135.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/90376.js",
+    "start": 200,
+    "end": 308,
+    "sha256": "aa5f5cea9a240392e305b52cf97d51deb53cf60f397560e999d53b82193642da",
+    "matches": []
+  },
+  {
+    "id": "6928",
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/chat/%5BagentId%5D/%5B%5B...threadId%5D%5D-aadc4c4c95a5e135.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/[[...threadId]]-aadc4c4c95a5e135.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/6928.js",
+    "start": 69,
+    "end": 193,
+    "sha256": "37b341d2730e456c87369f467f5f7b9cc175e5cb7b75f76be35335caa3c42576",
+    "matches": []
+  },
+  {
+    "id": "52468",
+    "url": "https://app.cantian.ai/_next/static/chunks/2468.de3bdc05b526de47.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/2468.de3bdc05b526de47.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/52468.js",
+    "start": 3214,
+    "end": 49765,
+    "sha256": "808cb02405329dae54fc2a34805d7c3ee3d5728b2998fdcddcc6ba28ec16fb92",
+    "matches": [
+      "assetId",
+      "instruction",
+      "getReader"
+    ]
+  },
+  {
+    "id": "64578",
+    "url": "https://app.cantian.ai/_next/static/chunks/2468.de3bdc05b526de47.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/2468.de3bdc05b526de47.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/64578.js",
+    "start": 83,
+    "end": 3207,
+    "sha256": "7034e14b6e6e158b19ee3c5883b1265b0f3bfd8e72c231f8bcb847ade84e75d2",
+    "matches": [
+      "assetId"
+    ]
+  },
+  {
+    "id": "2975",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/2975.js",
+    "start": 65509,
+    "end": 66755,
+    "sha256": "45cc4680946927f650ba3fd0c986c2c3e2b07a0dbe5cec4a7e9704110d858a33",
+    "matches": []
+  },
+  {
+    "id": "35946",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/35946.js",
+    "start": 64702,
+    "end": 65503,
+    "sha256": "b6df583710e2dca154b3a4aa2f912df89b8ce81396465cb5414a29d38f23c14b",
+    "matches": [
+      "assetId"
+    ]
+  },
+  {
+    "id": "72074",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/72074.js",
+    "start": 64271,
+    "end": 64695,
+    "sha256": "7359785b009ca6b9640f2e6683ec1a1df524f64d73e6f1263a0882bcf021df25",
+    "matches": []
+  },
+  {
+    "id": "90493",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/90493.js",
+    "start": 63963,
+    "end": 64264,
+    "sha256": "683a336717fbf7ebd9bb2e378f50e7e6589366352331b2839d50a6319fa9beaf",
+    "matches": [
+      "assetId"
+    ]
+  },
+  {
+    "id": "11394",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/11394.js",
+    "start": 62438,
+    "end": 63956,
+    "sha256": "e031faa05c796efb9acbf605caa0a77bdef9568feada9fba046d7d279ff15428",
+    "matches": [
+      "assetId"
+    ]
+  },
+  {
+    "id": "86538",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/86538.js",
+    "start": 61462,
+    "end": 62431,
+    "sha256": "e01d301bba14baea1d42d7c761c524abc76ac601bafacfc4883312ce8c491734",
+    "matches": []
+  },
+  {
+    "id": "3587",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/3587.js",
+    "start": 56778,
+    "end": 61455,
+    "sha256": "22cc0f662b9dad4603658fd6528e96dc29610e0343f4d6ce85774c14a2ef6317",
+    "matches": []
+  },
+  {
+    "id": "1043",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/1043.js",
+    "start": 55356,
+    "end": 56772,
+    "sha256": "96122671aef1795a6d245d923f0ec45cecd4ff305132e5c06cd5b52006710199",
+    "matches": []
+  },
+  {
+    "id": "16463",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/16463.js",
+    "start": 52497,
+    "end": 55350,
+    "sha256": "70185c7028e4df641edfbb3c9fe4ca24f4f1d0048ae432a1b62310c176549f4e",
+    "matches": []
+  },
+  {
+    "id": "16742",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/16742.js",
+    "start": 49109,
+    "end": 52490,
+    "sha256": "ed84abde7d8927c32a987a7fcb1aaa4023aa7607bbd5fd7446f1988c933f0398",
+    "matches": []
+  },
+  {
+    "id": "90001",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/90001.js",
+    "start": 48193,
+    "end": 49102,
+    "sha256": "64cebdda8dc4cd278ba04403dc06d57bc6c207e0473dce663305fcb381caa8f4",
+    "matches": []
+  },
+  {
+    "id": "98991",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/98991.js",
+    "start": 32754,
+    "end": 48186,
+    "sha256": "8d296631acb54a50408f50617233cbed02334b42596736212008926588d83b84",
+    "matches": [
+      "instruction"
+    ]
+  },
+  {
+    "id": "46210",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/46210.js",
+    "start": 31742,
+    "end": 32747,
+    "sha256": "5b762ca9ce20b8250dfd99f2e38253369eba03b6668f1c76354a13d54a6df811",
+    "matches": []
+  },
+  {
+    "id": "96248",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/96248.js",
+    "start": 31174,
+    "end": 31735,
+    "sha256": "239e61a9ec652859b67ea184b14fa78a894429542092baf3386f9c22f740a8b8",
+    "matches": []
+  },
+  {
+    "id": "55636",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/55636.js",
+    "start": 29427,
+    "end": 31167,
+    "sha256": "258605dcce5ac004ea6c5f852d5ab7beff34745d3739ab75c3f3bf600317e8f4",
+    "matches": []
+  },
+  {
+    "id": "4437",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/4437.js",
+    "start": 28929,
+    "end": 29420,
+    "sha256": "2663c49b17da5828a482ce31cf3528d0f4c4cad47ecca3c264c293d8d223cd94",
+    "matches": []
+  },
+  {
+    "id": "12307",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/12307.js",
+    "start": 25852,
+    "end": 28923,
+    "sha256": "b4b4c5252cfe6a28e3de4013ad02a6418ecfe7481cce933c7332e6ac80935c52",
+    "matches": []
+  },
+  {
+    "id": "42691",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/42691.js",
+    "start": 25102,
+    "end": 25845,
+    "sha256": "2e44a9eb92c6e76485c51a36e7b1d9baa8ceb79832d79a5484b89febf7d93529",
+    "matches": []
+  },
+  {
+    "id": "40984",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/40984.js",
+    "start": 22084,
+    "end": 25095,
+    "sha256": "0a024aae7bf2ae8c466995a9d7ffc1f8bbd6d57cc8530978b46da079ecbd1ad1",
+    "matches": []
+  },
+  {
+    "id": "25345",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/25345.js",
+    "start": 21785,
+    "end": 22077,
+    "sha256": "5144d519ae50cd586128483f6f33790da789cbbf0ba7dc181775f2044376f2a8",
+    "matches": []
+  },
+  {
+    "id": "66070",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/66070.js",
+    "start": 7589,
+    "end": 21778,
+    "sha256": "059994e95d90f7c243356e5f6a83977f65f2b9a6c1c06c18b709581f3446b05b",
+    "matches": [
+      "instruction",
+      "assetId"
+    ]
+  },
+  {
+    "id": "74118",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/74118.js",
+    "start": 7061,
+    "end": 7582,
+    "sha256": "6ca4fc84be29027a3d65342cd65f1cc145680c2385c2820980b8b17996ea490b",
+    "matches": []
+  },
+  {
+    "id": "52403",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/52403.js",
+    "start": 6786,
+    "end": 7054,
+    "sha256": "13fdbe2ea644fa668937317a81d46181efa986377ec0cd93f9bf73f2dfdea0f0",
+    "matches": []
+  },
+  {
+    "id": "9670",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/9670.js",
+    "start": 6394,
+    "end": 6779,
+    "sha256": "018e93123ec6e1390b6fa9a0d9720f9946cff6f9b5283dd9f5960092f800141e",
+    "matches": [
+      "stream-instruction",
+      "text/event-stream"
+    ]
+  },
+  {
+    "id": "41443",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/41443.js",
+    "start": 5945,
+    "end": 6388,
+    "sha256": "647d0fb400deffed16f470f424f8322a6615ecc4ff56270a13d827dc2d13b284",
+    "matches": []
+  },
+  {
+    "id": "82096",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/82096.js",
+    "start": 5560,
+    "end": 5938,
+    "sha256": "4714da78685db80436ce30abf0fa7958a1ab801643449cc6d21027a6b69aa91f",
+    "matches": [
+      "stream-chat",
+      "text/event-stream"
+    ]
+  },
+  {
+    "id": "11661",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/11661.js",
+    "start": 5232,
+    "end": 5553,
+    "sha256": "00a17c4105d00a4f38e2171667ec434786548becba4d0528df85fbdcd9bd5449",
+    "matches": []
+  },
+  {
+    "id": "92241",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/92241.js",
+    "start": 4947,
+    "end": 5225,
+    "sha256": "9d0789c878db24fbdcfeb73089c15603aedba8072764d746db5684046c18a26d",
+    "matches": []
+  },
+  {
+    "id": "19451",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/19451.js",
+    "start": 4679,
+    "end": 4940,
+    "sha256": "6cf0a9872c23105e7be772271438238a5155a1bda4069a850fa37b91f9d0757b",
+    "matches": []
+  },
+  {
+    "id": "47281",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/47281.js",
+    "start": 4390,
+    "end": 4672,
+    "sha256": "8ea80d766ff35b4f198920ec9c4c83fc45a64ad1cb1f5505ba88a51294bf296a",
+    "matches": []
+  },
+  {
+    "id": "48617",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/48617.js",
+    "start": 1016,
+    "end": 4383,
+    "sha256": "509dde603c5ce7718a2ce2d16ffd3839f3ee47b77d2e532d32cf13b63691b112",
+    "matches": []
+  },
+  {
+    "id": "27156",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/27156.js",
+    "start": 352,
+    "end": 1009,
+    "sha256": "ac92c36f2b221aa1f1e452d6973903061f4fca16bae5d1e9ff865cebcfff72a2",
+    "matches": []
+  },
+  {
+    "id": "73945",
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6259.e1c3042b5659952b.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/73945.js",
+    "start": 83,
+    "end": 345,
+    "sha256": "e6c3dac0b6edc95ba1fe86d26cf6bc37c8bf90dcf5a93af53a4356c822ff56e3",
+    "matches": [
+      "instruction"
+    ]
+  },
+  {
+    "id": "25601",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/25601.js",
+    "start": 213496,
+    "end": 221338,
+    "sha256": "6cd7e46259ea105301be45c7cb6852efe94a41b77d1fd05935c3ffc78f69005a",
+    "matches": []
+  },
+  {
+    "id": "17519",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/17519.js",
+    "start": 212070,
+    "end": 213489,
+    "sha256": "198f15041a27903542951081e020414c15b4875de31d4b5e6d12838beba0c914",
+    "matches": []
+  },
+  {
+    "id": "49845",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/49845.js",
+    "start": 119240,
+    "end": 212063,
+    "sha256": "56393df9ece859ac86445832ddb94d13796008f475afcd9b1d10fd22182953d1",
+    "matches": []
+  },
+  {
+    "id": "43596",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/43596.js",
+    "start": 117905,
+    "end": 119233,
+    "sha256": "8acbc48d1a9124e282b967289ce1dcb61989bb23d0d68f59d02eaa6989e1df67",
+    "matches": []
+  },
+  {
+    "id": "67669",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/67669.js",
+    "start": 91451,
+    "end": 117898,
+    "sha256": "9c68c0a738d9a89c869c713314a0a7ebe485a12efa8a585845c47a63b1bf5a29",
+    "matches": []
+  },
+  {
+    "id": "30144",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/30144.js",
+    "start": 83820,
+    "end": 91444,
+    "sha256": "7660addc1e1a0438722fea29f804aaac3848d5c4d72fafec6006df2d70a9f83e",
+    "matches": []
+  },
+  {
+    "id": "38992",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/38992.js",
+    "start": 76679,
+    "end": 83813,
+    "sha256": "6cd1018437d62c5a16d0fde2ef22a6694d673ce1049e76b42de755f36dbeb44a",
+    "matches": []
+  },
+  {
+    "id": "9414",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/9414.js",
+    "start": 68928,
+    "end": 76672,
+    "sha256": "4bb5e78088a2d6997ff6fb2fc4f13a5afc128253ef4e4b1ce63cc91e74eb8e23",
+    "matches": []
+  },
+  {
+    "id": "86847",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/86847.js",
+    "start": 57700,
+    "end": 68922,
+    "sha256": "838dc57ffdd284167e34682386621689512e890b5de9e4e0b8d83f6382bd7171",
+    "matches": []
+  },
+  {
+    "id": "68277",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/68277.js",
+    "start": 56553,
+    "end": 57693,
+    "sha256": "932c49b72b34279a2306e4f6451f0857224b8d54d1137a484e24a3d08cabb22a",
+    "matches": []
+  },
+  {
+    "id": "40751",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/40751.js",
+    "start": 32307,
+    "end": 56546,
+    "sha256": "d88f813374365f068dddcc63f7ba8fd6dac4b3393100a5e011f735df99ed4bcf",
+    "matches": [
+      "xAxisTickColor",
+      "yAxisTickColor"
+    ]
+  },
+  {
+    "id": "56557",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/56557.js",
+    "start": 6381,
+    "end": 32300,
+    "sha256": "906693d05e211fc6a416c7cef3fa2b48c4450f311349fbc8de7b9ecd036bc786",
+    "matches": []
+  },
+  {
+    "id": "20754",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/20754.js",
+    "start": 6232,
+    "end": 6374,
+    "sha256": "5b1ea22994241b23aea289ec353116280c59bf8224079ae456d7d312b89a6053",
+    "matches": []
+  },
+  {
+    "id": "18658",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/18658.js",
+    "start": 5446,
+    "end": 6225,
+    "sha256": "03fc9c9a35430c9b7ecbf0ad035f910fd021b8a1ae6a610ba59a834c50ed1aa9",
+    "matches": []
+  },
+  {
+    "id": "27446",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/27446.js",
+    "start": 528,
+    "end": 5439,
+    "sha256": "8467242e1441938e5888805cbe18d6997863f4cb74026bd660d8e857fb9ee4f9",
+    "matches": []
+  },
+  {
+    "id": "9150",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/9150.js",
+    "start": 363,
+    "end": 521,
+    "sha256": "ab9e2fd5c3db5b46d2e678dd192e635e16cd5c8317e7593ea7039eb42cb545ef",
+    "matches": []
+  },
+  {
+    "id": "53166",
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/6557.82ad8dbe85eea209.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/53166.js",
+    "start": 83,
+    "end": 357,
+    "sha256": "9061c72e2258fc0ec4e32e9311570890a8b6b75e9fa9bd81e40643c685c39a1f",
+    "matches": []
+  },
+  {
+    "id": "3813",
+    "url": "https://app.cantian.ai/_next/static/chunks/3813.11edc3ff5a7312a1.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/3813.11edc3ff5a7312a1.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/3813.js",
+    "start": 14185,
+    "end": 18541,
+    "sha256": "d5517fccca437c5df84efdd5d7f885b730d830fb7f7e7a4c90dbc876f7ef8f2f",
+    "matches": []
+  },
+  {
+    "id": "67854",
+    "url": "https://app.cantian.ai/_next/static/chunks/3813.11edc3ff5a7312a1.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/3813.11edc3ff5a7312a1.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/67854.js",
+    "start": 903,
+    "end": 14179,
+    "sha256": "1b8ee7e583214a7bda4c24afe74946675f396e3bd10598d672ef27311b4d954c",
+    "matches": []
+  },
+  {
+    "id": "29896",
+    "url": "https://app.cantian.ai/_next/static/chunks/3813.11edc3ff5a7312a1.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/3813.11edc3ff5a7312a1.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/29896.js",
+    "start": 662,
+    "end": 896,
+    "sha256": "234fa2be2ebb8877706fea034f6886eadf607aa54a9e7d08bece532aa3c641c2",
+    "matches": []
+  },
+  {
+    "id": "89028",
+    "url": "https://app.cantian.ai/_next/static/chunks/3813.11edc3ff5a7312a1.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/3813.11edc3ff5a7312a1.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/89028.js",
+    "start": 379,
+    "end": 655,
+    "sha256": "23a673cb6cf61678b91aff049cf195145418a16e087f72f2952ec83963d952a8",
+    "matches": []
+  },
+  {
+    "id": "75630",
+    "url": "https://app.cantian.ai/_next/static/chunks/3813.11edc3ff5a7312a1.js",
+    "source_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/public-bundles/3813.11edc3ff5a7312a1.js",
+    "path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/modules/75630.js",
+    "start": 83,
+    "end": 372,
+    "sha256": "73fd1d864d22627a274cbbee70d517b7469573c8a729d219d4107fc6ee662e47",
+    "matches": []
+  }
+]

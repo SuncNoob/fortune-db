@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-11-07T07:56:58+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 58,
+      "tradition_slug": "egypt",
+      "language": "en",
+      "query": "Isis Osiris Ra Egyptian museum gods",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "古埃及传统",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 30,
+      "tradition_slug": "norse",
+      "language": "en",
+      "query": "Odin Thor museum Norse gods",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "北欧传统与符文",
+      "verified_sites": 3,
+      "last_executed": null
+    },
+    {
+      "id": 40,
+      "tradition_slug": "christian",
+      "language": "en",
+      "query": "Christian God Jesus official church teachings",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "基督宗教",
+      "verified_sites": 3,
+      "last_executed": null
+    },
+    {
+      "id": 70,
+      "tradition_slug": "dine",
+      "language": "en",
+      "query": "Dine spiritual traditions official tribal museum",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "Diné／纳瓦霍传统",
+      "verified_sites": 3,
+      "last_executed": null
+    },
+    {
+      "id": 1,
+      "tradition_slug": "yi",
+      "language": "zh",
+      "query": "易经 六爻 AI 应用 官网",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "易经与六爻",
+      "verified_sites": 9,
+      "last_executed": null
+    },
+    {
+      "id": 73,
+      "tradition_slug": "hawaiian",
+      "language": "en",
+      "query": "Hawaiian cultural spiritual app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "夏威夷原住民传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 22,
+      "tradition_slug": "jain",
+      "language": "en",
+      "query": "Jain tirthankara museum official",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "耆那教",
+      "verified_sites": 2,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 13,
+      "tradition_slug": "zen",
+      "language": "en",
+      "query": "Zen Buddhist mindfulness meditation app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "禅宗与正念实践",
+      "verified_sites": 4,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 26,
+      "tradition_slug": "western-astrology",
+      "language": "en",
+      "query": "western astrology API documentation official",
+      "purpose": "integration",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "西方占星",
+      "verified_sites": 12,
+      "last_executed": "2026-10-17T05:37:00+00:00"
+    },
+    {
+      "id": 78,
+      "tradition_slug": "turkish-coffee",
+      "language": "en",
+      "query": "coffee fortune telling app API official",
+      "purpose": "integration",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 4,
+      "last_executed": "2026-10-19T02:09:13+00:00"
+    },
+    {
+      "id": 53,
+      "tradition_slug": "akan",
+      "language": "en",
+      "query": "Akan spirituality digital app Ghana",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "阿坎诸传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 31,
+      "tradition_slug": "greco-roman",
+      "language": "en",
+      "query": "Greek Roman mythology spiritual app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "古希腊与古罗马传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 3,
+      "name": "爻知 YaoWise",
+      "url": "https://yaowise.com/en/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 7,
+      "name": "Prokerala Astrology API",
+      "url": "https://api.prokerala.com/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 11,
+      "name": "Sefaria",
+      "url": "https://sefaria.org/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    }
+  ]
+}

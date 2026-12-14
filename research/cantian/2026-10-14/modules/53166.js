@@ -1,0 +1,1 @@
+(function(e,l,n){n.d(l,{c:function(){return i}});var a=n(80387);let i=async e=>await (0,a.J)("".concat("https://openapi.cantian.ai","/rest/profiles/").concat(e.profileId),{requestInit:{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify(e.data)}})})

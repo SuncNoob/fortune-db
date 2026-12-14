@@ -1,0 +1,22 @@
+{
+  "sites": 95,
+  "traditions": 39,
+  "entities": 53,
+  "features": 22,
+  "sources": 247,
+  "search_queries": 166,
+  "search_executions": 184,
+  "research_runs": 10,
+  "site_observations": 126,
+  "insights": 12,
+  "training_examples": 0,
+  "products": 94,
+  "field_claims": 1313,
+  "entity_observations": 35,
+  "integration_checks": 17,
+  "import_receipts": 9,
+  "verified_sites": 88,
+  "documented_api_sites": 10,
+  "cultures_with_verified_sites": 39,
+  "trial_ready_integrations": 1
+}

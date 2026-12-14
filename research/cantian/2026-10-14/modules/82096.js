@@ -1,0 +1,1 @@
+(function(e,t,r){r.d(t,{o:function(){return i}});var n=r(80387);let i=async(e,t)=>await (0,n.J)("".concat("https://openapi.cantian.ai","/rest/agents/").concat(e.agentId,"/stream-chat"),{requestInit:{method:"POST",headers:{"Content-Type":"application/json",Accept:"text/event-stream","Cache-Control":"no-cache"},body:JSON.stringify(e.params),cache:"no-store",signal:t},isSSE:!0})})

@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.d(t,{b:function(){return a}});var n=r(80387);let a=async e=>await (0,n.J)("".concat("https://openapi.cantian.ai","/rest/users/accept-invite"),{requestInit:{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(e)},rawResponse:!0})})

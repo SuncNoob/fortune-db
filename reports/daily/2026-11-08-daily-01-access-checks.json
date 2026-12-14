@@ -1,0 +1,339 @@
+{
+  "run_id": "2026-11-08-daily-01",
+  "observed_at": "2026-11-08T01:02:19+00:00",
+  "query_requests": 28,
+  "distinct_queries": 28,
+  "access_records": [
+    {
+      "url": "https://kwasikonadu.info/apps",
+      "title": "Apps — Dr Kwasi Konadu",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://kwasikonadu.info/apps",
+        "lineno": null
+      },
+      "total_lines": 26,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://jainapp.com/",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://jainapp.com/",
+        "lineno": null
+      },
+      "total_lines": -1,
+      "access_observation": "URL https://jainapp.com/ is not accessible via this tool."
+    },
+    {
+      "url": "https://sufispirituality.com/download",
+      "title": "Download Sufi Spirituality App - iOS & Android | Sufi Spirituality",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://sufispirituality.com/download",
+        "lineno": null
+      },
+      "total_lines": 44,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://www.intarot.com/home",
+      "title": "Intarot",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.intarot.com/home",
+        "lineno": null
+      },
+      "total_lines": 25,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://diljilabs.com.au/",
+      "title": "Dilji Labs · EdTech from Dreaming to Science",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://diljilabs.com.au/",
+        "lineno": null
+      },
+      "total_lines": 114,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://suufiapp.com/",
+      "title": "Suufi — Purify Your Soul. Elevate Your Deen.",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://suufiapp.com/",
+        "lineno": null
+      },
+      "total_lines": 169,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://telve.ai/",
+      "title": "Telve: AI Coffee Cup Reading, Tarot, Horoscope & Dreams App",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://telve.ai/",
+        "lineno": null
+      },
+      "total_lines": 174,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://fincanya.ambientapp.ai/en/chatgpt",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://fincanya.ambientapp.ai/en/chatgpt",
+        "lineno": null
+      },
+      "total_lines": -1,
+      "access_observation": "URL https://fincanya.ambientapp.ai/en/chatgpt is not accessible via this tool."
+    },
+    {
+      "url": "https://sharingstoriesfoundation.org/education/",
+      "title": "sharingstoriesfoundation.org",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://sharingstoriesfoundation.org/education/",
+        "lineno": null
+      },
+      "total_lines": 167,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://jajoowarrngara.org/",
+      "title": "Jajoo Warrngara - The Culture Classroom",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://jajoowarrngara.org/",
+        "lineno": null
+      },
+      "total_lines": 414,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://inayatiyya.org/40-rules-knighthood-of-purity-app/",
+      "title": "40 Rules: Knighthood of Purity App - Inayatiyya",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://inayatiyya.org/40-rules-knighthood-of-purity-app/",
+        "lineno": null
+      },
+      "total_lines": 117,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://www.zambi.com.br/",
+      "title": "Zambi · Orixás, cantigas, livros e comunidade",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.zambi.com.br/",
+        "lineno": null
+      },
+      "total_lines": 220,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://www.chabad.org/kabbalah/article_cdo/aid/1337498/jewish/FAQ-Kabbala-Basics-2.htm",
+      "title": "FAQ: Kabbala Basics - 2 - Chabad.org",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.chabad.org/kabbalah/article_cdo/aid/1337498/jewish/FAQ-Kabbala-Basics-2.htm",
+        "lineno": null
+      },
+      "total_lines": 598,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://www.centroxangoluzdalapa.org/estudos/",
+      "title": "Portal de Estudos | Centro Xangô Luz da Lapa",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.centroxangoluzdalapa.org/estudos/",
+        "lineno": null
+      },
+      "total_lines": 109,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://www.th.gov.tw/Epaper_Content/237/8455/",
+      "title": "國史館-臺灣文獻館-民俗文物小常識-八卦牌",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.th.gov.tw/Epaper_Content/237/8455/",
+        "lineno": null
+      },
+      "total_lines": 5,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://www.dpm.org.cn/lemmas/239761.html",
+      "title": "伏羲 - 故宫博物院",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.dpm.org.cn/lemmas/239761.html",
+        "lineno": null
+      },
+      "total_lines": 220,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://alba.amaravati.org/dhamma/dhamma-reflections/what-is-buddhism/",
+      "title": "What is Buddhism? - Amaravati Lay Buddhist Association",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://alba.amaravati.org/dhamma/dhamma-reflections/what-is-buddhism/",
+        "lineno": null
+      },
+      "total_lines": 101,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://apps.apple.com/au/app/mamutjitji-story/id6468971137",
+      "title": "‎Mamutjitji Story on the App Store",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn178view0",
+        "id": 3
+      },
+      "total_lines": 153,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://telve.ai/privacy/",
+      "title": "Privacy Policy · Telve",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn178view2",
+        "id": 7
+      },
+      "total_lines": 137,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://intarot.app/?ref=website_home",
+      "title": "intarot",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn180view3",
+        "id": 2
+      },
+      "total_lines": 0,
+      "access_observation": "工具返回零行正文；未执行运行功能。"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/40-rules-knighthood-of-purity/id6751820405",
+      "title": "‎40 Rules: Knighthood of Purity App - App Store",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn182view2",
+        "id": 30
+      },
+      "total_lines": 398,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://inayatiyya.org/knighthood-of-purity-app-privacy-policy/",
+      "title": "Privacy Policy - 40 Rules: Knighthood of Purity App - Inayatiyya",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn182view2",
+        "id": 31
+      },
+      "total_lines": 136,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.tukanos.axe:",
+      "title": "Internal Error ()",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn182view3",
+        "id": 11
+      },
+      "total_lines": -1,
+      "access_observation": "Failed to fetch https://play.google.com/store/apps/details?id=com.tukanos.axe: Cache miss"
+    },
+    {
+      "url": "https://jajoowarrngara.org/faqs/",
+      "title": "FAQs - Jajoo Warrngara",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn182view1",
+        "id": 5
+      },
+      "total_lines": 176,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://sikhri.org/articles/ikoankar",
+      "title": "IkOankar: Unveiling Unity | Inni Kaur | Sikh Research Institute",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://sikhri.org/articles/ikoankar",
+        "lineno": null
+      },
+      "total_lines": 256,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://github.com/ekelen/tarot-api",
+      "title": "GitHub - ekelen/tarot-api: Simple REST API for the tarot cards of the Rider-Waite-Smith deck · GitHub",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://github.com/ekelen/tarot-api",
+        "lineno": null
+      },
+      "total_lines": 328,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://tarotapi.dev/",
+      "title": "Tarot API",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://tarotapi.dev/",
+        "lineno": null
+      },
+      "total_lines": 9,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://sikhri.org/articles/ikoankar",
+      "title": "IkOankar: Unveiling Unity | Inni Kaur | Sikh Research Institute",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://sikhri.org/articles/ikoankar",
+        "lineno": null
+      },
+      "total_lines": 256,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    },
+    {
+      "url": "https://www.zambi.com.br/privacidade:",
+      "title": "Internal Error ()",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn182view3",
+        "id": 13
+      },
+      "total_lines": -1,
+      "access_observation": "Failed to fetch https://www.zambi.com.br/privacidade: Cache miss"
+    },
+    {
+      "url": "https://www.zambi.com.br/termos",
+      "title": "Termos de Uso · Zambi",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn182view3",
+        "id": 14
+      },
+      "total_lines": 266,
+      "access_observation": "返回正文，按人工实际读到的段落使用；不是功能实测。"
+    }
+  ],
+  "notes": "只保存访问元数据；不保存网页全文、用户评论、账户内容、课程、仪式、媒体或API输出。Jain App失败后未更新旧网站。"
+}

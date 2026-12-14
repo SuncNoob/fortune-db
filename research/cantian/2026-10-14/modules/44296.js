@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.r(t);var n=r(85893);r(67294);var a=r(26431);t.default=e=>{let{children:t}=e;return(0,n.jsx)(a.f6,{children:t})}})

@@ -1,0 +1,465 @@
+{
+  "run_id": "2026-10-22-daily-01",
+  "observed_at": "2026-10-22T02:28:35+00:00",
+  "notes": "只保存访问元数据，不存网页全文、用户评论或凭证。阅读正文与功能实测分别记录。部分混合查询调用只返回了特定结果；不足的内容另行打开。",
+  "access_records": [
+    {
+      "url": "https://www.14mainstars.com/api-docs",
+      "title": "免费紫微斗数 · 八字排盘 API（OpenAPI，无需密钥）| 14 主星",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.14mainstars.com/api-docs",
+        "lineno": null
+      },
+      "total_lines": 44,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+      "title": "紫微斗数排盘数据接口-在线紫微斗数排盘数据接口-缘份居紫微斗数排盘系统-缘份居国学研究API",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://doc.yuanfenju.com/bazi/zwpan.html",
+        "lineno": null
+      },
+      "total_lines": 534,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.dechen.study/",
+      "title": "dechen.study",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.dechen.study/",
+        "lineno": null
+      },
+      "total_lines": 121,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://khalisfoundation.org/apps/",
+      "title": "Our Apps – Khalis Foundation",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://khalisfoundation.org/apps/",
+        "lineno": null
+      },
+      "total_lines": 71,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://openifa.com/consult",
+      "title": "OpenIfá",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://openifa.com/consult",
+        "lineno": null
+      },
+      "total_lines": 0,
+      "access_observation": "工具返回零行正文；未实测运行功能。"
+    },
+    {
+      "url": "https://labyrinthos.co/",
+      "title": "Labyrinthos Academy - Online Tarot School for Witches & Wizards",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://labyrinthos.co/",
+        "lineno": null
+      },
+      "total_lines": 323,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://nayi.net/en",
+      "title": "nayi.net",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://nayi.net/en",
+        "lineno": null
+      },
+      "total_lines": 90,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://bikahveapp.com/tr/",
+      "title": "Bi Kahve — Yapay Zeka Destekli Kahve Falı",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://bikahveapp.com/tr/",
+        "lineno": null
+      },
+      "total_lines": 89,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.tauranga.govt.nz/culture-and-community/tangata-whenua/te-ara-wh%C4%81nui-app",
+      "title": "Te Ara Whānui app - Tauranga City Council",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.tauranga.govt.nz/culture-and-community/tangata-whenua/te-ara-wh%C4%81nui-app",
+        "lineno": null
+      },
+      "total_lines": 437,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=zh&id=gz.aas.zybooks",
+      "title": "正一经书 - Google Play 上的应用",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://play.google.com/store/apps/details?hl=zh&id=gz.aas.zybooks",
+        "lineno": null
+      },
+      "total_lines": 203,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://timecasters.com/",
+      "title": "AstroPrompt · AI Astrology App by Timecasters",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://timecasters.com/",
+        "lineno": null
+      },
+      "total_lines": 48,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://oracc.museum.upenn.edu/amgg/index.html",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://oracc.museum.upenn.edu/amgg/index.html",
+        "lineno": null
+      },
+      "total_lines": 1,
+      "access_observation": "Failed to fetch https://oracc.museum.upenn.edu/amgg/index.html: (400) Timeout fetching"
+    },
+    {
+      "url": "https://whatis.islam.gov.tr/content/al-asma-al-husna-the-most-beautiful-names-of-allah1703684174",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://whatis.islam.gov.tr/content/al-asma-al-husna-the-most-beautiful-names-of-allah1703684174",
+        "lineno": null
+      },
+      "total_lines": 1,
+      "access_observation": "Failed to fetch https://whatis.islam.gov.tr/content/al-asma-al-husna-the-most-beautiful-names-of-allah1703684174: (400) Timeout fetching"
+    },
+    {
+      "url": "https://churchofwicca.org/faq.htm",
+      "title": "NCPCOW - FAQ",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://churchofwicca.org/faq.htm",
+        "lineno": null
+      },
+      "total_lines": 44,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/309404",
+      "title": "Maya artist(s) - Chahk (rain god) - Maya - The Metropolitan Museum of Art",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.metmuseum.org/art/collection/search/309404",
+        "lineno": null
+      },
+      "total_lines": 151,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
+      "title": "ich.unesco.org",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
+        "lineno": null
+      },
+      "total_lines": 6,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.14mainstars.com/api/public/openapi.json",
+      "title": "",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn140view0",
+        "id": 0
+      },
+      "total_lines": 13,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://app.dechen.study/bodhicaryavatara",
+      "title": "Dechen Study",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn140view2",
+        "id": 1
+      },
+      "total_lines": 0,
+      "access_observation": "工具返回零行正文；未实测运行功能。"
+    },
+    {
+      "url": null,
+      "title": "Internal Error ()",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn140view3",
+        "id": 0
+      },
+      "total_lines": 1,
+      "access_observation": "Failed to fetch https://khalisfoundation.org/wp-content/uploads/2019/11/myfirst1024x660-1024x660.png: TimeoutError"
+    },
+    {
+      "url": "https://www.mna.inah.gob.mx/detalle_pieza_mes.php?id=344",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.mna.inah.gob.mx/detalle_pieza_mes.php?id=344",
+        "lineno": null
+      },
+      "total_lines": 1,
+      "access_observation": "Failed to fetch https://www.mna.inah.gob.mx/detalle_pieza_mes.php?id=344: (468) Unknown Status Code"
+    },
+    {
+      "url": "https://khalisfoundation.org/portfolio/my-first-gutka/",
+      "title": "My First Gutka – Khalis Foundation",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn140view3",
+        "id": 1
+      },
+      "total_lines": 52,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/dechen-study/id6760129062",
+      "title": "‎Dechen Study App - App Store",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn140view2",
+        "id": 12
+      },
+      "total_lines": 428,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://app.labyrinthos.co/?utm_campaign=mobile&utm_medium=nav&utm_source=shop",
+      "title": "Labyrinthos Tarot: Free Online Tarot Readings",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn142view1",
+        "id": 7
+      },
+      "total_lines": 0,
+      "access_observation": "工具返回零行正文；未实测运行功能。"
+    },
+    {
+      "url": "https://bikahveapp.com/tr/",
+      "title": "Bi Kahve — Yapay Zeka Destekli Kahve Falı",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn142view3",
+        "id": 7
+      },
+      "total_lines": 89,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.ucc.ie/en/smg/newsevents/brigit-saint-or-goddess.html",
+      "title": "Brigit: Saint or Goddess? | University College Cork",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.ucc.ie/en/smg/newsevents/brigit-saint-or-goddess.html",
+        "lineno": null
+      },
+      "total_lines": 178,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/309404",
+      "title": "Maya artist(s) - Chahk (rain god) - Maya - The Metropolitan Museum of Art",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.metmuseum.org/art/collection/search/309404",
+        "lineno": 40
+      },
+      "total_lines": 151,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://churchofwicca.org/faq.htm",
+      "title": "NCPCOW - FAQ",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://churchofwicca.org/faq.htm",
+        "lineno": null
+      },
+      "total_lines": 44,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.islamic-relief.org.uk/resources/knowledge-base/99-names-of-allah/",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.islamic-relief.org.uk/resources/knowledge-base/99-names-of-allah/",
+        "lineno": null
+      },
+      "total_lines": 1,
+      "access_observation": "Failed to fetch https://www.islamic-relief.org.uk/resources/knowledge-base/99-names-of-allah/: (403) Forbidden"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.qosqo_app_cultural_municipalidad_cusco.app",
+      "title": "Qosqo App - Aplicaciones en Google Play",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://play.google.com/store/apps/details?hl=es&id=com.qosqo_app_cultural_municipalidad_cusco.app",
+        "lineno": null
+      },
+      "total_lines": 147,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://mna.inah.gob.mx/detalle_pieza_mes.php?id=344",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://mna.inah.gob.mx/detalle_pieza_mes.php?id=344",
+        "lineno": null
+      },
+      "total_lines": 1,
+      "access_observation": "Failed to fetch https://mna.inah.gob.mx/detalle_pieza_mes.php?id=344: (468) Unknown Status Code"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/te-ara-wh%C4%81nui/id6463694314",
+      "title": "‎Te Ara Whānui App - App Store",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn145view0",
+        "id": 119
+      },
+      "total_lines": 420,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://astroprompt.timecasters.app/?utm_campaign=hero&utm_medium=website&utm_source=timecasters",
+      "title": "AstroPrompt",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn145view2",
+        "id": 2
+      },
+      "total_lines": 0,
+      "access_observation": "工具返回零行正文；未实测运行功能。"
+    },
+    {
+      "url": "https://khalisfoundation.org/portfolio/my-first-gutka/",
+      "title": "My First Gutka – Khalis Foundation",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn147view1",
+        "id": 15
+      },
+      "total_lines": 26,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://yuanfenju.com/",
+      "title": "免费算命_生辰八字算命_周易占卜_姓名测试打分_八字合婚-缘份居算命网",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://yuanfenju.com/",
+        "lineno": null
+      },
+      "total_lines": 241,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.dechen.study/privacy",
+      "title": "Privacy — dechen.study",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn147view2",
+        "id": 14
+      },
+      "total_lines": 151,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://bikahveapp.com/tr/privacy.html",
+      "title": "Gizlilik Politikası & KVKK Aydınlatma Metni — Bi Kahve",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn142view3",
+        "id": 8
+      },
+      "total_lines": 223,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://islamiccenter.org/the-all-beautiful-names-of-god",
+      "title": "THE ALL-BEAUTIFUL NAMES OF GOD – Islamic Center",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://islamiccenter.org/the-all-beautiful-names-of-god",
+        "lineno": null
+      },
+      "total_lines": 398,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://lugares.inah.gob.mx/es/node/5908",
+      "title": "Templo de Ehécatl Quetzalcóatl",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://lugares.inah.gob.mx/es/node/5908",
+        "lineno": null
+      },
+      "total_lines": 164,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    },
+    {
+      "url": "https://www.dechen.study/about",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.dechen.study/about",
+        "lineno": null
+      },
+      "total_lines": 1,
+      "access_observation": "URL https://www.dechen.study/about is not accessible via this tool."
+    },
+    {
+      "url": "https://bikahveapp.com/tr/privacy.html",
+      "title": "Gizlilik Politikası & KVKK Aydınlatma Metni — Bi Kahve",
+      "operation": "open",
+      "request": {
+        "ref_id": "turn149view2",
+        "lineno": 105
+      },
+      "total_lines": 223,
+      "access_observation": "页面返回正文；只按人工读到的部分使用。"
+    }
+  ],
+  "query_request_count": 25,
+  "distinct_query_executions": 23,
+  "repeated_queries": [
+    {
+      "query": "Brigid goddess",
+      "domains": [
+        "museum.ie"
+      ],
+      "count": 2
+    },
+    {
+      "query": "Quetzalcoatl dios viento museo",
+      "domains": [
+        "inah.gob.mx"
+      ],
+      "count": 2
+    }
+  ]
+}

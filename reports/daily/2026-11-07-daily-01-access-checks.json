@@ -1,0 +1,453 @@
+{
+  "run_id": "2026-11-07-daily-01",
+  "observed_at": "2026-11-07T08:06:09+00:00",
+  "query_requests": 22,
+  "distinct_queries": 22,
+  "access_records": [
+    {
+      "url": "https://yaowise.com/en/",
+      "title": "YaoWise - AI I Ching Reading App",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://yaowise.com/en/",
+        "lineno": null
+      },
+      "total_lines": 175,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://api.prokerala.com/",
+      "title": "Astrology API by Prokerala Astrology",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://api.prokerala.com/",
+        "lineno": null
+      },
+      "total_lines": 227,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://sefaria.org/ ; rewritten summary of https://www.sefaria.org/texts",
+      "title": "Sefaria: a Living Library of Jewish Texts Online",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://sefaria.org/",
+        "lineno": null
+      },
+      "total_lines": 109,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://developers.sefaria.org/reference/getting-started",
+      "title": "Getting Started With the Sefaria API",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://developers.sefaria.org/reference/getting-started",
+        "lineno": null
+      },
+      "total_lines": 145,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.mythologynow.app/en",
+      "title": "MythologyNow: the audio mythology app",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.mythologynow.app/en",
+        "lineno": null
+      },
+      "total_lines": 275,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://developers.astrologics.in/reference/western",
+      "title": "Western API reference · AstroLogics API",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://developers.astrologics.in/reference/western",
+        "lineno": null
+      },
+      "total_lines": 4997,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://egyptianmuseum.org/deities-ra",
+      "title": "Ra - Explore Deities of Ancient Egypt",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://egyptianmuseum.org/deities-ra",
+        "lineno": null
+      },
+      "total_lines": 164,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.episcopalchurch.org/who-we-are/what-we-believe/:",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.episcopalchurch.org/who-we-are/what-we-believe/",
+        "lineno": null
+      },
+      "total_lines": -1,
+      "access_observation": "Failed to fetch https://www.episcopalchurch.org/who-we-are/what-we-believe/: (403) Forbidden"
+    },
+    {
+      "url": "https://cdli.earth/docs/api",
+      "title": "User guides: REST API - Cuneiform Digital Library Initiative",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://cdli.earth/docs/api",
+        "lineno": null
+      },
+      "total_lines": 277,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://cdli.earth/",
+      "title": "Home - Cuneiform Digital Library Initiative",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://cdli.earth/",
+        "lineno": null
+      },
+      "total_lines": 189,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://easyjue.com/",
+      "title": "易決｜易經 AI 決策占卜 — 面對選擇，先看清局勢",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://easyjue.com/",
+        "lineno": null
+      },
+      "total_lines": 117,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.sixyao.cn/",
+      "title": "AI六爻 - 周易平权 · AGI时代的传统智慧回归",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.sixyao.cn/",
+        "lineno": null
+      },
+      "total_lines": 99,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.churchofengland.org/faith/what-we-believe",
+      "title": "What we believe | The Church of England",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.churchofengland.org/faith/what-we-believe",
+        "lineno": null
+      },
+      "total_lines": 79,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://egyptianmuseum.org/deities-osiris",
+      "title": "Osiris - Explore Deities of Ancient Egypt",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://egyptianmuseum.org/deities-osiris",
+        "lineno": null
+      },
+      "total_lines": 167,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.sea.museum/en/learn/resource/vikings",
+      "title": "Vikings and the Viking Age | Australian National Maritime Museum",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.sea.museum/en/learn/resource/vikings",
+        "lineno": null
+      },
+      "total_lines": 210,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://api.prokerala.com/getting-started",
+      "title": "Getting Started - Prokerala",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn159view1",
+        "id": 7
+      },
+      "total_lines": 152,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://developers.astrologics.in/docs/quickstart",
+      "title": "Quickstart · AstroLogics API",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn158view1",
+        "id": 30
+      },
+      "total_lines": 186,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.mythologynow.app/en",
+      "title": "MythologyNow: the audio mythology app",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn158view0",
+        "id": 0
+      },
+      "total_lines": 275,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://ulukau.org/:",
+      "title": "Internal Error ()",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://ulukau.org/",
+        "lineno": null
+      },
+      "total_lines": -1,
+      "access_observation": "Failed to fetch https://ulukau.org/: (403) Forbidden"
+    },
+    {
+      "url": "https://www.sotozen-net.or.jp/propagation/appli",
+      "title": "曹洞宗公式アプリ一覧 | 曹洞宗 曹洞禅ネット SOTOZEN-NET 公式ページ",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.sotozen-net.or.jp/propagation/appli",
+        "lineno": null
+      },
+      "total_lines": 234,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://caminomedio.org/en/prensa/la-comunidad-soto-zen-camino-medio-lanza-su-nueva-aplicacion-movil-para-acompanar-la-practica-meditativa/",
+      "title": "Camino Medio Soto Zen Community launches its new mobile app | Camino Medio",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://caminomedio.org/en/prensa/la-comunidad-soto-zen-camino-medio-lanza-su-nueva-aplicacion-movil-para-acompanar-la-practica-meditativa/",
+        "lineno": null
+      },
+      "total_lines": 123,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://opvp.navajo-nsn.gov/260118-guardians-of-hozho-our-sacred-mountains/",
+      "title": "Guardians of Hózhó: Our Sacred Mountains, Our Living Relatives",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://opvp.navajo-nsn.gov/260118-guardians-of-hozho-our-sacred-mountains/",
+        "lineno": null
+      },
+      "total_lines": 99,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://developers.astrologics.in/docs/quickstart",
+      "title": "Quickstart · AstroLogics API",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://developers.astrologics.in/docs/quickstart",
+        "lineno": null
+      },
+      "total_lines": 186,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://api.prokerala.com/getting-started",
+      "title": "Getting Started - Prokerala",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://api.prokerala.com/getting-started",
+        "lineno": null
+      },
+      "total_lines": 152,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.mythologynow.app/en",
+      "title": "MythologyNow: the audio mythology app",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.mythologynow.app/en",
+        "lineno": 230
+      },
+      "total_lines": 275,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.metmuseum.org/exhibitions/listings/2009/jain-manuscript-painting/photo-gallery",
+      "title": "Peaceful Conquerors: Jain Manuscript Painting - The Metropolitan Museum of Art",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.metmuseum.org/exhibitions/listings/2009/jain-manuscript-painting/photo-gallery",
+        "lineno": null
+      },
+      "total_lines": 279,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://developers.astrologics.in/docs/quickstart",
+      "title": "Quickstart · AstroLogics API",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://developers.astrologics.in/docs/quickstart",
+        "lineno": null
+      },
+      "total_lines": 186,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://api.prokerala.com/getting-started",
+      "title": "Getting Started - Prokerala",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://api.prokerala.com/getting-started",
+        "lineno": null
+      },
+      "total_lines": 152,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://cdli.earth/terms-of-use",
+      "title": "Terms of Use - Cuneiform Digital Library Initiative",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn160view1",
+        "id": 53
+      },
+      "total_lines": 140,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://www.mythologynow.app/en",
+      "title": "MythologyNow: the audio mythology app",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://www.mythologynow.app/en",
+        "lineno": 230
+      },
+      "total_lines": 275,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://developers.astrologics.in/legal/terms",
+      "title": "Terms of Service · AstroLogics API",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn168view0",
+        "id": 56
+      },
+      "total_lines": 176,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://developers.astrologics.in/docs/caching-and-data-retention:",
+      "title": "Internal Error ()",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn168view0",
+        "id": 37
+      },
+      "total_lines": -1,
+      "access_observation": "Failed to fetch https://developers.astrologics.in/docs/caching-and-data-retention: Cache miss"
+    },
+    {
+      "url": "https://api.prokerala.com/tos",
+      "title": "Astrology API Terms of Service - Prokerala",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn159view1",
+        "id": 55
+      },
+      "total_lines": 664,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=ja&id=jp.or.sotoshu",
+      "title": "曹洞宗経典 - Google Play のアプリ",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://play.google.com/store/apps/details?hl=ja&id=jp.or.sotoshu",
+        "lineno": null
+      },
+      "total_lines": 267,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://hilo.hawaii.edu/library/guides/hawaiian-collection/ulukau",
+      "title": "Ulukau - The Hawaiian Electronic Library",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://hilo.hawaii.edu/library/guides/hawaiian-collection/ulukau",
+        "lineno": null
+      },
+      "total_lines": 57,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://kwasikonadu.info/apps",
+      "title": "Apps — Dr Kwasi Konadu",
+      "operation": "open",
+      "request": {
+        "ref_id": "https://kwasikonadu.info/apps",
+        "lineno": null
+      },
+      "total_lines": 26,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/camino-medio/id6755344349",
+      "title": "‎Camino Medio App - App Store",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn164view2",
+        "id": 43
+      },
+      "total_lines": 407,
+      "access_observation": "返回正文，只按实际读到的段落使用。"
+    },
+    {
+      "url": "https://easyjue.com/privacy:",
+      "title": "Internal Error ()",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn160view2",
+        "id": 18
+      },
+      "total_lines": -1,
+      "access_observation": "Failed to fetch https://easyjue.com/privacy: Cache miss"
+    },
+    {
+      "url": "https://app.xiaomi.com/detail/1726113:",
+      "title": "Internal Error ()",
+      "operation": "click",
+      "request": {
+        "ref_id": "turn160view3",
+        "id": 6
+      },
+      "total_lines": -1,
+      "access_observation": "Failed to fetch https://app.xiaomi.com/detail/1726113: (400) Timeout fetching"
+    },
+    {
+      "url": "https://www.mythologynow.app/en",
+      "operation": "python urllib read-only HTML link extraction",
+      "http_status": 200,
+      "store_links": [
+        "https://apps.apple.com/app/id6775484044",
+        "https://play.google.com/store/apps/details?id=app.mythologynow.client"
+      ],
+      "notes": "只解析下载链接，没有保存整页、评论、故事脚本或媒体。"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=app.mythologynow.client",
+      "operation": "open",
+      "access_observation": "搜索工具不可访问；仅保留原站官方列示状态。"
+    }
+  ],
+  "notes": "仅保存访问元数据与原创说明。文档中的示例请求没有执行，未开户、登录、下载媒体或调用计算服务。多页面工具结果有时只有页头，所需正文使用后续单页展开读取。"
+}

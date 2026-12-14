@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-10-17T05:33:14+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 50,
+      "tradition_slug": "mesopotamia",
+      "language": "en",
+      "query": "Inanna Ishtar museum Mesopotamia",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "古代两河流域传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 65,
+      "tradition_slug": "nahua",
+      "language": "es",
+      "query": "nahua calendario aplicación espiritual",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "纳瓦诸传统",
+      "verified_sites": 0,
+      "last_executed": null
+    },
+    {
+      "id": 9,
+      "tradition_slug": "shinto",
+      "language": "ja",
+      "query": "神社 おみくじ アプリ AI 公式",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "日本神道",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 36,
+      "tradition_slug": "slavic",
+      "language": "ru",
+      "query": "славянские боги музей Перун",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "斯拉夫诸传统",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 54,
+      "tradition_slug": "akan",
+      "language": "en",
+      "query": "Akan Nyame museum Ghana",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "阿坎诸传统",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 74,
+      "tradition_slug": "hawaiian",
+      "language": "en",
+      "query": "Pele Hawaiian deity official museum",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "夏威夷原住民传统",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 16,
+      "tradition_slug": "tibetan-buddhism",
+      "language": "en",
+      "query": "Tara bodhisattva museum Tibetan Buddhism",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "藏传佛教",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 19,
+      "tradition_slug": "hindu",
+      "language": "en",
+      "query": "Vedic astrology AI app official website",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "印度教与吠陀占星",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 26,
+      "tradition_slug": "western-astrology",
+      "language": "en",
+      "query": "western astrology API documentation official",
+      "purpose": "integration",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "西方占星",
+      "verified_sites": 6,
+      "last_executed": null
+    },
+    {
+      "id": 78,
+      "tradition_slug": "turkish-coffee",
+      "language": "en",
+      "query": "coffee fortune telling app API official",
+      "purpose": "integration",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 3,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 44,
+      "tradition_slug": "sufism",
+      "language": "en",
+      "query": "Sufi dhikr official institution",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "苏菲诸传统",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 67,
+      "tradition_slug": "andean",
+      "language": "es",
+      "query": "Pachamama espiritual aplicación oficial",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "安第斯诸传统",
+      "verified_sites": 0,
+      "last_executed": null
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 12,
+      "name": "Plum Village App",
+      "url": "https://plumvillage.app/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 13,
+      "name": "Ifá App / Ifa256",
+      "url": "https://ifa256.com/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 14,
+      "name": "The Ifá Oracle",
+      "url": "https://eloraculodeifa.com/en/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "run_id": "2026-10-22-daily-01",
+  "patches": [
+    {
+      "url": "https://openifa.com/consult",
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true,
+      "changed_fields": []
+    },
+    {
+      "url": "https://labyrinthos.co/",
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true,
+      "changed_fields": [
+        "summary",
+        "pricing_notes"
+      ]
+    },
+    {
+      "url": "https://nayi.net/en",
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true,
+      "changed_fields": [
+        "summary",
+        "ai_status",
+        "wellbeing_notes"
+      ]
+    }
+  ],
+  "receipt_hash_matches": true,
+  "receipt": {
+    "entities_in_batch": 5,
+    "new_entities": 5,
+    "new_sites": 9,
+    "new_sources": 31,
+    "replayed": false,
+    "run_id": "2026-10-22-daily-01",
+    "sites_in_batch": 12
+  },
+  "counts": {
+    "sites": 87,
+    "traditions": 39,
+    "entities": 48,
+    "features": 22,
+    "sources": 214,
+    "search_queries": 156,
+    "search_executions": 162,
+    "research_runs": 8,
+    "site_observations": 114,
+    "insights": 12,
+    "training_examples": 0,
+    "products": 86,
+    "field_claims": 1155,
+    "entity_observations": 30,
+    "integration_checks": 13,
+    "import_receipts": 7,
+    "verified_sites": 81,
+    "documented_api_sites": 8,
+    "cultures_with_verified_sites": 38,
+    "trial_ready_integrations": 1
+  },
+  "zero_verified_product_categories": [
+    {
+      "slug": "mesopotamia",
+      "name_zh": "古代两河流域传统",
+      "region": "中东与全球",
+      "verified_sites": 0,
+      "verified_entities": 3,
+      "last_searched_at": "2026-10-22T02:28:35+00:00"
+    }
+  ],
+  "final_verification": "passed",
+  "backups": [
+    {
+      "file": "backups/20261022-102307-19ce55e3.sqlite3",
+      "integrity": "ok",
+      "run_status": "not_started"
+    },
+    {
+      "file": "backups/20261022-103328-0113444c.sqlite3",
+      "integrity": "ok",
+      "run_status": "completed"
+    }
+  ],
+  "app_products": 79,
+  "new_release_candidate_excluded": true,
+  "all_aggregator_capabilities_disabled": true,
+  "new_api_checks": [
+    {
+      "site_id": 79,
+      "mode": "api",
+      "url": "https://14mainstars.com/api-docs",
+      "documentation_status": "documented",
+      "commercial_permission": "unknown",
+      "credentials_status": "not_required",
+      "functional_test": "not_tested",
+      "checked_at": "2026-10-22T02:28:35+00:00",
+      "readiness": "needs_permission"
+    },
+    {
+      "site_id": 80,
+      "mode": "api",
+      "url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+      "documentation_status": "documented",
+      "commercial_permission": "restricted",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested",
+      "checked_at": "2026-10-22T02:28:35+00:00",
+      "readiness": "restricted"
+    }
+  ],
+  "legacy_unverified_product_identities_in_exploration_export": [
+    {
+      "name": "Prokerala Astrology API",
+      "availability": "unverified"
+    },
+    {
+      "name": "Sefaria",
+      "availability": "unverified"
+    }
+  ],
+  "export_rule": "Official-page-checked sites, excluding concept and retired products; legacy unverified product identities remain explicitly labelled."
+}

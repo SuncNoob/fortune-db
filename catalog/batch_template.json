@@ -1,0 +1,42 @@
+{
+  "run_id": "REPLACE_WITH_RUN_ID",
+  "observed_at": "2026-10-14T09:00:00+08:00",
+  "status": "completed",
+  "notes": "模板，请替换示例及时间，不要直接导入。",
+  "sources": [
+    {
+      "key": "sample",
+      "url": "https://example.com/",
+      "title": "产品官方页面",
+      "publisher": "厂商名",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "自行编写的事实概括，不是整页复制。",
+      "training_rights": "unknown",
+      "rights_notes": "尚未确认训练授权。"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://example.com/",
+      "name": "示例产品",
+      "kind": "web_tool",
+      "summary": "简短功能说明",
+      "ai_status": "unknown",
+      "verification_status": "candidate",
+      "source_key": "sample",
+      "traditions": ["tarot"],
+      "features": [{"slug": "tarot", "details": "待核实功能", "source_key": "sample"}],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "未验证产品效果",
+      "integrations": []
+    }
+  ],
+  "entities": [],
+  "searches": [],
+  "insights": []
+}

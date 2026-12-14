@@ -1,0 +1,1122 @@
+{
+  "format_version": 1,
+  "run_id": "2026-11-09-daily-01",
+  "observed_at": "2026-11-09T02:55:13+00:00",
+  "status": "completed",
+  "notes": "实际执行12个计划与16个补充查询，保留28条不同查询执行。新增7个有官方资料与发布入口的产品／资源、2个当前正文不可读的候选和1个地方信仰实体。复核3个旧网站：Jain App经普通HTTPS读到正文，Terreiro商店可读，两者仅局部更新；AKO返回403，未修改旧数据。Vedic Astrology AI只有API入口，文档未读到，不标documented或可用；ShivAI供应商链仅为政策披露。未购买、开户、联系合作、提交个人数据、调用服务接口或训练模型。",
+  "sources": [
+    {
+      "key": "jain",
+      "url": "https://jainapp.com/",
+      "title": "Jain App 本轮官网复核",
+      "publisher": "Jain App",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "搜索工具无法读取；普通 HTTPS 返回200并读到官网正文，列示离线经典、收藏、列表拖拽排序、阅读字号行距及字重调节。独立 Today's Rule 为配套应用，不归入本应用。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "jain-web-fail",
+      "url": "https://jainapp.com/",
+      "title": "Jain App 搜索工具读取失败",
+      "publisher": "Jain App",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "网页读取工具无法访问；随后普通 HTTPS 成功，失败不作为下线证据。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "ako-fail",
+      "url": "https://ako.maori.nz/",
+      "title": "AKO Māori 本轮访问失败",
+      "publisher": "AKO Māori",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "网页工具无法访问，普通 HTTPS 返回403；未绕过限制，未更新旧字段。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "terreiro",
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "title": "Terreiro 本轮开发者商店说明",
+      "publisher": "Sankofa Tech",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "开发者列示AI神谕、每周挑战、引导路径及日记；更新记录说明路径完成反馈与重复开始提示，数据申报为应用活动，可申请删除。未查看用户评论作为产品依据。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "terreiro-privacy-fail",
+      "url": "https://appterreiro.com.br/privacidade",
+      "title": "Terreiro 隐私页正文缺失",
+      "publisher": "Terreiro",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "隐私页只返回跟踪标签外壳，无政策正文；不据此证明任何隐私保证。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "zo-store",
+      "url": "https://play.google.com/store/apps/details?id=com.zo.calendar",
+      "title": "Zo Calendar 开发者商店说明",
+      "publisher": "Zo.Apps",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列示三种历法、Geh时段与提醒、纪念日及手选城市；有内购，开发者申报个人、财务等数据。未安装或校验历法。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "zo-home",
+      "url": "https://zoapps.in/",
+      "title": "ZoApps 发布者主页",
+      "publisher": "ZoApps",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "发布者主页列示 Zo Calendar 与三套历法及宗教文化日期，不与另一开发者的 Avestan 合并。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "zo-page-fail",
+      "url": "https://zoapps.in/zocalendar",
+      "title": "Zo Calendar 网页入口读取失败",
+      "publisher": "ZoApps",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "官网产品入口读取 Cache miss，Google商店页可读。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "zo-privacy",
+      "url": "https://zoapps.in/zocalendar/privacy",
+      "title": "Zo Calendar 隐私政策",
+      "publisher": "ZoApps",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "2026年4月政策区分访客本地存储与登录后同步；另列 Firebase Analytics、Crashlytics 和 RevenueCat，访客无传输表述与分析服务范围仍待澄清。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "tc-pray",
+      "url": "https://tcmazu.org/pray/",
+      "title": "台中天后宮官方線上求籤",
+      "publisher": "台中天后宮",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "页面列示请求、抽签、三次圣筊确认后看签文的步骤；只读说明，没有操作随机或求签。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "tc-home",
+      "url": "https://tcmazu.org/",
+      "title": "台中天后宮数字入口",
+      "publisher": "台中天后宮",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列示官方求签、祈福服务及VR导览入口；未付款或提交祈福资料。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "tc-about",
+      "url": "https://tcmazu.org/about/",
+      "title": "台中天后宮本宮源起",
+      "publisher": "台中天后宮",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "庙方说明奉祀天上圣母，又尊称玉二圣母，与台南山上分灵相关，并列VR文化导览。保留地方信仰语境，不将感应叙述当作医疗证据。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "netjeru",
+      "url": "https://apps.apple.com/us/app/netjeru-oracle/id6759075512",
+      "title": "Netjeru Oracle 开发者商店说明",
+      "publisher": "Dwayne Richardson / Rich Management LLC",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "当代埃及神祇主题抽牌与语音、收藏和付费包；描述列13张及含隐藏卡14张的不同口径，未校验。未明确声称应用使用AI。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "netjeru-privacy-fail",
+      "url": "https://rich-mgt.com/privacy/",
+      "title": "Netjeru 隐私政策读取失败",
+      "publisher": "Rich Management LLC",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "商店指向的隐私页 Cache miss，保留商店数据声明及独立核实限制。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "cosmo",
+      "url": "https://cosmo-360.com/runes/",
+      "title": "Cosmo-360 符文网页",
+      "publisher": "Cosmo-360",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "网页列斯堪的纳维亚和斯拉夫模式、四种牌阵与投掷按钮；自行提示斯拉夫符文为后期重构及历史争议。未执行投掷或验证解释。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "shivai",
+      "url": "https://shivai.io/",
+      "title": "ShivAI / Lyana 官方产品说明",
+      "publisher": "ShivAI Labs Private Limited",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列AI对话、三种语气、出生图、配对、每日分数与冥想，链接官方商店，列英语印地语泰米尔语。训练、准确性和记忆效果均未独立验证。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "shivai-privacy",
+      "url": "https://shivai.io/privacy",
+      "title": "ShivAI 隐私政策",
+      "publisher": "ShivAI Labs Private Limited",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "政策列出生与账户资料、对话、设备数据，披露 Claude、AWS、ElevenLabs 和 ClickAstro 服务商；列对话保留12个月后匿名化等规则，未测试实际数据流。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "shivai-android",
+      "url": "https://play.google.com/store/apps/details?id=com.shivai.app",
+      "title": "ShivAI Android 发布入口",
+      "publisher": "ShivAI",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "官网链接商店列AI个人占星、配对和冥想；开发者数据申报与完整隐私政策须分别理解。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "shivai-ios",
+      "url": "https://apps.apple.com/in/app/shivai-vedic-ai-cosmic-guide/id6761259926",
+      "title": "ShivAI iPhone 发布与数据申报",
+      "publisher": "Tejinder Singh / ShivAI",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "官网链接的iPhone应用列英语印地语泰米尔语；开发者申报使用数据可能用于跨站跟踪，身份关联内容及位置数据等，不作独立隐私验证。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "shivai-terms-fail",
+      "url": "https://shivai.io/terms",
+      "title": "ShivAI 条款读取失败",
+      "publisher": "ShivAI",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "条款页 Cache miss，未核实完整商业再用与合作条件。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "shivai-plans-fail",
+      "url": "https://shivai.io/plans",
+      "title": "ShivAI 方案页读取失败",
+      "publisher": "ShivAI",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "方案页 Cache miss，仅保留官网 Free to begin，不填具体订阅金额。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "vedic",
+      "url": "https://vedicastrologyai.com/",
+      "title": "Vedic Astrology AI 官方排盘入口",
+      "publisher": "Magnocode Tech Private Limited",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "表单要求姓名、性别、日期时间和地点，列免费排盘及AI Report入口；官网链接开发者API站，未输入个人资料。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "vedic-api-fail",
+      "url": "https://astrologyapi.vedicastrologyai.com/",
+      "title": "Vedic Astrology AI 开发者站未能读取",
+      "publisher": "Magnocode Tech Private Limited",
+      "source_kind": "api_docs",
+      "access_status": "blocked",
+      "summary": "官网开发者链接存在，网页工具 Cache miss，普通HTTPS发生SSL EOF；未读到接口文档、鉴权或许可条件。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "vedic-ai-report-fail",
+      "url": "https://vedicastrologyai.com/ai-report/",
+      "title": "Vedic Astrology AI 报告页读取失败",
+      "publisher": "Magnocode Tech Private Limited",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "AI Report链接读取 Cache miss，未取得报告正文或实测模型功能。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "getty-news",
+      "url": "https://www.getty.edu/news/getty-mesopotamia-experience-now-viewable-in-six-languages/",
+      "title": "Getty MESOPOTAMIA 2022年发布说明",
+      "publisher": "Getty",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "2022年机构介绍以滚动、摄影测量及扫描呈现两河文物的六语数字体验；本轮运行页只见加载外壳，当前可用性未确认。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。",
+      "published_at": "2022-04-05"
+    },
+    {
+      "key": "getty-runtime-fail",
+      "url": "https://mesopotamia.getty.edu/",
+      "title": "Getty MESOPOTAMIA 运行页正文缺失",
+      "publisher": "Getty",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "当前页面仅返回0%和图像/标签外壳，未取得体验正文；不能据历史发布说明认定本次运行成功。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "roj-fail",
+      "url": "https://getroj.com/",
+      "title": "Roj 本轮可读正文缺失",
+      "publisher": "Roj",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "搜索发现日历工具；原站普通HTTPS200但静态正文只有标题，搜索工具也无法读取，功能仅有搜索线索，标候选。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "roj-calendar-fail",
+      "url": "https://www.getroj.com/calendar",
+      "title": "Roj Calendar 正文为空",
+      "publisher": "Roj",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "日历URL搜索摘要有说明，但实际打开为0行；未将摘要作为已核实功能。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "avesta-fail",
+      "url": "https://avesta.app/",
+      "title": "Avestan Lexicon 正文为空",
+      "publisher": "Avestan Lexicon",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "原站0行；与已收录的另一 Avestan 应用未获同一产品证据，不合并或扩写功能。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "avesta-temple-fail",
+      "url": "https://avesta.app/temple",
+      "title": "Avestan Lexicon 虚拟火庙读取失败",
+      "publisher": "Avestan Lexicon",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "搜索命中虚拟火庙线索，官方运行入口无法读取；不把社群帖子功能当作官方正文核实结果。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "tara",
+      "url": "https://rubinmuseum.org/projecthimalayanart/glossary/tara/",
+      "title": "Rubin Tara 术语说明",
+      "publisher": "Rubin Museum of Art",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "机构区分绿白度母等显现与象征，保留大乘金刚乘语境；不重复新增已有绿白度母，不把长寿象征当作医学效果。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "pele",
+      "url": "https://www.nps.gov/articles/pele.htm?lv=true",
+      "title": "NPS Pele 文化说明",
+      "publisher": "U.S. National Park Service",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "机构说明Pele与火山、熔岩及部分家庭亲属关系相连，口传版本可有差异；与已有实体一致，不重复新增。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "pele-getty",
+      "url": "https://www.getty.edu/cona/CONAIconographyRecord.aspx?iconid=901002525",
+      "title": "Getty Pele 图像学记录",
+      "publisher": "Getty Research Institute",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "图像学词条将Pele列为夏威夷火与火山神祇；分类用途不替代活态社群解释。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "lonomakua",
+      "url": "https://www.nps.gov/articles/lonomakua.htm",
+      "title": "NPS Pele 与 Lonomakua",
+      "publisher": "U.S. National Park Service",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "特定moʻolelo叙事描述Pele的叔辈Lonomakua传授知识和责任；不据亲属称谓强建为独立神祇，不复制叙事或仪式步骤。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "hiiaka",
+      "url": "https://www.nps.gov/articles/pele-and-hiiaka.htm",
+      "title": "NPS Pele 与 Hiʻiaka",
+      "publisher": "U.S. National Park Service",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "机构介绍Hiʻiakaikapoliopele与Pele相关的口传故事及多版本提醒；本轮仅存短摘要，不强行新增身份分类。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "daoist-fail",
+      "url": "https://taoist.org.cn/getDjzsById.do?id=1",
+      "title": "中国道教协会三清页读取失败",
+      "publisher": "中国道教协会",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "搜索摘要命中三清说明，实际打开多次超时；本轮不以摘要覆盖已有三清实体。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "vam",
+      "url": "https://www.vam.ac.uk/articles/tarot-cards",
+      "title": "V&A 塔罗历史",
+      "publisher": "Victoria and Albert Museum",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "馆方说明塔罗的纸牌游戏背景及后起神秘学诠释，古埃及起源未被证实；不将现代埃及主题应用等同历史传承证明。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "unesco-fail",
+      "url": "https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227",
+      "title": "UNESCO 妈祖页面验证阻挡",
+      "publisher": "UNESCO",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "返回JavaScript与人机验证页，未通过验证或读取正文；妈祖本轮实体说明另依庙方资料。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "mvrh",
+      "url": "https://www.haitirevolution.org/",
+      "title": "海地革命虚拟博物馆数字门户",
+      "publisher": "Musée Virtuel de la Révolution Haïtienne",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "当前门户列展览、资料与三语入口，Rara既有展览及Vodou未来展览分列；馆方说明信息系统以ARCHES为基础，不等于已授权公开API。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    },
+    {
+      "key": "mvrh-vr-fail",
+      "url": "https://www.haitirevolution.org/virtual-reality",
+      "title": "MVRH 虚拟参观入口读取失败",
+      "publisher": "Musée Virtuel de la Révolution Haïtienne",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "虚拟参观链接 Cache miss；门户可读不表示虚拟漫游已成功运行。",
+      "training_rights": "unknown",
+      "rights_notes": "只保存公开信息、原始链接与自主短摘要；训练授权未确认，未下载或复制应用内容。"
+    }
+  ],
+  "sites": [
+    {
+      "name": "台中天后宮官方線上求籤",
+      "url": "https://tcmazu.org/pray/",
+      "kind": "web_tool",
+      "update_mode": "snapshot",
+      "summary": "特定妈祖庙方发布的分步求签网页。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "tc-pray",
+      "traditions": [
+        "chinese-folk"
+      ],
+      "features": [
+        {
+          "slug": "omikuji",
+          "details": "按请求、抽签、三次圣筊确认、看签文分步呈现；未触发抽签或验证随机性。",
+          "source_key": "tc-pray"
+        }
+      ],
+      "languages": [
+        "zh-Hant"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "页面公开可读，求签及其他服务收费未核实；未进入付费祈福。",
+      "personal_data_notes": "未在求签页输入姓名、住址或问题；站点其他祈福服务所需资料不泛化到该工具。",
+      "wellbeing_notes": "公开说明未经实际使用验证，预测、成长或疗愈效果未独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "台中天后宮官方線上求籤",
+        "availability": "vendor_listed",
+        "source_key": "tc-pray"
+      },
+      "additional_source_keys": [
+        "tc-home",
+        "tc-about"
+      ]
+    },
+    {
+      "name": "Zo Calendar",
+      "url": "https://play.google.com/store/apps/details?id=com.zo.calendar",
+      "kind": "consumer_app",
+      "update_mode": "snapshot",
+      "summary": "按不同历法及手选城市组织日历、祈祷时段和纪念日的文化工具。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "zo-store",
+      "traditions": [
+        "zoroastrian"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "列示Shahenshahi、Kadmi、Fasli历法和Roj/Mah、节日、个人纪念日；历法精度未测试。",
+          "source_key": "zo-store"
+        },
+        {
+          "slug": "prayer",
+          "details": "点击Geh时段可查看相关祈祷建议；未播放或复制祈祷。",
+          "source_key": "zo-store"
+        },
+        {
+          "slug": "reminders",
+          "details": "列按手选城市日出计算的Geh提醒及倒计时；新安装提醒默认关闭，未实测。",
+          "source_key": "zo-store"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "商店列有内购，具体金额未核实。",
+      "personal_data_notes": "政策区分访客本地保存和登录同步，并列Firebase分析、崩溃报告及RevenueCat；商店申报个人和财务等数据。访客无传输表述与分析范围需澄清，未验证实际流量。",
+      "wellbeing_notes": "公开说明未经实际使用验证，预测、成长或疗愈效果未独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Zo Calendar",
+        "availability": "vendor_listed",
+        "source_key": "zo-store"
+      },
+      "additional_source_keys": [
+        "zo-home",
+        "zo-privacy"
+      ],
+      "field_sources": {
+        "personal_data_notes": "zo-privacy"
+      }
+    },
+    {
+      "name": "Netjeru Oracle",
+      "url": "https://apps.apple.com/us/app/netjeru-oracle/id6759075512",
+      "kind": "consumer_app",
+      "update_mode": "snapshot",
+      "summary": "以古埃及神祇形象组织抽牌、语音和收藏的当代娱乐应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "netjeru",
+      "traditions": [
+        "egypt"
+      ],
+      "features": [
+        {
+          "slug": "daily-guidance",
+          "details": "列每日3次免费主题抽牌、语音、多牌阵和收藏解锁；13张与含隐藏卡14张为不同口径，未操作。",
+          "source_key": "netjeru"
+        },
+        {
+          "slug": "deity-knowledge",
+          "details": "当代创作者用埃及神祇形象组织反思内容，不能当作古代仪式或史料证明。",
+          "source_key": "netjeru"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "pricing_notes": "美国商店说明每日3次免费，月订阅US$9.99及次数包；实际结算和其他地区价格未测试。",
+      "personal_data_notes": "商店开发者申报购买、联系信息、标识符与崩溃数据，未独立验证；完整隐私页读取失败。",
+      "wellbeing_notes": "公开说明未经实际使用验证，预测、成长或疗愈效果未独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Netjeru Oracle",
+        "availability": "vendor_listed",
+        "source_key": "netjeru",
+        "context_notes": "创作者的AI播客名称不证明本应用使用AI；当代神祇主题娱乐不等同历史或社群权威。"
+      },
+      "additional_source_keys": [
+        "netjeru-privacy-fail"
+      ]
+    },
+    {
+      "name": "Cosmo-360 符文网页",
+      "url": "https://cosmo-360.com/runes/",
+      "kind": "web_tool",
+      "update_mode": "snapshot",
+      "summary": "俄语符文网页，提供两套符号模式和四种解读排布。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "cosmo",
+      "traditions": [
+        "norse",
+        "slavic"
+      ],
+      "features": [
+        {
+          "slug": "runes",
+          "details": "选择北欧或斯拉夫模式，选每日、三时段、情境障碍建议、是非四种排布后投掷；本轮未点击。",
+          "source_key": "cosmo"
+        }
+      ],
+      "languages": [
+        "ru"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "该页说明所有符文排布免费且免注册；其他PDF产品另收费，不混为同一功能价格。",
+      "personal_data_notes": "未核实；没有输入个人资料或测试实际数据流。",
+      "wellbeing_notes": "网站自行将斯拉夫符文称为较晚重构并提示历史争议；这不是对其古代书写连续性或预测能力的独立认证。",
+      "integrations": [],
+      "product": {
+        "name": "Cosmo-360 符文网页",
+        "availability": "vendor_listed",
+        "source_key": "cosmo"
+      }
+    },
+    {
+      "name": "ShivAI / Lyana",
+      "url": "https://shivai.io/",
+      "kind": "consumer_app",
+      "update_mode": "snapshot",
+      "summary": "将吠陀排盘、AI对话、配对和每日引导组合的应用。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "shivai",
+      "traditions": [
+        "hindu"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "厂商列出生图、Nakshatra和Dasha等解释。",
+          "source_key": "shivai"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "三种语气及持续对话为厂商自述；隐私政策列Claude服务，不代表模型训练方式或准确性已核实。",
+          "source_key": "shivai"
+        },
+        {
+          "slug": "compatibility",
+          "details": "列36-Guna配对与Cosmic Match，未提交双方出生或身份资料。",
+          "source_key": "shivai"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "列每日0–100分数及解释；不作为客观命运或心理测量指标。",
+          "source_key": "shivai"
+        },
+        {
+          "slug": "meditation",
+          "details": "列引导练习，未进入或播放。",
+          "source_key": "shivai"
+        }
+      ],
+      "languages": [
+        "en",
+        "hi",
+        "ta"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "pricing_notes": "官网称可免费开始，方案页不可读，完整收费未核实。",
+      "personal_data_notes": "政策列出生、身份、对话及设备数据，披露Claude、AWS、ElevenLabs和ClickAstro；列对话12个月后匿名化。Apple商店另申报跨站跟踪及位置等数据，范围有待澄清，未独立验证。",
+      "wellbeing_notes": "公开说明未经实际使用验证，预测、成长或疗愈效果未独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "ShivAI / Lyana",
+        "availability": "vendor_listed",
+        "source_key": "shivai",
+        "context_notes": "官网直接链接对应Android和iPhone商店；供应商披露及本体AI训练均为厂商陈述，未调用服务。"
+      },
+      "additional_source_keys": [
+        "shivai-privacy",
+        "shivai-android",
+        "shivai-ios",
+        "shivai-terms-fail",
+        "shivai-plans-fail"
+      ],
+      "field_sources": {
+        "languages": "shivai-ios",
+        "personal_data_notes": "shivai-privacy"
+      }
+    },
+    {
+      "name": "Vedic Astrology AI（Magnocode）",
+      "url": "https://vedicastrologyai.com/",
+      "kind": "web_tool",
+      "update_mode": "snapshot",
+      "summary": "列免费排盘、AI Report和开发者入口的吠陀占星网站。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "vedic",
+      "traditions": [
+        "hindu"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "官网表单列姓名、性别、出生日期时间和地点，未输入或生成报告。",
+          "source_key": "vedic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "主页列免费Horoscope，AI报告页失败，其他收费未知。",
+      "personal_data_notes": "排盘表单收集姓名、性别、日期时间及地点；未取得完整隐私政策或提交资料。",
+      "wellbeing_notes": "公开说明未经实际使用验证，预测、成长或疗愈效果未独立验证。",
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "unknown",
+          "url": "https://astrologyapi.vedicastrologyai.com/",
+          "source_key": "vedic",
+          "auth_notes": "官网开发者链接可见，但目标站无法读取，鉴权未知。",
+          "licensing_notes": "未读到接口文档或商业许可，未调用。"
+        }
+      ],
+      "product": {
+        "name": "Vedic Astrology AI（Magnocode）",
+        "availability": "vendor_listed",
+        "source_key": "vedic",
+        "context_notes": "AI状态仅表示品牌及AI Report入口的厂商声称，未读到报告正文，未证明实时对话。"
+      },
+      "additional_source_keys": [
+        "vedic-api-fail",
+        "vedic-ai-report-fail"
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://astrologyapi.vedicastrologyai.com/",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "仅核实官方入口引用；文档获取失败，不能标documented或已就绪。"
+        }
+      ]
+    },
+    {
+      "name": "Musée Virtuel de la Révolution Haïtienne（MVRH）",
+      "url": "https://www.haitirevolution.org/",
+      "kind": "knowledge_platform",
+      "update_mode": "snapshot",
+      "summary": "包含Rara与Vodou文化语境的海地历史数字资料门户。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "mvrh",
+      "traditions": [
+        "haitian-vodou"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "列海地革命、Rara和文化遗产的展览与资料入口；Vodou专题在未来展览中，不冒充已开放课程。",
+          "source_key": "mvrh"
+        }
+      ],
+      "languages": [
+        "fr",
+        "en",
+        "ht"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "公共首页可读；其他展览或资料访问条件未核实。",
+      "personal_data_notes": "未登录、联系馆方或访问私人档案。",
+      "wellbeing_notes": "历史文化资源，不当作占卜、治疗或全体Vodou社群统一解释；三语仅表示列示入口，虚拟参观未成功读取。",
+      "integrations": [],
+      "product": {
+        "name": "Musée Virtuel de la Révolution Haïtienne（MVRH）",
+        "availability": "vendor_listed",
+        "source_key": "mvrh"
+      },
+      "additional_source_keys": [
+        "mvrh-vr-fail"
+      ]
+    },
+    {
+      "name": "Roj（候选）",
+      "url": "https://getroj.com/",
+      "kind": "web_tool",
+      "update_mode": "snapshot",
+      "summary": "搜索发现的琐罗亚斯德日历工具，实际页面正文缺失，功能与发布状态待核实。",
+      "ai_status": "unknown",
+      "verification_status": "candidate",
+      "source_key": "roj-fail",
+      "traditions": [
+        "zoroastrian"
+      ],
+      "features": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实；没有输入个人资料或测试实际数据流。",
+      "wellbeing_notes": "公开说明未经实际使用验证，预测、成长或疗愈效果未独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Roj",
+        "availability": "unverified",
+        "source_key": "roj-fail",
+        "context_notes": "静态HTTP200只有标题，不能把搜索摘要或状态码当作功能可用证明。"
+      },
+      "additional_source_keys": [
+        "roj-calendar-fail"
+      ]
+    },
+    {
+      "name": "Getty MESOPOTAMIA（运行候选）",
+      "url": "https://mesopotamia.getty.edu/",
+      "kind": "knowledge_platform",
+      "update_mode": "snapshot",
+      "summary": "Getty有历史发布说明的沉浸式数字展览；当前运行页仅见加载外壳。",
+      "ai_status": "unknown",
+      "verification_status": "candidate",
+      "source_key": "getty-runtime-fail",
+      "traditions": [
+        "mesopotamia"
+      ],
+      "features": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实；没有输入个人资料或测试实际数据流。",
+      "wellbeing_notes": "公开说明未经实际使用验证，预测、成长或疗愈效果未独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Getty MESOPOTAMIA",
+        "availability": "unverified",
+        "source_key": "getty-runtime-fail",
+        "context_notes": "2022年机构发布说明可信，但本轮未读到体验正文；不将历史发布或6语说明当作当前运行验证。"
+      },
+      "additional_source_keys": [
+        "getty-news"
+      ]
+    },
+    {
+      "url": "https://jainapp.com/",
+      "update_mode": "patch",
+      "source_key": "jain",
+      "summary": "官网列离线经典、收藏、拖拽排序和阅读样式调节；本轮以普通HTTPS读到正文，未安装应用。",
+      "features": [
+        {
+          "slug": "prayer",
+          "details": "列示祈祷、赞颂与诵念文本；新增YouTube音乐入口不等于应用内音频，未播放。",
+          "source_key": "jain"
+        },
+        {
+          "slug": "sacred-texts",
+          "details": "经典可在线/离线阅读并一键刷新；列表可拖拽、收藏与分享，详情可调字号、行距与字重，未实际使用。",
+          "source_key": "jain"
+        }
+      ]
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "update_mode": "patch",
+      "source_key": "terreiro",
+      "additional_source_keys": [
+        "terreiro-privacy-fail"
+      ],
+      "summary": "开发者列示非洲裔巴西传统学习、AI神谕、渐进练习与私人日记；更新记录列路径完成和重启提示。",
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "列引导路径、每周挑战，更新说明路径完成反馈及重复开始前提示；未验证解锁机制。",
+          "source_key": "terreiro"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "列每日反思，未验证宗教日历映射或效果。",
+          "source_key": "terreiro"
+        },
+        {
+          "slug": "deity-knowledge",
+          "details": "列Orixás等知识和仪式入口；不复制配方、歌曲或受限社群内容，也不当作所有社群统一解释。",
+          "source_key": "terreiro"
+        },
+        {
+          "slug": "journal",
+          "details": "列记录梦境与个人反思的Diário de Axé，未输入或读取私人数据。",
+          "source_key": "terreiro"
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "slug": "mazu-tc-tianhou",
+      "name_zh": "媽祖（台中天后宮玉二聖母語境）",
+      "native_name": "天上聖母／玉二聖母",
+      "aliases": [
+        "媽祖",
+        "Mazu",
+        "天上聖母",
+        "玉二聖母"
+      ],
+      "entity_type": "deity",
+      "summary": "台中天后宮奉祀天上聖母，尊稱玉二聖母，保存地方分靈與文化實踐語境。",
+      "context_notes": "本轮依据特定庙方自述，不等同全部妈祖宫庙的同一仪式程序；感应、救助叙述是信仰见证，不作医疗效果证据。UNESCO页面本次受验证阻挡，未借其名义核实。",
+      "source_key": "tc-about",
+      "traditions": [
+        "chinese-folk"
+      ],
+      "verification_status": "source_checked",
+      "site_urls": [
+        "https://tcmazu.org/pray/"
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 6,
+      "outcome": "no_verified_result",
+      "notes": "搜索命中协会三清条目，实际正文两次超时；不以搜索摘要覆盖已有三清。"
+    },
+    {
+      "query_id": 7,
+      "outcome": "found",
+      "notes": "命中已收录MintMinter，补查并打开台中天后宮官方分步求签及本宫源起，新增独立庙方入口。"
+    },
+    {
+      "query_id": 16,
+      "outcome": "found",
+      "notes": "首轮结果不足，补查并打开Rubin Tara词条，区分绿白等显现，不重复新增已有实体。"
+    },
+    {
+      "query_id": 19,
+      "outcome": "found",
+      "notes": "打开ShivAI与Vedic Astrology AI及公开商店、政策；API仅有入口，文档读取失败。"
+    },
+    {
+      "query_id": 28,
+      "outcome": "found",
+      "notes": "打开V&A历史说明，保存塔罗游戏背景及未证实埃及起源的语境，不把卡片或寓意强建为神祇。"
+    },
+    {
+      "query_id": 35,
+      "outcome": "found",
+      "notes": "俄语结果含旧北欧产品；Cosmo-360明确提供斯拉夫模式并自行提示后期重构争议，新增现代网页工具。"
+    },
+    {
+      "query_id": 47,
+      "outcome": "found",
+      "notes": "打开Zo Calendar官方商店、发布者与隐私政策；Roj实际正文缺失仅作候选，Avesta.app虚拟火庙未核实，不与旧Avestan合并。"
+    },
+    {
+      "query_id": 49,
+      "outcome": "no_verified_result",
+      "notes": "发现Getty官方2022年数字展览说明，但当前体验仅加载外壳，另存候选；不把历史发布当作运行成功。"
+    },
+    {
+      "query_id": 57,
+      "outcome": "found",
+      "notes": "首轮未获可靠新产品，补查开发者App Store并打开Netjeru Oracle；当代主题卡片不视为历史传承证据。"
+    },
+    {
+      "query_id": 61,
+      "outcome": "found",
+      "notes": "补查法语官方文化资料，读到MVRH门户；Rara既有与Vodou未来展览分列，不冒充新AI占卜产品。"
+    },
+    {
+      "query_id": 74,
+      "outcome": "found",
+      "notes": "实际重读NPS及Getty Pele资料，既有实体语境一致，不重复新增；补充读取Lonomakua与Hiʻiaka叙事而不强分神类。"
+    },
+    {
+      "query_id": 78,
+      "outcome": "no_verified_result",
+      "notes": "英语及土耳其语补查无合格咖啡占卜官方服务API文档；咖啡图片API、fal推理及演示仓库不自动等同服务接口。"
+    },
+    {
+      "query": "Zoroastrian Varun Balsara prayer calendar app official",
+      "tradition": "zoroastrian",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "命中Roj及Zo Calendar；Roj正文缺失，Zo官方商店和政策可读。"
+    },
+    {
+      "query": "Avestan Lexicon virtual fire temple",
+      "tradition": "zoroastrian",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "社群帖子给出线索，但avesta.app和temple官方正文缺失，没有实测、添加或合并同名应用。"
+    },
+    {
+      "query": "application Vodou Haiti officiel musée",
+      "tradition": "haitian-vodou",
+      "language": "fr",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "本次未取得合格新数字产品正文，后续法语补查继续。"
+    },
+    {
+      "query": "Kahve falı API dokümantasyon resmi",
+      "tradition": "turkish-coffee",
+      "language": "tr",
+      "purpose": "integration",
+      "outcome": "no_verified_result",
+      "notes": "结果未取得可核实的咖啡占卜服务接口文档。"
+    },
+    {
+      "query": "媽祖 廟 官方 線上求籤",
+      "tradition": "chinese-folk",
+      "language": "zh",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "打开台中天后宮主页、求签及本宫源起。"
+    },
+    {
+      "query": "Egyptian oracle app site:apps.apple.com",
+      "tradition": "egypt",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "打开Netjeru Oracle开发者商店，保留现代娱乐、收费及卡数口径差异。"
+    },
+    {
+      "query": "Mesopotamian mythology app digital museum official",
+      "tradition": "mesopotamia",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "未获得合格新产品正文，随后机构定向搜索命中Getty历史说明。"
+    },
+    {
+      "query": "славянские руны приложение официальный",
+      "tradition": "slavic",
+      "language": "ru",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "打开Cosmo-360，区分现代斯拉夫模式与古代连续性证据。"
+    },
+    {
+      "query": "Tara bodhisattva museum Tibetan Buddhism site:rubinmuseum.org",
+      "tradition": "tibetan-buddhism",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "本次机构定向结果未取得足够正文，进一步精确搜索后读到Tara词条。"
+    },
+    {
+      "query": "道教 三清 神祇 site:taoist.org.cn",
+      "tradition": "daoism",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "协会结果有搜索摘要，但两次打开超时，不更新原实体。"
+    },
+    {
+      "query": "Mesopotamian digital museum Ur online app",
+      "tradition": "mesopotamia",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "打开Getty机构说明；当前runtime仅外壳，候选排除应用导出。"
+    },
+    {
+      "query": "coffee fortune API documentation site:github.com",
+      "tradition": "turkish-coffee",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "no_verified_result",
+      "notes": "未获得可核实的服务接口正文；不从咖啡图像或普通软件项目推断占卜能力。"
+    },
+    {
+      "query": "site:astrologyapi.vedicastrologyai.com documentation API",
+      "tradition": "hindu",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "no_verified_result",
+      "notes": "官网API入口存在，但搜索与打开都未取得文档；普通HTTPS发生SSL EOF。"
+    },
+    {
+      "query": "site:rubinmuseum.org Tara bodhisattva Green White",
+      "tradition": "tibetan-buddhism",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "已打开Rubin Tara说明，未重复新增已有绿白度母。"
+    },
+    {
+      "query": "Vodou Haïti application musée officiel",
+      "tradition": "haitian-vodou",
+      "language": "fr",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "打开MVRH官方门户，当前文化资源与未来Vodou展览分开记录。"
+    },
+    {
+      "query": "kahve falı API dokümantasyon geliştirici",
+      "tradition": "turkish-coffee",
+      "language": "tr",
+      "purpose": "integration",
+      "outcome": "no_verified_result",
+      "notes": "搜索出现代码项目、图像服务和fal推理等，不符合本轮可接入占卜服务文档标准。"
+    }
+  ],
+  "insights": []
+}

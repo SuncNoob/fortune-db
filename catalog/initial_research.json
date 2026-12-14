@@ -1,0 +1,1223 @@
+{
+  "run_id": "2026-10-14-initial",
+  "observed_at": "2026-10-14T11:08:00+08:00",
+  "status": "completed",
+  "notes": "首轮人工辅助网页搜索；官方说明已核实不等于产品实测。候选、覆盖缺口与授权未确认项保留。",
+  "sources": [
+    {
+      "key": "labyrinthos",
+      "url": "https://labyrinthos.co/",
+      "title": "Labyrinthos 官方主页",
+      "summary": "提供塔罗、雷诺曼学习资料与数字抽牌，官网另有占星及符文资料入口。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "nanyi",
+      "url": "https://nayi.net/en",
+      "title": "NanYi 产品官网",
+      "summary": "厂商介绍八字排盘、六爻、梅花易数与 AI 解读，并展示 iOS、Android 下载入口。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "yaowise",
+      "url": "https://yaowise.com/en/",
+      "title": "爻知 YaoWise 官网",
+      "summary": "产品介绍触控起卦、AI 解读与提醒日历；自述问题内容不用于训练模型，可删除记录。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "ichingai",
+      "url": "https://ichingai.info/en/",
+      "title": "I Ching AI 官网",
+      "summary": "提供 AI 卦象解释、后续问答和行动提示；面向 iPhone，试用之后按月订阅。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "cantian",
+      "url": "https://apps.apple.com/us/app/cantian-ai-bazi-i-ching-ai/id6746296534",
+      "title": "Cantian AI 官方应用商店说明",
+      "summary": "厂商称以八字信息建立个性化 AI 对话，并有多种角色与记忆功能；商店展示应用内购买。",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "astrosage",
+      "url": "https://www.astrosage.com/",
+      "title": "AstroSage AI 官网",
+      "summary": "官网展示吠陀占星、排盘、配对、历法与 AI 占星师相关入口。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "prokerala",
+      "url": "https://apiorigin.prokerala.com/docs",
+      "title": "Prokerala Astrology API 文档",
+      "summary": "接口目录包括吠陀和西方占星、合盘、历法、数字命理与报告。",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "prokerala-auth",
+      "url": "https://apiorigin.prokerala.com/getting-started",
+      "title": "Prokerala 接入指南",
+      "summary": "提供示例客户端与 OpenAPI 规范；文档说明 OAuth 客户端凭证方式。",
+      "source_kind": "api_docs",
+      "access_status": "search_only",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "prokerala-terms",
+      "url": "https://client-api.prokerala.com/tos",
+      "title": "Prokerala API 服务条款",
+      "summary": "服务条款限定调用与展示用途，列出采集、重分发和竞争服务相关限制。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "restricted",
+      "rights_notes": "API 数据用途有限制；未取得用于竞争数据库或训练的书面许可。"
+    },
+    {
+      "key": "hallow",
+      "url": "https://hallow.com/",
+      "title": "Hallow 官网",
+      "summary": "官网以祈祷与内心安宁为定位，提供圣经、祈祷以及教区相关入口。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "pray",
+      "url": "https://pray.com/",
+      "title": "PRAY.COM 官网",
+      "summary": "提供基督宗教祈祷、圣经音频、睡前诗篇与社区内容。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "muslimpro",
+      "url": "https://www.muslimpro.com/",
+      "title": "Muslim Pro 官网",
+      "summary": "提供礼拜提醒、朝向、祈祷文、经典音频、社群以及 Ask AiDeen 问答入口。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "sefaria",
+      "url": "https://www.sefaria.org/texts",
+      "title": "Sefaria 经典库",
+      "summary": "提供犹太经典、卡巴拉及礼仪资料库，页面支持希伯来语与英语。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "sefaria-api",
+      "url": "https://developers.sefaria.org/reference/getting-started",
+      "title": "Sefaria API 入门",
+      "summary": "官方提供经典查询 API 入门与接口参考。",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "plum",
+      "url": "https://plumvillage.app/",
+      "title": "Plum Village App 官网",
+      "summary": "佛教团体提供免费的引导正念、放松及照顾情绪练习。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "ifa256",
+      "url": "https://www.ifa256.com/",
+      "title": "Ifá App 官网",
+      "summary": "以音频、转录和传统吟唱介绍约鲁巴文化及 256 Odù。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "ifaoracle",
+      "url": "https://eloraculodeifa.com/en/",
+      "title": "The Ifá Oracle 官网",
+      "summary": "提供 Odù 学习、祈祷、故事、咨询记录与分享，展示英语和西班牙语及两大商店入口。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "shrine",
+      "url": "https://www.shinmeisha.or.jp/omikuji/",
+      "title": "所澤神明社网络御神签",
+      "summary": "神社官网提供祈祷后的网页抽签入口。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "shrine-gods",
+      "url": "https://www.shinmeisha.or.jp/shinmeisha/goriyaku.html",
+      "title": "所澤神明社御祭神说明",
+      "summary": "介绍天照、仓稻魂、大物主及月读、须佐之男和伊邪那岐相关叙事。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "faladdin",
+      "url": "https://www.faladdin.com/support/en",
+      "title": "Faladdin 官方帮助页",
+      "summary": "介绍咖啡照片占卜、占星、塔罗与会员；解释会结合用户提供资料产生个性化内容。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "astro",
+      "url": "https://www.astro.com/",
+      "title": "Astrodienst / astro.com 官网",
+      "summary": "网站提供星盘、关系合盘、每日内容与星历入口，并列出多种语言。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "aiching",
+      "url": "https://aiching.app/",
+      "title": "AI Ching / I Ching Online 官网",
+      "summary": "官网提供易经阅读、卦象学习以及应用入口。",
+      "source_kind": "official",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "costar",
+      "url": "https://www.costarastrology.com/download",
+      "title": "Co–Star 官方下载页索引",
+      "summary": "官方搜索索引称结合占星师与 AI 提供个性化星座；页面读取间歇超时，本轮作为候选。",
+      "source_kind": "official",
+      "access_status": "search_only",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "vedastro",
+      "url": "https://vedastro.org/",
+      "title": "VedAstro 官网索引",
+      "summary": "搜索及页面标题显示吠陀占星 AI 产品，但本轮正文为空，待核实功能与接口。",
+      "source_kind": "official",
+      "access_status": "search_only",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "openifa",
+      "url": "https://www.openifa.com/consult",
+      "title": "OpenIfá 官网索引",
+      "summary": "搜索索引介绍 Ifá 数字咨询门户，本轮无法读取正文，待核实。",
+      "source_kind": "official",
+      "access_status": "search_only",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "maori",
+      "url": "https://teara.govt.nz/en/maori-creation-traditions/page-1",
+      "title": "Te Ara：毛利创世传统",
+      "summary": "介绍天地分离与森林、海洋、风雨及地震相关 atua，明确不同部族版本有差异。",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "training_rights": "restricted",
+      "rights_notes": "页面说明文本为 CC BY-NC 4.0，商业再用需另确认；未取得商业训练许可。"
+    },
+    {
+      "key": "ganesha",
+      "url": "https://www.metmuseum.org/exhibitions/ganesha",
+      "title": "Met：Ganesha 展览",
+      "summary": "博物馆介绍象头神的印度教语境、新开始及移除障碍的象征。",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "shiva",
+      "url": "https://www.metmuseum.org/art/collection/search/39328",
+      "title": "Met：Shiva Nataraja 馆藏",
+      "summary": "舞王像说明呈现湿婆的创生、维系、毁灭与循环时间象征。",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "norse",
+      "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-religion/",
+      "title": "丹麦国家博物馆：北欧旧宗教",
+      "summary": "说明奥丁、托尔、提尔、弗蕾亚和巴德尔相关资料，并提示文献时代与视角的限制。",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://labyrinthos.co/",
+      "name": "Labyrinthos",
+      "kind": "consumer_app",
+      "summary": "塔罗学习与数字抽牌产品。",
+      "traditions": [
+        "tarot",
+        "western-astrology",
+        "norse"
+      ],
+      "features": [
+        "tarot",
+        "cultural-learning",
+        "runes"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "labyrinthos",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "languages": [
+        "en"
+      ],
+      "pricing_notes": "官网介绍免费应用；其他付费项目待核实。"
+    },
+    {
+      "url": "https://nayi.net/en",
+      "name": "NanYi / YiMatrix（卜瓜）",
+      "kind": "consumer_app",
+      "summary": "传统易学工具系列，含八字与六爻 AI 解读。",
+      "traditions": [
+        "yi",
+        "bazi"
+      ],
+      "features": [
+        "birth-chart",
+        "iching",
+        "daily-guidance"
+      ],
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "nanyi",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "wellbeing_notes": "官方将结果定位为文化研究与娱乐。"
+    },
+    {
+      "url": "https://yaowise.com/en/",
+      "name": "爻知 YaoWise",
+      "kind": "consumer_app",
+      "summary": "六爻起卦与 AI 解读工具。",
+      "traditions": [
+        "yi"
+      ],
+      "features": [
+        "iching",
+        "reminders"
+      ],
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "yaowise",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "languages": [
+        "zh",
+        "en",
+        "ja",
+        "ko"
+      ],
+      "pricing_notes": "免费下载；官网称基础解卦免费，部分功能应用内购买。",
+      "personal_data_notes": "会处理提问与记录；官网自述可删除或申请导出，不用于训练模型，尚未实测。",
+      "wellbeing_notes": "官网定位为文化体验与思考参考。"
+    },
+    {
+      "url": "https://ichingai.info/en/",
+      "name": "I Ching AI",
+      "kind": "consumer_app",
+      "summary": "易经解释与追问对话产品。",
+      "traditions": [
+        "yi"
+      ],
+      "features": [
+        "iching",
+        "ai-dialogue",
+        "sacred-texts"
+      ],
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "ichingai",
+      "platforms": [
+        "iOS"
+      ],
+      "languages": [
+        "en",
+        "ja",
+        "fr"
+      ],
+      "pricing_notes": "免费试用，后续月订阅；金额未核实。"
+    },
+    {
+      "url": "https://www.cantian.ai/",
+      "name": "Cantian AI",
+      "kind": "consumer_app",
+      "summary": "以八字资料支持个性化 AI 陪伴的应用。",
+      "traditions": [
+        "bazi",
+        "yi"
+      ],
+      "features": [
+        "ai-dialogue"
+      ],
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "cantian",
+      "platforms": [
+        "iOS"
+      ],
+      "languages": [
+        "en"
+      ],
+      "pricing_notes": "应用商店显示免费及应用内购买。",
+      "personal_data_notes": "厂商称处理八字、个人资料与对话记忆；隐私条款待进一步核实。"
+    },
+    {
+      "url": "https://www.astrosage.com/",
+      "name": "AstroSage AI",
+      "kind": "consumer_app",
+      "summary": "吠陀占星产品与 AI 占星师入口。",
+      "traditions": [
+        "hindu"
+      ],
+      "features": [
+        "birth-chart",
+        "compatibility",
+        "calendar",
+        "daily-guidance",
+        "ai-dialogue"
+      ],
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "astrosage",
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "personal_data_notes": "排盘相关出生数据字段、保存规则及跨境处理待核实。"
+    },
+    {
+      "url": "https://api.prokerala.com/",
+      "name": "Prokerala Astrology API",
+      "kind": "api_provider",
+      "summary": "占星与历法计算 API 候选供应商。",
+      "traditions": [
+        "hindu",
+        "western-astrology"
+      ],
+      "features": [
+        "birth-chart",
+        "compatibility",
+        "calendar",
+        "numerology",
+        "daily-guidance"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "prokerala",
+      "additional_source_keys": [
+        "prokerala-terms",
+        "prokerala-auth"
+      ],
+      "platforms": [
+        "API"
+      ],
+      "languages": [
+        "en"
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://apiorigin.prokerala.com/docs",
+          "source_key": "prokerala",
+          "auth_notes": "需开发者凭证；认证细节待接入时复核。",
+          "licensing_notes": "仅发现文档，未开通账户或试调接口；应按套餐与条款使用，训练权限未获许可。"
+        }
+      ]
+    },
+    {
+      "url": "https://hallow.com/",
+      "name": "Hallow",
+      "kind": "consumer_app",
+      "summary": "基督宗教祈祷与经典内容应用。",
+      "traditions": [
+        "christian"
+      ],
+      "features": [
+        "prayer",
+        "sacred-texts"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "hallow",
+      "languages": [
+        "en"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "wellbeing_notes": "记录厂商精神支持定位，不视为治疗效果证据。"
+    },
+    {
+      "url": "https://pray.com/",
+      "name": "PRAY.COM",
+      "kind": "consumer_app",
+      "summary": "祈祷及圣经音频平台。",
+      "traditions": [
+        "christian"
+      ],
+      "features": [
+        "prayer",
+        "sacred-texts",
+        "sleep-audio"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "pray",
+      "languages": [
+        "en"
+      ],
+      "platforms": [
+        "Web"
+      ]
+    },
+    {
+      "url": "https://www.muslimpro.com/",
+      "name": "Muslim Pro / AiDeen",
+      "kind": "consumer_app",
+      "summary": "伊斯兰日常实践应用与 AiDeen 问答。",
+      "traditions": [
+        "islam"
+      ],
+      "features": [
+        "qibla-prayer-times",
+        "prayer",
+        "sacred-texts",
+        "ai-dialogue",
+        "community"
+      ],
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "muslimpro",
+      "languages": [
+        "en"
+      ],
+      "platforms": [
+        "Mobile"
+      ],
+      "wellbeing_notes": "独一神信仰的宗教实践，和占卜功能分开。"
+    },
+    {
+      "url": "https://www.sefaria.org/",
+      "name": "Sefaria",
+      "kind": "knowledge_platform",
+      "summary": "犹太经典数字图书馆与开发者接口。",
+      "traditions": [
+        "judaism"
+      ],
+      "features": [
+        "sacred-texts",
+        "prayer"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "sefaria",
+      "languages": [
+        "en",
+        "he"
+      ],
+      "platforms": [
+        "Web",
+        "API"
+      ],
+      "additional_source_keys": [
+        "sefaria-api"
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://developers.sefaria.org/reference/getting-started",
+          "source_key": "sefaria-api",
+          "auth_notes": "接口与权限细节尚未实测。",
+          "licensing_notes": "具体文本版本许可需逐项确认；开放平台不意味着所有文本都可训练。"
+        }
+      ]
+    },
+    {
+      "url": "https://plumvillage.app/",
+      "name": "Plum Village App",
+      "kind": "consumer_app",
+      "summary": "梅村传统的正念与放松练习应用。",
+      "traditions": [
+        "zen"
+      ],
+      "features": [
+        "meditation"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "plum",
+      "languages": [
+        "en"
+      ],
+      "platforms": [
+        "Mobile"
+      ],
+      "pricing_notes": "官网称应用免费。",
+      "wellbeing_notes": "可研究日常情绪支持体验，未评估临床效果。"
+    },
+    {
+      "url": "https://www.ifa256.com/",
+      "name": "Ifá App / Ifa256",
+      "kind": "consumer_app",
+      "summary": "Ifá 传统学习与音频资料应用。",
+      "traditions": [
+        "yoruba-ifa"
+      ],
+      "features": [
+        "ifa-learning",
+        "prayer"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "ifa256",
+      "languages": [
+        "en",
+        "yo"
+      ],
+      "platforms": [
+        "Mobile"
+      ],
+      "wellbeing_notes": "真实性为厂商自述，后续需社群审核。"
+    },
+    {
+      "url": "https://eloraculodeifa.com/en/",
+      "name": "The Ifá Oracle",
+      "kind": "consumer_app",
+      "summary": "Ifá 学习与咨询记录工具。",
+      "traditions": [
+        "yoruba-ifa"
+      ],
+      "features": [
+        "ifa-learning",
+        "prayer",
+        "journal"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "ifaoracle",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "pricing_notes": "页面有试用与订阅说明；实际付款价格待核实。",
+      "wellbeing_notes": "含传统健康与草药栏目，目录不认可其治疗功效。"
+    },
+    {
+      "url": "https://www.shinmeisha.or.jp/omikuji/",
+      "name": "所澤神明社 Web 御神签",
+      "kind": "web_tool",
+      "summary": "日本神社官网的在线御神签。",
+      "traditions": [
+        "shinto"
+      ],
+      "features": [
+        "omikuji",
+        "prayer"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "shrine",
+      "languages": [
+        "ja"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "url": "https://www.faladdin.com/",
+      "name": "Faladdin",
+      "kind": "consumer_app",
+      "summary": "咖啡占卜、塔罗与星座内容应用。",
+      "traditions": [
+        "turkish-coffee",
+        "tarot",
+        "western-astrology"
+      ],
+      "features": [
+        "coffee-reading",
+        "tarot",
+        "daily-guidance"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "faladdin",
+      "languages": [
+        "en",
+        "tr",
+        "ar",
+        "es"
+      ],
+      "platforms": [
+        "Mobile"
+      ],
+      "personal_data_notes": "会接收咖啡杯照片与用户提交的个人信息；保存策略待核实。",
+      "pricing_notes": "官方有免费积分、广告及付费会员说明。"
+    },
+    {
+      "url": "https://www.astro.com/",
+      "name": "Astrodienst / astro.com",
+      "kind": "web_tool",
+      "summary": "西方占星图表和报告网站。",
+      "traditions": [
+        "western-astrology"
+      ],
+      "features": [
+        "birth-chart",
+        "compatibility",
+        "daily-guidance"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "astro",
+      "languages": [
+        "en",
+        "de",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "ru",
+        "zh",
+        "ja"
+      ],
+      "platforms": [
+        "Web"
+      ]
+    },
+    {
+      "url": "https://aiching.app/",
+      "name": "AI Ching / Life's GPS",
+      "kind": "consumer_app",
+      "summary": "易经阅读与卦象学习产品。",
+      "traditions": [
+        "yi"
+      ],
+      "features": [
+        "iching",
+        "cultural-learning"
+      ],
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "aiching",
+      "languages": [
+        "en"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "wellbeing_notes": "AI 技术细节待进一步核实，不从产品名直接推断。"
+    },
+    {
+      "url": "https://www.costarastrology.com/",
+      "name": "Co–Star",
+      "kind": "consumer_app",
+      "summary": "个性化社交占星产品，待复核页面。",
+      "traditions": [
+        "western-astrology"
+      ],
+      "features": [
+        "daily-guidance"
+      ],
+      "ai_status": "vendor_claimed",
+      "verification_status": "candidate",
+      "source_key": "costar",
+      "languages": [
+        "en"
+      ]
+    },
+    {
+      "url": "https://vedastro.org/",
+      "name": "VedAstro",
+      "kind": "web_tool",
+      "summary": "吠陀占星工具候选。",
+      "traditions": [
+        "hindu"
+      ],
+      "features": [],
+      "ai_status": "vendor_claimed",
+      "verification_status": "candidate",
+      "source_key": "vedastro"
+    },
+    {
+      "url": "https://www.openifa.com/consult",
+      "name": "OpenIfá",
+      "kind": "web_tool",
+      "summary": "Ifá 数字门户候选。",
+      "traditions": [
+        "yoruba-ifa"
+      ],
+      "features": [],
+      "ai_status": "unknown",
+      "verification_status": "candidate",
+      "source_key": "openifa"
+    }
+  ],
+  "entities": [
+    {
+      "slug": "ranginui",
+      "name_zh": "朗吉努伊",
+      "native_name": "Ranginui",
+      "entity_type": "deity",
+      "summary": "创世叙事中的天空父亲。",
+      "traditions": [
+        "maori"
+      ],
+      "source_key": "maori",
+      "context_notes": "保留 iwi／部族叙事差异；本记录不是全部毛利传统的统一版本。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "papatuanuku",
+      "name_zh": "帕帕图阿努库",
+      "native_name": "Papatūānuku",
+      "entity_type": "deity",
+      "summary": "创世叙事中的大地母亲。",
+      "traditions": [
+        "maori"
+      ],
+      "source_key": "maori",
+      "context_notes": "保留 iwi／部族叙事差异；本记录不是全部毛利传统的统一版本。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "tane",
+      "name_zh": "塔内",
+      "native_name": "Tāne",
+      "entity_type": "deity",
+      "summary": "与森林领域相关的 atua。",
+      "traditions": [
+        "maori"
+      ],
+      "source_key": "maori",
+      "context_notes": "保留 iwi／部族叙事差异；本记录不是全部毛利传统的统一版本。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "tangaroa",
+      "name_zh": "唐加罗阿",
+      "native_name": "Tangaroa",
+      "entity_type": "deity",
+      "summary": "与海洋领域相关的 atua。",
+      "traditions": [
+        "maori"
+      ],
+      "source_key": "maori",
+      "context_notes": "保留 iwi／部族叙事差异；本记录不是全部毛利传统的统一版本。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "ruaumoko",
+      "name_zh": "鲁奥莫科",
+      "native_name": "Rūaumoko",
+      "entity_type": "deity",
+      "summary": "与地震领域相关的 atua。",
+      "traditions": [
+        "maori"
+      ],
+      "source_key": "maori",
+      "context_notes": "保留 iwi／部族叙事差异；本记录不是全部毛利传统的统一版本。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "tawhirimatea",
+      "name_zh": "塔维里马泰阿",
+      "native_name": "Tāwhirimātea",
+      "entity_type": "deity",
+      "summary": "与风和天气相关的 atua。",
+      "traditions": [
+        "maori"
+      ],
+      "source_key": "maori",
+      "context_notes": "保留 iwi／部族叙事差异；本记录不是全部毛利传统的统一版本。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "amaterasu",
+      "name_zh": "天照大御神",
+      "native_name": "天照大御神",
+      "entity_type": "kami",
+      "summary": "神社供奉的太阳相关神。",
+      "traditions": [
+        "shinto"
+      ],
+      "source_key": "shrine-gods",
+      "context_notes": "按该神社公开说明记录，称谓为 kami；所述庇佑属于信仰语境。",
+      "verification_status": "source_checked",
+      "site_urls": [
+        "https://www.shinmeisha.or.jp/omikuji/"
+      ]
+    },
+    {
+      "slug": "ukanomitama",
+      "name_zh": "仓稻魂大神",
+      "native_name": "倉稲魂大神",
+      "entity_type": "kami",
+      "summary": "神社说明中与稻谷及谷物相关。",
+      "traditions": [
+        "shinto"
+      ],
+      "source_key": "shrine-gods",
+      "context_notes": "按该神社公开说明记录，称谓为 kami；所述庇佑属于信仰语境。",
+      "verification_status": "source_checked",
+      "site_urls": [
+        "https://www.shinmeisha.or.jp/omikuji/"
+      ]
+    },
+    {
+      "slug": "omononushi",
+      "name_zh": "大物主大神",
+      "native_name": "大物主大神",
+      "entity_type": "kami",
+      "summary": "神社说明中与结缘及家庭相关。",
+      "traditions": [
+        "shinto"
+      ],
+      "source_key": "shrine-gods",
+      "context_notes": "按该神社公开说明记录，称谓为 kami；所述庇佑属于信仰语境。",
+      "verification_status": "source_checked",
+      "site_urls": [
+        "https://www.shinmeisha.or.jp/omikuji/"
+      ]
+    },
+    {
+      "slug": "tsukuyomi",
+      "name_zh": "月读命",
+      "native_name": "月読命",
+      "entity_type": "kami",
+      "summary": "该叙事中受命掌管夜之世界。",
+      "traditions": [
+        "shinto"
+      ],
+      "source_key": "shrine-gods",
+      "context_notes": "按该神社公开说明记录，称谓为 kami；所述庇佑属于信仰语境。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "susanoo",
+      "name_zh": "须佐之男命",
+      "native_name": "須佐之男命",
+      "entity_type": "kami",
+      "summary": "该叙事中受命掌管海原。",
+      "traditions": [
+        "shinto"
+      ],
+      "source_key": "shrine-gods",
+      "context_notes": "按该神社公开说明记录，称谓为 kami；所述庇佑属于信仰语境。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "izanagi",
+      "name_zh": "伊邪那岐命",
+      "native_name": "伊邪那岐命",
+      "entity_type": "kami",
+      "summary": "神社禊祓叙事中出现的 kami。",
+      "traditions": [
+        "shinto"
+      ],
+      "source_key": "shrine-gods",
+      "context_notes": "按该神社公开说明记录，称谓为 kami；所述庇佑属于信仰语境。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "ganesha",
+      "name_zh": "象头神",
+      "native_name": "Gaṇeśa",
+      "entity_type": "deity",
+      "summary": "在印度教语境中与新开始及消除障碍相关。",
+      "traditions": [
+        "hindu"
+      ],
+      "source_key": "ganesha",
+      "context_notes": "不同地域与宗派形象仍需细分。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "shiva",
+      "name_zh": "湿婆",
+      "native_name": "Śiva",
+      "entity_type": "deity",
+      "summary": "舞王像体现创生、维系与毁灭的循环宇宙象征。",
+      "traditions": [
+        "hindu"
+      ],
+      "source_key": "shiva",
+      "context_notes": "记录具体馆藏解释，不作为印度教全部宗派的统一教义。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "odin",
+      "name_zh": "奥丁",
+      "native_name": "Óðinn",
+      "entity_type": "deity",
+      "summary": "博物馆叙述中与女武神及战死者选择相关。",
+      "traditions": [
+        "norse"
+      ],
+      "source_key": "norse",
+      "context_notes": "历史来源时代与作者视角各异；不等同现代符文应用的全部信仰。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "thor",
+      "name_zh": "托尔",
+      "native_name": "Þórr",
+      "entity_type": "deity",
+      "summary": "博物馆叙述中的雷神，以锤保护人类世界。",
+      "traditions": [
+        "norse"
+      ],
+      "source_key": "norse",
+      "context_notes": "历史来源时代与作者视角各异；不等同现代符文应用的全部信仰。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "tyr",
+      "name_zh": "提尔",
+      "native_name": "Týr",
+      "entity_type": "deity",
+      "summary": "博物馆叙述中的神，其手与芬里尔狼有关。",
+      "traditions": [
+        "norse"
+      ],
+      "source_key": "norse",
+      "context_notes": "历史来源时代与作者视角各异；不等同现代符文应用的全部信仰。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "freyja",
+      "name_zh": "弗蕾亚",
+      "native_name": "Freyja",
+      "entity_type": "deity",
+      "summary": "博物馆叙述中与爱情相关的女神。",
+      "traditions": [
+        "norse"
+      ],
+      "source_key": "norse",
+      "context_notes": "历史来源时代与作者视角各异；不等同现代符文应用的全部信仰。",
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "baldr",
+      "name_zh": "巴德尔",
+      "native_name": "Baldr",
+      "entity_type": "deity",
+      "summary": "博物馆叙述中被箭杀害的神。",
+      "traditions": [
+        "norse"
+      ],
+      "source_key": "norse",
+      "context_notes": "历史来源时代与作者视角各异；不等同现代符文应用的全部信仰。",
+      "verification_status": "source_checked"
+    }
+  ],
+  "searches": [
+    {
+      "query": "AI astrology tarot app official website Co Star Labyrinthos",
+      "tradition": "tarot",
+      "language": "en",
+      "outcome": "found"
+    },
+    {
+      "query": "AI vedic astrology app official website",
+      "tradition": "hindu",
+      "language": "en",
+      "outcome": "found"
+    },
+    {
+      "query": "AI I Ching bazi website app",
+      "tradition": "yi",
+      "language": "en",
+      "outcome": "found"
+    },
+    {
+      "query": "Vedic astrology API official documentation Prokerala astrologyapi vedastro",
+      "tradition": "hindu",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "found"
+    },
+    {
+      "query": "Shinto omikuji online shrine official website",
+      "tradition": "shinto",
+      "language": "en",
+      "outcome": "found"
+    },
+    {
+      "query": "Yoruba orisha Ifa app official website",
+      "tradition": "yoruba-ifa",
+      "language": "en",
+      "outcome": "found"
+    },
+    {
+      "query": "Ifa app divination official website app Yoruba",
+      "tradition": "yoruba-ifa",
+      "language": "en",
+      "outcome": "found"
+    },
+    {
+      "query": "Faladdin official AI fortune coffee tarot",
+      "tradition": "turkish-coffee",
+      "language": "en",
+      "outcome": "found"
+    },
+    {
+      "query": "Saju AI official website app",
+      "tradition": "saju",
+      "language": "en",
+      "outcome": "no_verified_result",
+      "notes": "发现社区线索，未核实产品。"
+    },
+    {
+      "query": "aplicativo tarot inteligência artificial site oficial",
+      "tradition": "tarot",
+      "language": "pt",
+      "outcome": "no_verified_result",
+      "notes": "发现应用商店线索，尚未打开核实。"
+    },
+    {
+      "query": "site.metmuseum.org Ganesha Shiva Vishnu Hindu deities",
+      "tradition": "hindu",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found"
+    },
+    {
+      "query": "site.britishmuseum.org ancient Egypt gods Isis Osiris Ra",
+      "tradition": "egypt",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "官方页面被拒绝访问，未把索引摘要当已核实知识。"
+    },
+    {
+      "query": "site.natmus.dk Odin Thor Norse gods",
+      "tradition": "norse",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found"
+    }
+  ],
+  "insights": [
+    {
+      "title": "以当下需求组织入口",
+      "hypothesis": "可先围绕自我理解、关系反思、日常仪式和情绪安顿组织功能，再让用户选择文化传统。",
+      "validation_needed": "访谈用户：进入网站时是先选传统，还是先表达问题？比较两种导航方式。",
+      "evidence_urls": [
+        "https://labyrinthos.co/",
+        "https://plumvillage.app/",
+        "https://hallow.com/"
+      ]
+    },
+    {
+      "title": "计算能力与解释内容分别接入",
+      "hypothesis": "排盘和历法可评估已有 API；解释、对话与本地化保留独立层，便于核对计算结果、来源及成本。",
+      "validation_needed": "取得供应商许可后实测准确性、接口稳定性、中文支持、费用与数据处理条件。",
+      "evidence_urls": [
+        "https://apiorigin.prokerala.com/docs",
+        "https://developers.sefaria.org/reference/getting-started"
+      ]
+    },
+    {
+      "title": "把一次阅读变成可复盘的日常习惯",
+      "hypothesis": "问题记录、每日练习和后续反思可形成持续使用场景，价值重点是帮助用户整理感受与行动。",
+      "validation_needed": "验证用户是否愿意保存记录、需要何种删除控制，以及持续使用后的主观帮助。",
+      "evidence_urls": [
+        "https://ichingai.info/en/",
+        "https://eloraculodeifa.com/en/",
+        "https://yaowise.com/en/"
+      ]
+    },
+    {
+      "title": "文化可信度需要本地语境",
+      "hypothesis": "多语言入口、原生神名、来源链接与社群审核，有助于形成可解释的全球文化目录。",
+      "validation_needed": "请具体传统的社群成员审核术语、展示方式与公开边界；不以产品宣传替代审核。",
+      "evidence_urls": [
+        "https://www.ifa256.com/",
+        "https://teara.govt.nz/en/maori-creation-traditions/page-1",
+        "https://www.shinmeisha.or.jp/shinmeisha/goriyaku.html"
+      ]
+    }
+  ]
+}

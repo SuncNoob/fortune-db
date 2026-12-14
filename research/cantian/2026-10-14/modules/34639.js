@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";var n=r(67294);t.Z=e=>{let[t,r]=(0,n.useState)(e);return(0,n.useEffect)(()=>{let e=()=>{r(window.innerWidth<768)};return e(),window.addEventListener("resize",e),()=>window.removeEventListener("resize",e)},[768]),t}})

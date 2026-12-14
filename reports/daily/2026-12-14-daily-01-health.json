@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "integrity": [
+    "ok"
+  ],
+  "foreign_key_errors": [],
+  "sites_without_product": 0,
+  "running_runs": [],
+  "products_by_availability": [
+    {
+      "availability": "concept",
+      "count": 1
+    },
+    {
+      "availability": "unverified",
+      "count": 11
+    },
+    {
+      "availability": "vendor_listed",
+      "count": 107
+    }
+  ],
+  "integrations_by_readiness": [
+    {
+      "readiness": "needs_credentials",
+      "count": 1
+    },
+    {
+      "readiness": "needs_documentation",
+      "count": 4
+    },
+    {
+      "readiness": "needs_permission",
+      "count": 11
+    },
+    {
+      "readiness": "ready_for_trial",
+      "count": 1
+    },
+    {
+      "readiness": "restricted",
+      "count": 3
+    }
+  ],
+  "sites_with_field_evidence": 120,
+  "generated_at": "2026-12-14T06:22:29+00:00"
+}

@@ -1,0 +1,285 @@
+{
+  "capture_path": "C:/Users/ac_marko_test/fortune-db/research/cantian/2026-10-14/skill-capture.json",
+  "capture_sha256": "ca70e67097777d704ae1e9b9a44e67a06c26ed867c83aa6b43867e8d0f3a3651",
+  "capture_kind": "browser-scenario",
+  "source_evidence_id": "ev_2cf9b3f1c1f8625346aef951e71368e1441c479c39d8a17d33d74c7af6b726fa",
+  "capture_completeness": {
+    "status": "incomplete",
+    "equality_eligible": false,
+    "missing_sections": [
+      "accessibility",
+      "action",
+      "dom",
+      "events",
+      "url"
+    ],
+    "truncated_sections": []
+  },
+  "output_directory": "C:\\Users\\ac_marko_test\\fortune-db\\research\\cantian\\2026-10-14\\scripts",
+  "analysis_input": {
+    "input_path": "C:\\Users\\ac_marko_test\\fortune-db\\research\\cantian\\2026-10-14\\scripts\\files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-6",
+        "request_sequence": 12,
+        "response_sequence": 58,
+        "status": 200
+      },
+      "url": "https://app.cantian.ai/_next/static/chunks/webpack-35d787ab610c488a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/webpack-35d787ab610c488a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0117e88e3d45ddbdb68a5f600b1b8eb50f801b3c3dc762be4433fc742617ea2b",
+        "bytes": 7331,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-7",
+        "request_sequence": 14,
+        "response_sequence": 45,
+        "status": 200
+      },
+      "url": "https://app.cantian.ai/_next/static/chunks/framework-945b357d4a851f4b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/framework-945b357d4a851f4b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b051674b20e716839ceb594ff84b53cd3c9ffb3180efc7a30f23203c5303c364",
+        "bytes": 140001,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-8",
+        "request_sequence": 16,
+        "response_sequence": 54,
+        "status": 200
+      },
+      "url": "https://app.cantian.ai/_next/static/chunks/main-dc26868a96c87fe6.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/main-dc26868a96c87fe6.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c76a9fd06b1586fe412829041027fd1fd7dffa345050a173bc69d4b4f874235d",
+        "bytes": 113698,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-9",
+        "request_sequence": 18,
+        "response_sequence": 69,
+        "status": 200
+      },
+      "url": "https://app.cantian.ai/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/chunks/pages/_app-13fa586df2da2255.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4dcc135e08f019a6474eb441d4f3e80224f2630e6e93f74b462f681de3809deb",
+        "bytes": 571718,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-10",
+        "request_sequence": 20,
+        "response_sequence": 36,
+        "status": 200
+      },
+      "url": "https://app.cantian.ai/_next/static/chunks/pages/skill/%5Bid%5D-1ea3539edbf7b045.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-5-bb319c7407a10e076951950bf538a0d90e8388f866ff3fdadd43d062c5b1447a.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "9fb1cdbf6518bd37957e8c39c1af12b791e80edd74a65e901bcbc0b2e73aec04",
+        "bytes": 18072,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-11",
+        "request_sequence": 22,
+        "response_sequence": 51,
+        "status": 200
+      },
+      "url": "https://app.cantian.ai/_next/static/AjA7fMPxombJjq9e2A_3I/_buildManifest.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/AjA7fMPxombJjq9e2A_3I/_buildManifest.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9d00a8baf7eb36c2bde68629c434f81297601d38e4ae371bfb1bb0962323eb3d",
+        "bytes": 6350,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-12",
+        "request_sequence": 24,
+        "response_sequence": 67,
+        "status": 200
+      },
+      "url": "https://app.cantian.ai/_next/static/AjA7fMPxombJjq9e2A_3I/_ssgManifest.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/_next/static/AjA7fMPxombJjq9e2A_3I/_ssgManifest.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e",
+        "bytes": 77,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-13",
+        "request_sequence": 26,
+        "response_sequence": 117,
+        "status": 200
+      },
+      "url": "https://stat-umami.cantian.ai/script.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/6bb992ba60fa1ab1f4ecff90d4cf2693ed088336bf4387cf8374397ded77506a/script.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "654f12c7548be726eba5b71d5ef8bffc2a41a39a0053e2a49a847869ccd7ac3f",
+        "bytes": 4773,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-16",
+        "request_sequence": 33,
+        "response_sequence": 48,
+        "status": 200
+      },
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-9-88e8f7ac50199ed96423855ac723381fdba1d59a7671bf20833e1dc9c0498c09.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "3e5bc7ca508f5d5aa7255341243840c8d2b70c8aea323800b51610df3f5a8a2c",
+        "bytes": 31679,
+        "media_type": "text/javascript;charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-17",
+        "request_sequence": 75,
+        "response_sequence": 158,
+        "status": 200
+      },
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-FTC7Y4ZZKC",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-10-09e1bc30947588343a1dfb98dfc4ee096acb308467b6d3988aa0712fbbdc18ab.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "0e84268b6166854f9a155da1e4bc8564787864c34679436d01b71ab9c1be2d8f",
+        "bytes": 593282,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-26",
+        "request_sequence": 119,
+        "response_sequence": 122,
+        "status": 302
+      },
+      "url": "https://app.cantian.ai/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "body-read-failed",
+        "message": "response.body: Response body is unavailable for redirect responses"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-27",
+        "request_sequence": 124,
+        "response_sequence": 127,
+        "status": 200
+      },
+      "url": "https://app.cantian.ai/cdn-cgi/challenge-platform/h/g/scripts/jsd/4df4a60fa397/main.js?",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/8e643b70116853fa2b58942287e04555bc95ea76d53d2e9847afe2c9e28f9b35/cdn-cgi/challenge-platform/h/g/scripts/jsd/4df4a60fa397/main.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "72aad979b4598606bbe6fde1d7e5614db124a4d350517a090a33ae812a1e1d45",
+        "bytes": 22924,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "browser-decoded-response-bytes"
+      }
+    }
+  ],
+  "limitations": [
+    "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+    "Network content is retained only when selected; response bytes are browser-decoded, not compressed wire bytes.",
+    "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+    "Network content reads settle within 5 seconds each and never wait for unfinished responses or refetch them.",
+    "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+    "Storage values are hashed only after declared-secret redaction.",
+    "Some selected network content was unavailable; per-transaction content states retain the reason.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Captured response bytes are browser-decoded bytes; Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}

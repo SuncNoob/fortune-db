@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.d(t,{B:function(){return n}});let n=(0,r(31993).U)(e=>({masterProfile:null,setMasterProfile:t=>e({masterProfile:t}),clearMasterProfile:()=>e({masterProfile:null})}))})

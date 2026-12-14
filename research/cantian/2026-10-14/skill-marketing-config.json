@@ -1,0 +1,654 @@
+{
+  "list": [
+    {
+      "cantianSkillId": "wongtaisinStick",
+      "agentId": "wongtaisin",
+      "title": "黄大仙灵签",
+      "subtitle": "来自黄大仙的专业灵签",
+      "description": "使用黄大仙经典签文求一支签，查看签诗、吉凶、签意与下一步提醒。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1778985154904_iqdcuz.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1780281876793_3qnflj.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会看到哪些内容",
+          "items": [
+            {
+              "title": "签诗与吉凶结果",
+              "description": "围绕你想问的事情，给出对应签文与吉凶层次。你会先看到这支签整体偏向什么，以及这件事当前更值得怎么理解。",
+              "tags": [
+                "签诗结果",
+                "吉凶判断",
+                "问题方向"
+              ]
+            },
+            {
+              "title": "签意与提醒解读",
+              "description": "不只看到一首签诗，也会进一步解释这支签在你这件事上到底在提醒什么、哪里该稳、哪里该等、哪里可以推进。",
+              "tags": [
+                "签意说明",
+                "方向提醒",
+                "行动建议"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我心里有一件事，想求一支签看看现在该怎么走。"
+          },
+          {
+            "role": "agent",
+            "content": "可以。先把你想问的事情放在心里，我会为你抽取黄大仙灵签，并结合签诗、吉凶与签意，给你一个更清晰的提醒和下一步方向。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "stick",
+      "agentId": "cantian",
+      "title": "参天灵签",
+      "subtitle": "参天给您的小提醒",
+      "description": "用参天AI自己的签文抽一支签，以 AI 的方式给你玄学提醒、方向与下一步理解。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1778985381776_vkcfe9.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1780282078357_qoypu9.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会看到哪些内容",
+          "items": [
+            {
+              "title": "签语与方向结果",
+              "description": "围绕你想问的事情，给出对应灵签与整体方向判断。你会先看到这支签整体偏向什么，以及这件事当前更值得怎么理解。",
+              "tags": [
+                "签语结果",
+                "方向判断",
+                "问题主线"
+              ]
+            },
+            {
+              "title": "签意与提醒解读",
+              "description": "不只看到一句签语，也会进一步解释这支签到底在提醒什么、哪里该稳、哪里该等、哪里可以更主动一点。",
+              "tags": [
+                "签意说明",
+                "提醒解读",
+                "行动建议"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我现在有点拿不定主意，想抽一支参天灵签看看方向。"
+          },
+          {
+            "role": "agent",
+            "content": "可以。先把你最想问的那件事放在心里，我会用参天 AI 的签文为你抽一支灵签，并把签语、方向和下一步提醒一起解读给你。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "moneyWallpaper2026",
+      "agentId": "money",
+      "title": "2026开运壁纸",
+      "subtitle": "丙午马年，壁纸助你一臂之力",
+      "description": "结合你的八字，并特别参考 2026 丙午流年的氛围与五行趋势，生成一张适合当手机壁纸的开运图。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1778985511312_81re7h.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1780282328435_st65i7.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会看到什么",
+          "items": [
+            {
+              "title": "专属开运壁纸",
+              "description": "生成一张适合直接设为手机锁屏或桌面的成品图。它不只是背景，而是一张结合你八字气质与 2026 丙午流年感觉的个人化好运壁纸。",
+              "tags": [
+                "壁纸成品",
+                "个人气场",
+                "年度好运感"
+              ]
+            },
+            {
+              "title": "壁纸寓意解读",
+              "description": "不只给出一张图，也会解释这张壁纸为什么会出现这样的色彩、场景和元素。你会看到哪些五行元素是在补你的喜用，哪些画面象意更贴近你在 2026 年需要的状态与好运方向。",
+              "tags": [
+                "五行补益",
+                "画面象意",
+                "流年解读"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我想要一张适合 2026 年的好运壁纸，可以根据我的八字来做吗？"
+          },
+          {
+            "role": "agent",
+            "content": "可以。我会结合你的八字气质和 2026 丙午流年的五行氛围，为你生成一张适合手机使用的好运壁纸，并说明其中的色彩、元素和开运寓意。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "baziAvatar",
+      "agentId": "money",
+      "title": "风水头像",
+      "subtitle": "五行专属好运头像",
+      "description": "基于八字分析与风水象意，生成更贴你气场、五行与对外状态的专属头像。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1778985598199_wom343.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1780282427906_nncgro.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会看到哪些内容",
+          "items": [
+            {
+              "title": "专属风水头像",
+              "description": "生成一张适合直接用在微信、社媒或个人资料里的头像。它不只是头像成图，而是一张结合你八字气质、五行倾向与风水象意的个人化头像。",
+              "tags": [
+                "头像成图",
+                "个人气场",
+                "社交展示"
+              ]
+            },
+            {
+              "title": "头像风水解读",
+              "description": "不只给出一张图，也会解释这张头像为什么会出现这样的色彩、神态、背景意境和元素。你会看到哪些视觉语言是在补你的五行，哪些更偏向靠山、贵人、财库、桃花、健康、守护、家庭、子孙、权力或事业等风水寓意。",
+              "tags": [
+                "五行补益",
+                "风景意境",
+                "风水解读"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我想生成一张更适合自己气场的风水头像。"
+          },
+          {
+            "role": "agent",
+            "content": "可以。我会结合你的八字气质、五行喜忌与风水象意，生成一张更贴合你对外状态的专属头像，并说明其中的颜色、元素和气场寓意。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "kline",
+      "agentId": "money",
+      "title": "人生K线图",
+      "subtitle": "K线看人生起伏",
+      "description": "基于八字分析，把人生不同阶段的起伏、转机与节奏，转成一张更直观的人生趋势图。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1778985686750_ba4l9e.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1780282535183_ywk6x1.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会看到哪些内容",
+          "items": [
+            {
+              "title": "人生走势曲线",
+              "description": "把八字里的高低起伏，转成更容易一眼看懂的趋势图。你会看到不同阶段的大致节奏，哪里更顺，哪里更容易迎来变化。",
+              "tags": [
+                "高低起伏",
+                "阶段节奏",
+                "趋势变化"
+              ]
+            },
+            {
+              "title": "阶段重点解读",
+              "description": "不只看曲线高低，也会解读每个阶段更值得关注的主题。比如事业上升、关系变化、财富机会，或需要更稳一点的时期。",
+              "tags": [
+                "事业节奏",
+                "关系变化",
+                "财富机会"
+              ]
+            },
+            {
+              "title": "关键转折提醒",
+              "description": "有些年份平稳推进，有些年份明显转向。这里会帮你看到哪些阶段更像转机，哪些阶段更适合蓄力和调整。",
+              "tags": [
+                "转机年份",
+                "蓄力阶段",
+                "关键提醒"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我想看看自己人生不同阶段的起伏和转折。"
+          },
+          {
+            "role": "agent",
+            "content": "可以。我会根据你的八字信息生成一张人生K线图，把不同阶段的走势、节奏和关键转机整理出来，让你更直观地看到哪里适合推进，哪里更适合蓄力调整。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "pastlife",
+      "agentId": "ameng",
+      "title": "你的「前世」故事",
+      "subtitle": "来看看这个八字的「前世」",
+      "description": "基于八字分析，推演更贴近命盘气质的「前世」人物、故事与今生呼应。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1778985780566_rlrqy8.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1780282652750_u39p8j.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会看到哪些内容",
+          "items": [
+            {
+              "title": "「前世」人物画像",
+              "description": "基于八字分析，推演更贴近命盘气质的「前世」人物设定与人物轮廓。你看到的不只是一个称谓，而是一种如果把这组八字放进某个时代，会更像什么样的人。",
+              "tags": [
+                "身份线索",
+                "时代气质",
+                "人物轮廓"
+              ]
+            },
+            {
+              "title": "「前世」人生故事",
+              "description": "从命盘里的性格底色、人生主题与缘分结构出发，生成一段更贴近这组八字的「前世」故事想象。你会看到这样的人物，在那样的时代里，可能如何生活、如何遇人、如何走到命运转折。",
+              "tags": [
+                "人生轨迹",
+                "关键遭遇",
+                "故事转折"
+              ]
+            },
+            {
+              "title": "前缘与今生解读",
+              "description": "不只讲一段故事，也会解读这组八字在这类人物故事里，为什么容易留下某种情感印记、关系牵引与今生呼应。",
+              "tags": [
+                "前世因缘",
+                "情感印记",
+                "今生呼应"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我想看看，我的八字会像怎样的前世人物？"
+          },
+          {
+            "role": "agent",
+            "content": "可以。我会先从你的命盘气质里提取人物轮廓，再把性格底色、关键缘分和今生呼应串成一段更完整的「前世」故事。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "soulmate",
+      "agentId": "ameng",
+      "title": "画出我的灵魂伴侣",
+      "subtitle": "基于八字，洞见你的另一半",
+      "description": "基于八字分析，生成灵魂伴侣画像，看见对方的气质、性格与相处感觉。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1778985871442_k5vskw.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1780282792543_l2i3jd.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会得到什么",
+          "items": [
+            {
+              "title": "灵魂伴侣画像",
+              "description": "基于八字分析，生成更贴近感情倾向的专属画像，呈现更容易让人心动的外在轮廓、神态气场与关系感觉。",
+              "tags": [
+                "外在轮廓",
+                "神态气场",
+                "关系感觉"
+              ]
+            },
+            {
+              "title": "个性气质解读",
+              "description": "不只看外在感觉，也会解读对方的气质、性格类型与相处方式，帮助更直观地理解另一半特征。",
+              "tags": [
+                "温柔",
+                "理性",
+                "慢热",
+                "有主见",
+                "稳定"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我想看看适合我的灵魂伴侣会是什么样子。"
+          },
+          {
+            "role": "agent",
+            "content": "可以。我会根据你的八字感情倾向，生成一张更贴近你关系气场的灵魂伴侣画像，并解读对方的外在轮廓、性格气质和相处感觉。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "liuyao",
+      "agentId": "cantian",
+      "title": "六爻占卜",
+      "subtitle": "遇事难决，先问一卦",
+      "description": "用专业六爻起卦，查看卦象、动爻、六亲、世应与事情走势。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1780975445293_qip871.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1780975450970_jw1b52.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会看到哪些内容",
+          "items": [
+            {
+              "title": "卦象与动爻判断",
+              "description": "围绕你提出的具体问题，给出对应卦象与动爻变化。你会先看到这件事现在处在什么局面，核心矛盾或关键推动点在哪里。",
+              "tags": [
+                "卦象判断",
+                "动爻变化",
+                "局势核心"
+              ]
+            },
+            {
+              "title": "走势与建议解读",
+              "description": "不只告诉你结果偏向什么，也会进一步说明事情可能怎么发展、哪里更容易转向，以及你下一步更适合怎么应对。",
+              "tags": [
+                "结果走势",
+                "时机判断",
+                "行动建议"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我心里有一件具体的事，想用六爻起卦看看走势。"
+          },
+          {
+            "role": "agent",
+            "content": "可以。先把你想问的事情说清楚，我会为这件事起一卦，并结合卦象、动爻、六亲与世应，帮你判断当前局面、后续走势和下一步更适合怎么应对。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "richAnalysis",
+      "agentId": "money",
+      "title": "财富诊断报告",
+      "subtitle": "你能成为千万富翁吗",
+      "description": "八字里的财，不只看多少。\n看财路从哪里来，何时更容易起势，哪里又该守住。",
+      "images": {
+        "hero": "https://asset.cantian.ai/dev/banner_1782869983301_ba8hxk.webp",
+        "thumbnail": "https://asset.cantian.ai/dev/skill_home_thumbnail_1780277090811_rfvh8u.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "你会看到什么",
+          "items": [
+            {
+              "title": "财富上限与财路",
+              "description": "看八字里的财气、才华和行动节奏，判断你更适合靠什么生财。",
+              "tags": [
+                "财富档位",
+                "赚钱方向",
+                "财气方向"
+              ]
+            },
+            {
+              "title": "关键年份与起落",
+              "description": "有些年份适合进，有些年份适合守。会标出更容易起势、转向或谨慎的阶段。",
+              "tags": [
+                "关键年份",
+                "起势阶段",
+                "守财提醒"
+              ]
+            },
+            {
+              "title": "守财能力与风险",
+              "description": "钱来得快慢之外，也要看留不留得住。看家庭、关系和决策节奏里，哪些地方容易漏财。",
+              "tags": [
+                "守财能力",
+                "漏财风险",
+                "关系影响"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我想知道自己的财富上限和关键年份。"
+          },
+          {
+            "role": "agent",
+            "content": "可以。给我你的生辰八字，我会从财路、起势年份和守财风险三处看起，整理成一份财富诊断报告。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "loveMatch",
+      "agentId": "cantian",
+      "title": "缘分合盘",
+      "subtitle": "一阴一阳，方成天地",
+      "description": "以传统八字为根，从五行生克到十神交织，从生肖冲合到运势同频，五重维度看透一段缘分的深浅与长短。",
+      "images": {
+        "hero": "https://asset.cantian.ai/dev/banner_1780018817239_9331ec.webp",
+        "thumbnail": "https://asset.cantian.ai/dev/banner_1780018817239_9331ec.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "五合定缘",
+          "items": [
+            {
+              "title": "天合 · 吸引力",
+              "description": "天干与五行的匹配度，揭示你们初见时那股难以言说的牵引。是金风玉露的相逢，还是萍水无波的照面。",
+              "tags": [
+                "天干相合",
+                "五行契合",
+                "磁场感应"
+              ]
+            },
+            {
+              "title": "地合 · 稳定性",
+              "description": "生肖适配与地支刑冲合会，加上纳音的生克呼应。看你们的根基是否安稳，能否经得起岁月摇晃。",
+              "tags": [
+                "生肖婚配",
+                "地支合冲",
+                "纳音相生"
+              ]
+            },
+            {
+              "title": "人合 · 成就力",
+              "description": "传统旺夫旺妻之道的命理溯源。看你们的结合，是彼此托举青云直上，还是相互消耗步履维艰。",
+              "tags": [
+                "旺夫旺妻",
+                "贵人运",
+                "相互成就"
+              ]
+            },
+            {
+              "title": "心合 · 默契度",
+              "description": "五行特质与十神格局交叠出的性格图谱。一个人的棱角，是否恰好嵌进另一个人的缺口。",
+              "tags": [
+                "性情互补",
+                "十神互动",
+                "阴阳调和"
+              ]
+            },
+            {
+              "title": "运合 · 同频感",
+              "description": "大运流年的节奏是否同步。你想归隐山林时，他是否也倦了江湖。步调一致，方能走得长远。",
+              "tags": [
+                "大运同步",
+                "流年共振",
+                "人生节拍"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "帮我们看看缘分如何"
+          },
+          {
+            "role": "agent",
+            "content": "缘起缘聚，皆在干支之间。请将你与对方的生辰八字交付于我，容我从天合、地合、人合、心合、运合五重门，一一为你们推开。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "annualReport2027",
+      "agentId": "cantian",
+      "title": "2027开运壁纸在线生成｜AI八字五行定制丁未羊年财运事业爱情专属高清好运手机壁纸",
+      "subtitle": "AI结合八字喜用与丁未流年，生成专属手机好运壁纸",
+      "description": "结合个人八字格局、喜用五行与 2027 丁未羊年的流年气场，AI 生成可直接用于手机锁屏或桌面的专属开运壁纸。你将获得完整高清成品，并了解画面中的色彩、场景与象征元素如何呼应自身能量，辅助强化财运、事业、感情、人缘与内在稳定，为新一年建立更清晰、积极的好运意象，并附上日常使用与更换建议。",
+      "images": {
+        "hero": "https://asset.cantian.ai/main/skill_home_hero_1790397674166_0cpvf7.webp",
+        "thumbnail": "https://asset.cantian.ai/main/skill_home_thumbnail_1790397679883_k1811k.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "2027开运壁纸包含什么",
+          "items": [
+            {
+              "title": "专属2027开运手机壁纸",
+              "description": "根据你的八字气质、喜用五行与 2027 丁未流年特点，生成一张可直接设为手机锁屏或桌面的高清成品。它不只是好看的背景图，更是一张围绕个人能量与年度愿望设计的专属开运壁纸。",
+              "tags": [
+                "2027开运",
+                "八字定制",
+                "丁未羊年"
+              ]
+            },
+            {
+              "title": "五行配色与壁纸寓意解读",
+              "description": "详细解读壁纸中的主色、场景、光影与象征元素，说明它们对应哪些五行补益，以及更适合承接财运、事业、感情、人缘还是内在稳定。你也会获得贴合 2027 年度主题的使用建议，让壁纸的寓意清楚、可感知。",
+              "tags": [
+                "五行补益",
+                "画面象意",
+                "2027流年"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我想做一张适合 2027 丁未羊年的开运壁纸，可以根据我的八字和五行来生成吗？"
+          },
+          {
+            "role": "agent",
+            "content": "可以。我会结合你的八字格局、喜用五行与 2027 丁未流年的气场，为你生成一张适合手机锁屏或桌面的专属开运壁纸，并解读其中的色彩、场景、象征元素与好运方向。"
+          }
+        ]
+      }
+    },
+    {
+      "cantianSkillId": "moneyWallpaper2027",
+      "agentId": "cantian",
+      "title": "2027年度运势报告在线测算｜AI八字流年详解事业财运感情健康与关键月份行动建议",
+      "subtitle": "AI结合八字、大运与丁未流年，读懂你的全年机会与节奏",
+      "description": "结合个人八字命盘、大运走势与 2027 丁未羊年流年变化，AI 分析全年事业、财运、感情、人际关系与身心节奏。报告将梳理机会增强期、需要谨慎的阶段、重要月份与可能出现的转折主题，并给出贴近现实的行动建议，帮助你提前规划目标、调整节奏，在变化中把握更适合自己的年度方向，并提升全年决策的从容感。",
+      "images": {
+        "hero": "https://asset.cantian.ai/dev/skill_home_hero_1789953262277_xjuaku.webp",
+        "thumbnail": "https://asset.cantian.ai/dev/skill_home_thumbnail_1789953270430_hvo6z4.webp"
+      },
+      "sections": [
+        {
+          "sectionTitle": "2027年度运势报告包含什么",
+          "items": [
+            {
+              "title": "年度主题与关键转折",
+              "description": "把你的八字命盘、当前大运与 2027 丁未流年放在一起分析，梳理贯穿全年的核心主题、助力来源、压力点与可能出现的重要转折，帮助你先看清这一年的整体方向。",
+              "tags": [
+                "2027年运",
+                "八字分析",
+                "关键月份"
+              ]
+            },
+            {
+              "title": "事业与财运年度走势",
+              "description": "分析事业推进、转岗跳槽、合作机会、收入变化、支出压力与重要决策时机。你会看到哪些阶段适合主动争取，哪些时期更需要稳住节奏、控制风险和积累资源。",
+              "tags": [
+                "事业运",
+                "财运",
+                "决策时机"
+              ]
+            },
+            {
+              "title": "感情、人际与贵人运",
+              "description": "解读桃花缘分、关系进展、伴侣沟通、家庭互动、人际合作与贵人助力。无论单身、恋爱中还是已婚，都能找到更符合当前关系阶段的关注重点与相处建议。",
+              "tags": [
+                "感情运",
+                "人际关系",
+                "贵人运"
+              ]
+            },
+            {
+              "title": "关键月份与年度行动指南",
+              "description": "按月份提示适合推进、调整、沉淀或休息的节奏，并将命理解读转化为工作、关系、生活安排与个人成长中的具体行动。健康内容仅提供日常状态与作息提醒，不替代医疗建议。",
+              "tags": [
+                "流月分析",
+                "身心节奏",
+                "行动建议"
+              ]
+            }
+          ]
+        }
+      ],
+      "conversation": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "我想了解自己 2027 年的整体运势，可以根据我的八字生成一份年度报告吗？"
+          },
+          {
+            "role": "agent",
+            "content": "可以。我会结合你的八字命盘、当前大运与 2027 丁未流年，生成一份涵盖事业、财运、感情、人际、身心节奏、关键月份和行动建议的专属年度运势报告。"
+          }
+        ]
+      }
+    }
+  ]
+}

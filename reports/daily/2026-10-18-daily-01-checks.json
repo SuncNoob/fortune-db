@@ -1,0 +1,68 @@
+[
+  {
+    "command": [
+      "check"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"integrity\": [\n    \"ok\"\n  ],\n  \"foreign_key_errors\": []\n}\n",
+    "error": ""
+  },
+  {
+    "command": [
+      "health"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"schema_version\": 3,\n  \"integrity\": [\n    \"ok\"\n  ],\n  \"foreign_key_errors\": [],\n  \"sites_without_product\": 0,\n  \"running_runs\": [],\n  \"products_by_availability\": [\n    {\n      \"availability\": \"concept\",\n      \"count\": 1\n    },\n    {\n      \"availability\": \"unverified\",\n      \"count\": 9\n    },\n    {\n      \"availability\": \"vendor_listed\",\n      \"count\": 59\n    }\n  ],\n  \"integrations_by_readiness\": [\n    {\n      \"readiness\": \"needs_documentation\",\n      \"count\": 3\n    },\n    {\n      \"readiness\": \"needs_permission\",\n      \"count\": 6\n    },\n    {\n      \"readiness\": \"ready_for_trial\",\n      \"count\": 1\n    },\n    {\n      \"readiness\": \"restricted\",\n      \"count\": 2\n    }\n  ],\n  \"sites_with_field_evidence\": 66,\n  \"generated_at\": \"2026-10-18T01:08:32+00:00\"\n}\n",
+    "error": ""
+  },
+  {
+    "command": [
+      "report"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"report\": \"C:\\\\Users\\\\ac_marko_test\\\\fortune-db\\\\reports\\\\latest.md\"\n}\n",
+    "error": ""
+  },
+  {
+    "command": [
+      "report",
+      "--out",
+      "reports/daily/2026-10-18-daily-01.md"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"report\": \"C:\\\\Users\\\\ac_marko_test\\\\fortune-db\\\\reports\\\\daily\\\\2026-10-18-daily-01.md\"\n}\n",
+    "error": ""
+  },
+  {
+    "command": [
+      "export"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"export\": \"C:\\\\Users\\\\ac_marko_test\\\\fortune-db\\\\exports\\\\catalog.json\"\n}\n",
+    "error": ""
+  },
+  {
+    "command": [
+      "export-app"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"export\": \"C:\\\\Users\\\\ac_marko_test\\\\fortune-db\\\\exports\\\\app_catalog.json\",\n  \"products\": 62\n}\n",
+    "error": ""
+  },
+  {
+    "command": [
+      "stats"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"sites\": 70,\n  \"traditions\": 39,\n  \"entities\": 38,\n  \"features\": 22,\n  \"sources\": 158,\n  \"search_queries\": 131,\n  \"search_executions\": 113,\n  \"research_runs\": 6,\n  \"site_observations\": 91,\n  \"insights\": 12,\n  \"training_examples\": 0,\n  \"products\": 69,\n  \"field_claims\": 843,\n  \"entity_observations\": 20,\n  \"integration_checks\": 10,\n  \"import_receipts\": 5,\n  \"verified_sites\": 64,\n  \"documented_api_sites\": 5,\n  \"cultures_with_verified_sites\": 36,\n  \"trial_ready_integrations\": 1\n}\n",
+    "error": ""
+  },
+  {
+    "command": [
+      "backup"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"backup\": \"C:\\\\Users\\\\ac_marko_test\\\\fortune-db\\\\backups\\\\20261018-090833-ee30f0ae.sqlite3\"\n}\n",
+    "error": ""
+  }
+]

@@ -1,0 +1,1 @@
+(function(e,t,n){(window.__NEXT_P=window.__NEXT_P||[]).push(["/skill/[id]/chat",function(){return n(11119)}])})

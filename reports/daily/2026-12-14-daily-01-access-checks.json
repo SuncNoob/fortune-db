@@ -1,0 +1,311 @@
+{
+  "run_id": "2026-12-14-daily-01",
+  "observed_at": "2026-12-14T06:22:02+00:00",
+  "search_attempts": 22,
+  "distinct_queries": 21,
+  "attempts": [
+    {
+      "group": "a0",
+      "page": "Home · AKO (https://ako.maori.nz/)",
+      "lines": 53,
+      "outcome": "opened"
+    },
+    {
+      "group": "a0",
+      "page": "Yapay Zekâ ile Kahve Falı Uygulaması | Fincan (https://fincan.ai/)",
+      "lines": 167,
+      "outcome": "opened"
+    },
+    {
+      "group": "a0",
+      "page": "Lumi: AI Tarot App, Daily Cards & Horoscopes (https://tarotlumi.com/)",
+      "lines": 212,
+      "outcome": "opened"
+    },
+    {
+      "group": "b0",
+      "page": "호리 - 사주, 타로, 점성술 종합 운세 상담 - Google Play 앱 (https://play.google.com/store/apps/details?hl=ko&id=chat.hori.app)",
+      "lines": 185,
+      "outcome": "opened"
+    },
+    {
+      "group": "b0",
+      "page": "Islam AI: Quran, Prayer & Chat - Apps on Google Play (https://play.google.com/store/apps/details?id=com.ai.islam)",
+      "lines": 311,
+      "outcome": "opened"
+    },
+    {
+      "group": "b0",
+      "page": "‎Wheel of the Year - Moon Magic App - App Store (https://apps.apple.com/us/app/wheel-of-the-year-moon-magic/id1661354949)",
+      "lines": 548,
+      "outcome": "opened"
+    },
+    {
+      "group": "b0",
+      "page": "Tzolkin – Mayan Calendar - Aplicaciones en Google Play (https://play.google.com/store/apps/details?hl=es&id=ru.mayatime.calculator)",
+      "lines": 187,
+      "outcome": "opened"
+    },
+    {
+      "group": "b1",
+      "page": "Remil — Ücretsiz Yapay Zeka Fal Uygulaması | Kahve, El, Yüz, İlişki Falı (https://www.remil.com.tr/)",
+      "lines": 305,
+      "outcome": "opened"
+    },
+    {
+      "group": "b1",
+      "page": "100% Free Astrology API for Vedic & Western Astrology (https://freeastrologyapi.com/)",
+      "lines": 423,
+      "outcome": "opened"
+    },
+    {
+      "group": "b1",
+      "page": "Internal Error ()",
+      "lines": null,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "c2",
+      "page": "松山霞海城隍廟 (https://www.citygod.org.tw/)",
+      "lines": 293,
+      "outcome": "opened"
+    },
+    {
+      "group": "c2",
+      "page": "Internal Error ()",
+      "lines": null,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "c2",
+      "page": "Temple Deities – Hindu Society of South Australia (https://hindusocietysa.com.au/temple-deities/)",
+      "lines": 280,
+      "outcome": "opened"
+    },
+    {
+      "group": "c2",
+      "page": "Museo de Sitio Pachacamac | Museos (https://museos.cultura.pe/museos/museo-de-sitio-pachacamac/)",
+      "lines": 122,
+      "outcome": "opened"
+    },
+    {
+      "group": "d0",
+      "page": "Astrology API Documentation | Free Astrology API (https://freeastrologyapi.com/api-docs)",
+      "lines": 79,
+      "outcome": "opened"
+    },
+    {
+      "group": "d0",
+      "page": "Astrology API Pricing and Plans | FreeAstrologyAPI (https://freeastrologyapi.com/pricing)",
+      "lines": 169,
+      "outcome": "opened"
+    },
+    {
+      "group": "d0",
+      "page": "Gizlilik Politikası - Fincan (https://fincan.ai/privacy)",
+      "lines": 231,
+      "outcome": "opened"
+    },
+    {
+      "group": "d0",
+      "page": "Privacy Policy | Lumi Tarot (https://tarotlumi.com/privacy/)",
+      "lines": 193,
+      "outcome": "opened"
+    },
+    {
+      "group": "d1",
+      "page": "Member Terms & Conditions (https://ako.maori.nz/legal/learner-terms)",
+      "lines": 154,
+      "outcome": "opened"
+    },
+    {
+      "group": "d1",
+      "page": "Ako Tamariki (https://ako.maori.nz/explore/kids)",
+      "lines": 77,
+      "outcome": "opened"
+    },
+    {
+      "group": "d1",
+      "page": "개인정보처리방침 - 호리 AI (https://hori.chat/privacy)",
+      "lines": 413,
+      "outcome": "opened"
+    },
+    {
+      "group": "d1",
+      "page": "Museo de Sitio Pachacamac (https://visitavirtual.cultura.pe/recorridos/MSPAC/museo-sitio-pachacamac/index.html)",
+      "lines": 3,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "d2",
+      "page": "runiclabs.com (https://runiclabs.com/privacy.html)",
+      "lines": 23,
+      "outcome": "opened"
+    },
+    {
+      "group": "d2",
+      "page": "Remil — Ücretsiz Yapay Zeka Fal Uygulaması | Kahve, El, Yüz, İlişki Falı (https://www.remil.com.tr/)",
+      "lines": 305,
+      "outcome": "opened"
+    },
+    {
+      "group": "d2",
+      "page": "Where to buy gift cards & promotions - Google Play (https://play.google.com/about/giftcards ; rewritten summary of https://play.google/giftcards/)",
+      "lines": 107,
+      "outcome": "opened",
+      "note": "wrong dynamic link id; unrelated content excluded"
+    },
+    {
+      "group": "d2",
+      "page": "Internal Error ()",
+      "lines": null,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "e0",
+      "page": "CONA Iconography Record (https://www.getty.edu/cona/CONAIconographyRecord.aspx?iconid=901002517)",
+      "lines": 45,
+      "outcome": "opened"
+    },
+    {
+      "group": "e0",
+      "page": "Internal Error ()",
+      "lines": null,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "e0",
+      "page": "Nyame Ne Aberewa: Towards a History Of Akan Notions Of 'God ‘ (https://ugspace.ug.edu.gh/items/bdac8efa-df5e-4ffb-b7f2-e4b638485629)",
+      "lines": 108,
+      "outcome": "opened"
+    },
+    {
+      "group": "e0",
+      "page": "The Wonnarua - The Australian Museum (https://australian.museum/learn/cultures/first-nations-collections/hunter-valley/the-wonnarua/)",
+      "lines": 282,
+      "outcome": "opened"
+    },
+    {
+      "group": "e1",
+      "page": "호리 AI - 운명의 첫 번째 검색창 (https://hori.chat/)",
+      "lines": 32,
+      "outcome": "opened"
+    },
+    {
+      "group": "e1",
+      "page": "Internal Error ()",
+      "lines": null,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "f0",
+      "page": "Western Astrology API Documentation | FreeAstrologyAPI (https://freeastrologyapi.com/api-docs/western-astrology-api-docs)",
+      "lines": 48,
+      "outcome": "opened"
+    },
+    {
+      "group": "f0",
+      "page": "Terms of Use | FreeAstrologyAPI (https://freeastrologyapi.com/terms-of-use)",
+      "lines": 86,
+      "outcome": "opened"
+    },
+    {
+      "group": "f0",
+      "page": "Privacy Policy | FreeAstrologyAPI (https://freeastrologyapi.com/privacy-policy)",
+      "lines": 102,
+      "outcome": "opened"
+    },
+    {
+      "group": "f0",
+      "page": "Privacy Policy (https://ako.maori.nz/legal/privacy)",
+      "lines": 100,
+      "outcome": "opened"
+    },
+    {
+      "group": "f1",
+      "page": "Stamp | Collections Search Center, Smithsonian Institution (https://collections.si.edu/search/record/ark%3A/65665/ys751a864bfa82e4e7583ebe85731de573c ; rewritten summary of https://collections.si.edu/search/record/ark:/65665/ys751a864bfa82e4e7583ebe85731de573c)",
+      "lines": 172,
+      "outcome": "opened"
+    },
+    {
+      "group": "f1",
+      "page": "Pick Up Limes - Apps on Google Play (https://play.google.com/store/apps/details?id=com.pickuplimes.pulapp)",
+      "lines": 310,
+      "outcome": "opened",
+      "note": "wrong dynamic link id; unrelated content excluded"
+    },
+    {
+      "group": "f1",
+      "page": "Remil Kahve Falı Rüya Yorumu - Google Play'de Uygulamalar (https://play.google.com/store/apps/details?hl=tr&id=com.remil.app)",
+      "lines": 233,
+      "outcome": "opened"
+    },
+    {
+      "group": "g0",
+      "page": "Core Western Astrology | Western Astology API Documentation - Free Astrology API (https://freeastrologyapi.com/api-docs/western-astrology/section/western-basic)",
+      "lines": 72,
+      "outcome": "opened"
+    },
+    {
+      "group": "g0",
+      "page": "Internal Error ()",
+      "lines": null,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "g1",
+      "page": "Privacy Policy | Lumi Tarot (https://tarotlumi.com/privacy/)",
+      "lines": 193,
+      "outcome": "opened"
+    },
+    {
+      "group": "g1",
+      "page": "Islam AI: Quran, Prayer & Chat - Apps on Google Play (https://play.google.com/store/apps/details?id=com.ai.islam)",
+      "lines": 222,
+      "outcome": "opened"
+    },
+    {
+      "group": "g1",
+      "page": "Privacy Policy (https://ako.maori.nz/legal/privacy)",
+      "lines": 100,
+      "outcome": "opened"
+    },
+    {
+      "group": "h0",
+      "page": "Free Western Astrology Planets API | 22+ Celestial Bodies (https://freeastrologyapi.com/api-reference/western-astrology/planets)",
+      "lines": 3430,
+      "outcome": "opened"
+    },
+    {
+      "group": "h1",
+      "page": "Islam AI: Quran, Prayer & Chat - Apps on Google Play (https://play.google.com/store/apps/details?id=com.ai.islam)",
+      "lines": 222,
+      "outcome": "opened"
+    },
+    {
+      "group": "h1",
+      "page": "Remil Kahve Falı Rüya Yorumu - Google Play'de Uygulamalar (https://play.google.com/store/apps/details?hl=tr&id=com.remil.app)",
+      "lines": 232,
+      "outcome": "opened"
+    },
+    {
+      "group": "i0",
+      "page": "Internal Error ()",
+      "lines": null,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "i0",
+      "page": "Remil — Kaderine Bak (https://www.remil.app/yasal/gizlilik)",
+      "lines": 1,
+      "outcome": "failed_or_no_body"
+    },
+    {
+      "group": "j0",
+      "page": "https://islam-app.co.uk/privacy-policy.html",
+      "lines": 1,
+      "outcome": "migration_link_only"
+    }
+  ],
+  "notes": "仅保存访问元数据和短摘要；错误动态链接点到的礼品卡/食谱内容未纳入研究来源；未存整页、用户评论或私人内容。"
+}

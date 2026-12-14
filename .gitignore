@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+data/*-wal
+data/*-shm
+backups/
+data/fortune.sqlite3
+data/fortune.sqlite3-*
+data/.snapshot-*
+local_schedule.json
+LOCAL_WORKSPACE.md
+.DS_Store
+transfers/
+.env
+.env.*
+!.env.example

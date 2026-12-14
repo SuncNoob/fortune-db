@@ -1,0 +1,1163 @@
+{
+  "format_version": 1,
+  "run_id": "2026-10-16-daily-01",
+  "observed_at": "2026-10-16T01:07:07+00:00",
+  "status": "completed",
+  "notes": "实际执行 12 个计划查询及 14 个补充查询；新增 9 个产品/资料服务、复核 3 个旧网站、6 个神祇/神圣概念。保存来源失败与文化缺口。The Met 仅做两次匿名只读 API 检查；未购买、登录、联系合作或训练。",
+  "sources": [
+    {
+      "key": "druid",
+      "url": "https://vixenstudios.co.uk/",
+      "title": "Druid Path 官方功能、隐私与条款",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列出日常 Ogham 抽取、月相节庆、自然日记与 Pro 功能；声称 Android 已发布、iOS 待发布。条款限定个人非商业使用。",
+      "training_rights": "restricted",
+      "rights_notes": "条款限定个人非商业用途，并限制复制和再分发内容；未获训练或聚合内容授权。",
+      "publisher": "Vixen Studios"
+    },
+    {
+      "key": "celtic",
+      "url": "https://apps.apple.com/us/app/celtic-mythology-norse-wicca/id1458930889",
+      "title": "Celtic Mythology Norse & Wicca 商店说明",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "Banshee Apps 列示凯尔特主题冥想、故事、季节内容及订阅；同时混合水晶、脉轮等当代灵性内容。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Banshee Apps"
+    },
+    {
+      "key": "oracle",
+      "url": "https://play.google.com/store/apps/details?id=com.discoveryscience.oracle",
+      "title": "Oracle - Consult the Angels 商店说明",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列示八种符号系统、日常解读、每小时反思、日记、历史模式和桌面组件；一次付费，声称无订阅或广告。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Discovery Science"
+    },
+    {
+      "key": "nahuales",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.enimod.software.nahuales",
+      "title": "Nahuales Mayas 商店说明",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列示个人与每日 Nahual、玛雅十字、日期搜索及月视图；说明词汇资料和音频的不同来源。不同地区缓存的版本与价格信息有差异。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "ENImod"
+    },
+    {
+      "key": "indigital-store",
+      "url": "https://apps.apple.com/gb/app/indigital-storytelling/id1498563357",
+      "title": "Indigital Storytelling 商店说明",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "扫码下载预先制作的三维与声音内容，扫描平面后点击放置并环绕观看；内容通过网页工具制作和管理。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Indigital Pty Ltd"
+    },
+    {
+      "key": "indigital-about",
+      "url": "https://indigital.net.au/who-we-are",
+      "title": "Indigital 机构介绍",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "机构介绍创始人的 Cabrogal / Dharug 身份与从文化故事增强现实起步的路径，强调传统监护人和 Country 的关系。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Indigital Pty Ltd"
+    },
+    {
+      "key": "indigital-protocol",
+      "url": "https://indigital.net.au/cultural-protocol",
+      "title": "Indigital Cultural Protocol",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "说明传统拥有者事先知情同意、参与审阅、署名与收益安排；秘密或神圣知识使用需获相应同意。",
+      "training_rights": "restricted",
+      "rights_notes": "公开协议不等于文化材料授权；文化故事、图像和声音须按具体社群与作者许可使用。",
+      "publisher": "Indigital Pty Ltd"
+    },
+    {
+      "key": "mogura",
+      "url": "https://mogura.ru/apps/slav_runi.php",
+      "title": "Mogura Славянские руны",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "俄文网页提供情境与爱情两类符文占卜入口、十八符号体系及解释；其历史连续性说法未经独立文化史核验。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Mogura"
+    },
+    {
+      "key": "falita",
+      "url": "https://falita.app/tr/",
+      "title": "Falita 土耳其语官方网站",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "宣称通过杯照 AI 识别符号，提供可点选的视觉符号说明、双人杯解读、历史与分享卡片；页面同时出现仅咖啡定位和其他占卜入口，范围待核实。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Falita"
+    },
+    {
+      "key": "ansari-readme",
+      "url": "https://raw.githubusercontent.com/iaser-ai/ansari/develop/README.md",
+      "title": "Ansari 当前仓库 README",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "IASER 维护的单仓库说明基于经文与解释检索的问答；列出 Next.js 后端、Gemini facilitator 与 Expo 前端。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "IASER"
+    },
+    {
+      "key": "ansari-license",
+      "url": "https://raw.githubusercontent.com/iaser-ai/ansari/develop/LICENSE",
+      "title": "Ansari MIT License",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "2026 IASER MIT 软件许可允许使用、修改及分发并要求保留通知；该许可不能推定涵盖第三方经文检索服务或所有数据。",
+      "training_rights": "unknown",
+      "rights_notes": "MIT 为所述软件与文档许可；此处未审核任何训练样本或第三方数据许可。",
+      "publisher": "IASER"
+    },
+    {
+      "key": "ansari-host",
+      "url": "https://raw.githubusercontent.com/iaser-ai/ansari/develop/docs/self-hosting.md",
+      "title": "Ansari 自托管与接口配置说明",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "说明自托管后端与密钥配置：Gemini 凭证、PostgreSQL，以及需向供应方申请的 Kalemat / Usul 检索密钥；缺失有效检索密钥可能降级回答。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "IASER"
+    },
+    {
+      "key": "ansari-faq",
+      "url": "https://docs.ansari.chat/faq/",
+      "title": "Ansari FAQ（版本说明）",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "旧 FAQ 描述 GPT-4-Turbo 和 Claude 3.7 时代的版本；与当前仓库的后端说明存在版本差异，不能作为当前模型的唯一依据。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Ansari"
+    },
+    {
+      "key": "ansari-caps",
+      "url": "https://docs.ansari.chat/capabilities/",
+      "title": "Ansari 能力与限制说明",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列出经文问答、情境祈祷和不同观点解释；明确系统会犯错，准确性和评估数值均为开发方陈述。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Ansari"
+    },
+    {
+      "key": "ansari-old",
+      "url": "https://github.com/ansari-project/ansari-backend",
+      "title": "Ansari 旧仓库迁移公告",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "旧仓库公告停止维护，开发迁移至 iaser-ai/ansari；旧安装、数据库与隐私说明不得直接套用当前版本。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Ansari Project"
+    },
+    {
+      "key": "hallow",
+      "url": "https://hallow.com/",
+      "title": "Hallow 今日主页复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "主页仍有祈祷应用介绍、免费试用与登录入口，以及圣经和祈祷教学链接；未登录验证内容。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Hallow"
+    },
+    {
+      "key": "pray",
+      "url": "https://pray.com/",
+      "title": "PRAY.COM 今日内容目录复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "公开目录列出圣经年度节目、祈祷、睡前音频、播客和全天广播，收藏需登录。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "PRAY.COM"
+    },
+    {
+      "key": "muslimpro",
+      "url": "https://www.muslimpro.com/",
+      "title": "Muslim Pro 今日主页复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "主页列示 AiDeen、礼拜提醒、古兰经、Ummah 社区和免费/付费层；web 复读超时后通过直接 HTTP 200 读取确认。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Bitsmedia"
+    },
+    {
+      "key": "abhayagiri",
+      "url": "https://www.abhayagiri.org/about/",
+      "title": "Abhayagiri Monastery Purpose",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "寺院将自身置于上座部泰国森林传统，提供接触佛陀教导、禅修与持戒实践的环境。未把佛陀强行归入多神论神祇。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Abhayagiri Monastery"
+    },
+    {
+      "key": "sikhnet",
+      "url": "https://play.sikhnet.com/playlist/ik-onkar",
+      "title": "SikhNet Play Ik Onkar 专题",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "专题将 Ik Onkar 解释为一体性与神圣统一的概念，提供五集教学音频；属于锡克教语境而非多神论角色。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "SikhNet"
+    },
+    {
+      "key": "met-meso",
+      "url": "https://www.metmuseum.org/essays/mesopotamian-deities",
+      "title": "Mesopotamian Deities",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "Ira Spar 的博物馆文章说明神名、地方崇拜与历史变迁，涉及乌鲁克的 An / Inanna 和埃里都的 Enki，以及后来的相关名称。",
+      "training_rights": "unknown",
+      "rights_notes": "馆藏元数据开放政策不自动覆盖此篇现代文章；仅保存自主短摘要。",
+      "publisher": "The Metropolitan Museum of Art",
+      "published_at": "2009-04-01"
+    },
+    {
+      "key": "met-isis",
+      "url": "https://www.metmuseum.org/art/collection/search/552064",
+      "title": "Isis with Horus（馆藏 1979.180a, b）",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "托勒密时期伊西斯与荷鲁斯雕像的馆藏记录，描述母子形象并标示 Public Domain。",
+      "training_rights": "unknown",
+      "rights_notes": "图像与开放数据的 CC0 范围须结合官方开放政策；现代说明文章不作一概授权。",
+      "publisher": "The Metropolitan Museum of Art"
+    },
+    {
+      "key": "guandi",
+      "url": "https://www.itien.org.tw/?act=menuinfo&cmd=detail&mi_id=20240304002&ml_id=20240221008",
+      "title": "三重義天宮 奉祀神祇：關聖帝君",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "宫庙介绍关圣帝君及关公、协天大帝、文衡圣帝等称号，说明多种信仰语境；地方说法不直接推广为所有社群共识。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "三重義天宮"
+    },
+    {
+      "key": "met-docs",
+      "url": "https://metmuseum.github.io/",
+      "title": "The Met Collection API 文档",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "文档说明 REST JSON 接口、无需密钥与开放数据 CC0 范围；2026 年更新要求搜索迁移到 v1.1 分页端点。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "The Metropolitan Museum of Art"
+    },
+    {
+      "key": "met-rights",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "title": "The Met Open Access 政策",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "馆方将公版作品图像和馆藏基础数据按 CC0 开放，允许下载、分享与再创作；不代表全部图片或现代文章都开放。",
+      "training_rights": "unknown",
+      "rights_notes": "已核实商业再利用范围；尚未建立或审核训练样本，training_rights 保留 unknown。",
+      "publisher": "The Metropolitan Museum of Art"
+    },
+    {
+      "key": "met-sample",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552064",
+      "title": "The Met API 对象 552064 只读验证",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "2026-10-16T01:06:43+00:00 请求 HTTP 200，objectID=552064，isPublicDomain=true，返回伊西斯与荷鲁斯的元数据和图像链接；仅保留少量字段。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "The Metropolitan Museum of Art"
+    },
+    {
+      "key": "maya-blocked",
+      "url": "https://maya.nmai.si.edu/es/calendario",
+      "title": "Living Maya Time Calendario（访问失败）",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "搜索发现 Smithsonian 玛雅日历与转换工具线索；web 两次读取超时，直接 HTTP 403，本轮不据此新增已核实产品。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "Smithsonian National Museum of the American Indian"
+    },
+    {
+      "key": "oracc-blocked",
+      "url": "https://oracc.museum.upenn.edu/amgg/index.html",
+      "title": "ORACC 古代两河神祇项目（访问失败）",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "搜索发现项目，web 超时、直接访问 TLS 失败；其他相关主机尝试也返回 502，本轮改以已打开的 Met 文章核实有限神名。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。"
+    },
+    {
+      "key": "mazu-blocked",
+      "url": "https://www.dajiamazu.org.tw/mazu",
+      "title": "大甲鎮瀾宮媽祖介绍（访问失败）",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "搜索发现官方介绍，实际打开返回 403；不把搜索片段提升为神祇的已核实证据。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未进行训练授权审核。",
+      "publisher": "大甲鎮瀾宮"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://vixenstudios.co.uk/",
+      "name": "Druid Path",
+      "kind": "consumer_app",
+      "summary": "面向当代德鲁伊和自然灵性实践者的月相节庆、Ogham 与自然日记应用。",
+      "source_key": "druid",
+      "update_mode": "snapshot",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "celtic"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "月相、季节节庆倒计时和行星时；Pro 列出八个节庆与规划。",
+          "source_key": "druid"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "日常 Ogham 抽取；Pro 提供三符号与逆位解读，不能归类为塔罗。",
+          "source_key": "druid"
+        },
+        {
+          "slug": "journal",
+          "details": "自然日记、保存抽取结果及 Pro PDF 导出。",
+          "source_key": "druid"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "Ogham 参考资料与节庆说明，属于产品对当代实践的组织。",
+          "source_key": "druid"
+        }
+      ],
+      "languages": [],
+      "countries": [
+        "GB"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "页面列示免费层；Pro £2.99/月、£23.99/年，14 天试用；iOS 标为即将推出，不计作已发布平台。",
+      "personal_data_notes": "隐私说明声称日记和设备标识本地保存；位置用于天文/天气服务，订阅由 RevenueCat 处理，未实测。",
+      "wellbeing_notes": "官网有当代灵性与自然实践内容；不以产品文字证明古代历史连续性。条款限定个人非商业用途。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "druid",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      }
+    },
+    {
+      "url": "https://apps.apple.com/us/app/celtic-mythology-norse-wicca/id1458930889",
+      "name": "Celtic Whispers / Celtic Mythology Norse & Wicca",
+      "kind": "consumer_app",
+      "summary": "以凯尔特主题冥想、神话故事及季节内容组织的音频应用。",
+      "source_key": "celtic",
+      "update_mode": "snapshot",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "celtic",
+        "wicca"
+      ],
+      "features": [
+        {
+          "slug": "meditation",
+          "details": "引导想象、短时冥想与双耳节拍内容。",
+          "source_key": "celtic"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "爱尔兰故事、神话女神及年轮节庆主题；混合多种当代灵性内容，非统一古代传统。",
+          "source_key": "celtic"
+        },
+        {
+          "slug": "sleep-audio",
+          "details": "列示助眠主题声音内容；睡眠效果未经验证。",
+          "source_key": "celtic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "pricing_notes": "美区商店免费安装，包含订阅与终身购买等多个 IAP 项目；价格以当前商店为准。",
+      "personal_data_notes": "未核实当前隐私政策正文及传输行为。",
+      "wellbeing_notes": "双耳节拍、水晶、脉轮等疗愈表述为开发者宣传；应用名称含 Norse 不据此推断完整北欧实践覆盖。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "celtic",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      }
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.discoveryscience.oracle",
+      "name": "Oracle - Consult the Angels",
+      "kind": "consumer_app",
+      "summary": "以八种符号系统、日常抽取和反思日记构成的跨文化消费应用。",
+      "source_key": "oracle",
+      "update_mode": "snapshot",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "tarot",
+        "yi",
+        "norse",
+        "greco-roman",
+        "egypt"
+      ],
+      "features": [
+        {
+          "slug": "tarot",
+          "details": "列示 78 张塔罗牌。",
+          "source_key": "oracle"
+        },
+        {
+          "slug": "iching",
+          "details": "列示 64 卦及变爻。",
+          "source_key": "oracle"
+        },
+        {
+          "slug": "runes",
+          "details": "列示 24 个 Elder Futhark 符文，与斯拉夫十八符号产品分别记录。",
+          "source_key": "oracle"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "每日解读保持主题，每小时反思更换角度；功能未操作验证。",
+          "source_key": "oracle"
+        },
+        {
+          "slug": "journal",
+          "details": "保存解读和个人反思；另列出重复符号与主题。",
+          "source_key": "oracle"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "Scholar Mode 声称区分历史传统与现代解释；八类包含 Angelic，不能等同全部基督教教义。",
+          "source_key": "oracle"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "一次付费下载；开发者称无广告、订阅或 IAP。地区显示价格不同，本轮不固定换算。",
+      "personal_data_notes": "开发者在商店声明不收集或向第三方分享数据，未独立核验。",
+      "wellbeing_notes": "开发者将其定位为反思与探索工具；不把现代跨系统解释当作历史宗教共识。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "oracle",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      }
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.enimod.software.nahuales",
+      "name": "Nahuales Mayas（ENImod）",
+      "kind": "consumer_app",
+      "summary": "以个人与每日 Nahual、玛雅日期及术语学习为主的教育应用。",
+      "source_key": "nahuales",
+      "update_mode": "snapshot",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "maya"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "个人 Nahual、每日 Nahual、玛雅十字、日期搜索和月视图。",
+          "source_key": "nahuales"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "术语内容标注 Espiritualidad Maya de Guatemala，音频归 Cadena Radial FGER；未核实具体社群、历法换算参数或来源许可。",
+          "source_key": "nahuales"
+        }
+      ],
+      "languages": [
+        "es"
+      ],
+      "countries": [
+        "GT"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "商店可见免费下载与广告声明；地区缓存对 IAP 与版本日期显示不一致，待安装前再核对。",
+      "personal_data_notes": "开发者声明可能收集个人信息、应用活动等，传输加密且可申请删除；未独立核验。",
+      "wellbeing_notes": "仅记录教育与历法功能；Nahual 概念需保留具体玛雅社群语境，不泛化成所有原住民生肖。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "nahuales",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      }
+    },
+    {
+      "url": "https://apps.apple.com/gb/app/indigital-storytelling/id1498563357",
+      "name": "Indigital Storytelling",
+      "kind": "consumer_app",
+      "summary": "以扫码、三维内容放置和声音播放支持文化故事教学的增强现实查看器。",
+      "source_key": "indigital-store",
+      "update_mode": "snapshot",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "aboriginal-australia"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "动作流程为扫描 QR → 下载预制资产 → 扫描平面 → 点击放置 → 环绕观看并听声音；内容在网页工具中制作和管理。",
+          "source_key": "indigital-store"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "pricing_notes": "商店查看器列为免费；网页创作、学校项目或合作费用本轮未确认。",
+      "personal_data_notes": "使用摄像头进行扫码与环境平面识别；商店开发者声明不收集数据，未验证完整内容创作与下载链路。",
+      "wellbeing_notes": "文化学习产品，不定位为占卜或医疗疗愈；创始人身份不能替代每段故事所属传统拥有者的授权。",
+      "integrations": [
+        {
+          "mode": "partnership",
+          "status": "unknown",
+          "url": "https://indigital.net.au/cultural-protocol",
+          "auth_notes": "文化产品合作需按具体项目咨询与知情同意；未联系机构。",
+          "licensing_notes": "公开文化协议不授予通用内容嵌入或转售权。",
+          "source_key": "indigital-protocol"
+        }
+      ],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "indigital-store",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      },
+      "additional_source_keys": [
+        "indigital-about",
+        "indigital-protocol"
+      ],
+      "field_sources": {
+        "countries": "indigital-about",
+        "wellbeing_notes": "indigital-protocol"
+      }
+    },
+    {
+      "url": "https://mogura.ru/apps/slav_runi.php",
+      "name": "Mogura 斯拉夫符文网页",
+      "kind": "web_tool",
+      "summary": "提供情境和爱情两类十八符号符文占卜的俄文网页。",
+      "source_key": "mogura",
+      "update_mode": "snapshot",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "slavic"
+      ],
+      "features": [
+        {
+          "slug": "runes",
+          "details": "列示十八个斯拉夫主题符号与解释，提供情境和爱情入口；抽取机制未操作核实。",
+          "source_key": "mogura"
+        }
+      ],
+      "languages": [
+        "ru"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "页面称免费在线使用；未核实其他付费或广告流程。",
+      "personal_data_notes": "本轮未验证数据处理实现。",
+      "wellbeing_notes": "该产品关于古老传承、能量和预测的说法仅为运营者声称，不能当作斯拉夫历史事实或决策保证。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "mogura",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      }
+    },
+    {
+      "url": "https://falita.app/tr/",
+      "name": "Falita",
+      "kind": "consumer_app",
+      "summary": "以土耳其咖啡杯照片生成 AI 解读，并列示视觉符号解释与双人体验。",
+      "source_key": "falita",
+      "update_mode": "snapshot",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "turkish-coffee"
+      ],
+      "features": [
+        {
+          "slug": "coffee-reading",
+          "details": "宣称上传杯照后识别符号；官网示例提示点选发光位置查看符号解释，未以用户杯照验证。",
+          "source_key": "falita"
+        },
+        {
+          "slug": "journal",
+          "details": "列示保存过往解读与导出分享卡片。",
+          "source_key": "falita"
+        },
+        {
+          "slug": "compatibility",
+          "details": "列示双人杯解读；开发者称参与双方需分别验证为成年人，未测试。",
+          "source_key": "falita"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "符号词典与咖啡民俗文章；不是所有穆斯林或中东社群共同宗教实践。",
+          "source_key": "falita"
+        }
+      ],
+      "languages": [
+        "tr",
+        "en",
+        "fa",
+        "ar"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "pricing_notes": "宣称免费下载安装，另有 premium 解读信用与邀请奖励；具体单价和订阅未核实。",
+      "personal_data_notes": "输入杯照；双人体验涉及年龄档案与邀请，保留历史涉及个人记录；隐私政策与处理实现未验证。",
+      "wellbeing_notes": "AI 模型和训练数据数量均为营销声称。页面称仅咖啡，但菜单和截图另列塔罗、手相及经文占问；本轮只确认核心咖啡功能，不据此增加其他宗教覆盖。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "falita",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      }
+    },
+    {
+      "url": "https://ansari.chat/",
+      "name": "Ansari",
+      "kind": "consumer_app",
+      "summary": "以经文、圣训与解释资料检索支持伊斯兰知识问答的开源 AI 产品。",
+      "source_key": "ansari-readme",
+      "update_mode": "snapshot",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "islam"
+      ],
+      "features": [
+        {
+          "slug": "ai-dialogue",
+          "details": "当前 README 列示检索后生成带来源问答；文档警示错误并展示多观点解释。",
+          "source_key": "ansari-readme"
+        },
+        {
+          "slug": "sacred-texts",
+          "details": "README 列示 Quran、Hadith、Mawsuah 和 Tafsir；检索依赖与内容许可需分别评估。",
+          "source_key": "ansari-readme"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "项目 README 称免费；自托管模型、检索和数据库成本另计，未估算当前费率。",
+      "personal_data_notes": "当前自托管指南包含账户/JWT与数据库配置；旧仓库的匿名日志声明不代表当前托管版隐私政策。",
+      "wellbeing_notes": "开发方准确性、评估与神学立场未经本轮独立核验；旧 FAQ 模型信息与当前 README 不同。入口仅返回 JavaScript 提示，未完成真实问答。",
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://raw.githubusercontent.com/iaser-ai/ansari/develop/docs/self-hosting.md",
+          "auth_notes": "自托管需 Gemini 凭证、PostgreSQL、Kalemat / Usul 供应方密钥；未申请或配置。",
+          "licensing_notes": "本仓库软件 MIT；第三方检索数据与托管服务的商业调用许可仍需分别核实。",
+          "source_key": "ansari-host"
+        }
+      ],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "ansari-readme",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      },
+      "additional_source_keys": [
+        "ansari-host",
+        "ansari-license",
+        "ansari-faq",
+        "ansari-caps",
+        "ansari-old"
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://raw.githubusercontent.com/iaser-ai/ansari/develop/docs/self-hosting.md",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "软件许可已读，但未取得检索供应商密钥与数据再利用条款；不把自托管指南当作托管公共 API 授权。"
+        }
+      ]
+    },
+    {
+      "url": "https://metmuseum.github.io/",
+      "name": "The Met Collection API / Open Access",
+      "kind": "api_provider",
+      "summary": "提供馆藏开放元数据与符合开放条件的公版作品图片的 REST JSON 服务。",
+      "source_key": "met-docs",
+      "update_mode": "snapshot",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "traditions": [
+        "egypt"
+      ],
+      "features": [
+        {
+          "slug": "deity-knowledge",
+          "details": "已核实伊西斯与荷鲁斯馆藏记录；图像与年代资料可作文化背景，不能据此生成无来源神学结论。",
+          "source_key": "met-isis"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "保留馆藏对象编号、原始链接、年代与公版标记；具体文化需逐件核实。",
+          "source_key": "met-docs"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [
+        "US"
+      ],
+      "platforms": [
+        "Web API"
+      ],
+      "pricing_notes": "官方说明 API 无需注册或密钥，开放数据和符合条件图像无授权费用；使用请求限制遵循文档。",
+      "personal_data_notes": "已测试的公开 GET 无用户个人输入；生产服务的缓存和请求日志策略尚未设计。",
+      "wellbeing_notes": "文化艺术资料服务，不提供占卜或心理疗效保证；CC0 只覆盖指定数据与公版图像，不覆盖所有文章、标识或文化权利。",
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "tested",
+          "url": "https://metmuseum.github.io/",
+          "auth_notes": "公开 GET 不需要 API key；2026 新搜索路径为 /public/collection/v1.1/search，避免继续依赖文档已弃用的 v1/search。",
+          "licensing_notes": "开放馆藏基础数据及公版图像 CC0；逐件检查 isPublicDomain 和资源条件，保留来源语境。",
+          "source_key": "met-docs"
+        }
+      ],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "met-docs",
+        "context_notes": "仅核实官方列示；未安装、登录或完成体验。"
+      },
+      "additional_source_keys": [
+        "met-rights",
+        "met-sample",
+        "met-isis"
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://metmuseum.github.io/",
+          "commercial_permission": "permitted",
+          "permission_source_key": "met-rights",
+          "credentials_status": "not_required",
+          "functional_test": "passed",
+          "test_evidence": "2026-10-16T01:06:43+00:00 两次只读 GET 返回 HTTP 200：/v1/objects/552064 的 objectID=552064 且 isPublicDomain=true；/v1.1/search?q=Isis&limit=1 返回 objectIDs=[551324]。保留 reports/daily/2026-10-16-daily-01-met-api-check.json。",
+          "notes": "仅测试对象元数据读取与单页搜索；未下载图片、做批量抓取、压力测试、训练或接入网站。"
+        }
+      ],
+      "field_sources": {
+        "wellbeing_notes": "met-rights"
+      }
+    },
+    {
+      "url": "https://hallow.com/",
+      "update_mode": "patch",
+      "source_key": "hallow",
+      "summary": "主页仍列示祈祷应用、免费试用与登录，以及祈祷和圣经教学入口；未登录体验。",
+      "verification_status": "official_page_checked",
+      "product": {
+        "key": "product-b245e798df204b9c0293",
+        "availability": "vendor_listed",
+        "source_key": "hallow",
+        "context_notes": "复核官方公开入口，未登录或安装；保留本轮未重查字段的原始证据。"
+      }
+    },
+    {
+      "url": "https://pray.com/",
+      "update_mode": "patch",
+      "source_key": "pray",
+      "summary": "公开内容目录包含圣经、祈祷、睡前音频、播客和广播，收藏需登录。",
+      "verification_status": "official_page_checked",
+      "product": {
+        "key": "product-de19e71e6c54ba587be8",
+        "availability": "vendor_listed",
+        "source_key": "pray",
+        "context_notes": "复核官方公开入口，未登录或安装；保留本轮未重查字段的原始证据。"
+      }
+    },
+    {
+      "url": "https://muslimpro.com/",
+      "update_mode": "patch",
+      "source_key": "muslimpro",
+      "summary": "主页继续列示 AiDeen 问答、礼拜提醒、古兰经、Ummah 社区和免费/付费层。",
+      "verification_status": "official_page_checked",
+      "product": {
+        "key": "product-2a80961a2607db1cba6c",
+        "availability": "vendor_listed",
+        "source_key": "muslimpro",
+        "context_notes": "复核官方公开入口，未登录或安装；保留本轮未重查字段的原始证据。"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "slug": "an-anu",
+      "name_zh": "安／阿努",
+      "native_name": "An / Anu",
+      "aliases": [
+        "An",
+        "Anu"
+      ],
+      "entity_type": "deity",
+      "summary": "博物馆文章将 An 记为与乌鲁克相关的天空神，并说明后来的 Anu 名称。",
+      "context_notes": "苏美尔与后续阿卡德语语境及城市传统有历史差异；此处依来源记录名称关联，不与其他文化天空神合并。",
+      "source_key": "met-meso",
+      "verification_status": "source_checked",
+      "traditions": [
+        "mesopotamia"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "enki-ea",
+      "name_zh": "恩基／埃阿",
+      "native_name": "Enki / Ea",
+      "aliases": [
+        "Enki",
+        "Ea"
+      ],
+      "entity_type": "deity",
+      "summary": "文章将 Enki 记为埃里都的地下淡水之主，并记录 Ea 这一后续相关名称。",
+      "context_notes": "保存具体地区与历史名称；相似水神职能不构成跨文化同一性。",
+      "source_key": "met-meso",
+      "verification_status": "source_checked",
+      "traditions": [
+        "mesopotamia"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "inanna-ishtar",
+      "name_zh": "伊南娜／伊什塔尔",
+      "native_name": "Inanna / Ishtar",
+      "aliases": [
+        "Inanna",
+        "Ishtar"
+      ],
+      "entity_type": "deity",
+      "summary": "文章记述乌鲁克的 Inanna 及阿卡德语 Ishtar，并列出星、花饰或狮子等象征。",
+      "context_notes": "来源支持历史名称关联；不可把其意义压缩成当代恋爱运势标签。",
+      "source_key": "met-meso",
+      "verification_status": "source_checked",
+      "traditions": [
+        "mesopotamia"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "isis",
+      "name_zh": "伊西斯",
+      "native_name": "Isis",
+      "aliases": [],
+      "entity_type": "deity",
+      "summary": "馆藏 1979.180a, b 展现托勒密时期伊西斯与儿子荷鲁斯的母子形象。",
+      "context_notes": "本条仅据所查雕像记录与年代，不从单件藏品推定所有时期、地区或现代复兴实践。",
+      "source_key": "met-isis",
+      "verification_status": "source_checked",
+      "traditions": [
+        "egypt"
+      ],
+      "site_urls": [
+        "https://metmuseum.github.io/"
+      ]
+    },
+    {
+      "slug": "guan-sheng-di-jun",
+      "name_zh": "关圣帝君",
+      "native_name": "關聖帝君",
+      "aliases": [
+        "关公",
+        "關公",
+        "協天大帝",
+        "文衡聖帝"
+      ],
+      "entity_type": "deity",
+      "summary": "三重义天宫介绍关圣帝君的多种称号及道教、民间和其他信仰中的尊崇语境。",
+      "context_notes": "以具体宫庙资料为限；不同社群的地位与称号并非完全相同，不把地方升格说法当作普遍共识。",
+      "source_key": "guandi",
+      "verification_status": "source_checked",
+      "traditions": [
+        "chinese-folk",
+        "daoism"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "ik-onkar",
+      "name_zh": "Ik Onkar（神圣一体性）",
+      "native_name": "Ik Onkar",
+      "aliases": [],
+      "entity_type": "divine_concept",
+      "summary": "SikhNet 专题以 One Universal Creator 解释锡克教中的一体性与神圣统一。",
+      "context_notes": "记录为神圣概念，不创作多神论人格角色，也不与其他传统的 Om 或创世神强行等同。",
+      "source_key": "sikhnet",
+      "verification_status": "source_checked",
+      "traditions": [
+        "sikh"
+      ],
+      "site_urls": []
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 33,
+      "outcome": "found",
+      "notes": "核实 Druid Path 与 Celtic Whispers；现代实践与混合灵性内容不当作古代统一传统。"
+    },
+    {
+      "query_id": 49,
+      "outcome": "no_verified_result",
+      "notes": "未找到足够可靠的专门两河灵性应用；ORACC 正文访问失败。补充搜索后以 Met 文章核实三个有限神名，不冒充已发现产品。"
+    },
+    {
+      "query_id": 57,
+      "outcome": "found",
+      "notes": "核实含 Egyptian 符号分类的 ORACLE 消费应用；其神学或历史解释未验证。另读 Met 伊西斯馆藏及 API。"
+    },
+    {
+      "query_id": 63,
+      "outcome": "found",
+      "notes": "核实 ENImod Nahuales Mayas 商店；Smithsonian 日历工具读取超时/403，保留缺口。"
+    },
+    {
+      "query_id": 75,
+      "outcome": "found",
+      "notes": "补查后打开 Indigital 商店、机构介绍与文化协议；仅文化学习，不泛化为原住民占卜。"
+    },
+    {
+      "query_id": 8,
+      "outcome": "found",
+      "notes": "核实三重义天宫关圣帝君资料。镇澜宫妈祖页面 403，城隍本轮未补足。"
+    },
+    {
+      "query_id": 18,
+      "outcome": "found",
+      "notes": "打开 Abhayagiri 官方说明，核实上座部森林传统语境；当前实体类型没有 buddha，不将佛陀强行录为 deity。"
+    },
+    {
+      "query_id": 24,
+      "outcome": "found",
+      "notes": "补查并打开 SikhNet 专题，Ik Onkar 按 divine_concept 录入；未据不可靠搜索片段宣称 SGPC 背书。"
+    },
+    {
+      "query_id": 25,
+      "outcome": "no_verified_result",
+      "notes": "结果包含已有 Co-Star 与吠陀产品，未确认新的西方占星 AI 条目；本轮优先文化缺口。"
+    },
+    {
+      "query_id": 77,
+      "outcome": "found",
+      "notes": "既有 Fincan 不重复入库；核实 Falita 土耳其语官方页，记录 AI 声称及功能定位矛盾。"
+    },
+    {
+      "query_id": 35,
+      "outcome": "found",
+      "notes": "核实 Mogura 俄文十八符号服务；不把搜索中德语系 Elder Futhark 工具误归斯拉夫。"
+    },
+    {
+      "query_id": 41,
+      "outcome": "found",
+      "notes": "核实 Ansari 当前仓库、MIT 与自托管文档；旧仓库迁移和旧 FAQ 版本信息明确分开。"
+    },
+    {
+      "query": "Aboriginal app community cultural learning Indigital Welcome to Country official",
+      "tradition": "aboriginal-australia",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "后续特定产品搜索核实 Indigital；Welcome to Country 不泛化成任意用户可主持的仪式。"
+    },
+    {
+      "query": "site.sgpc.net Ik Onkar",
+      "tradition": "sikh",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "未获得可打开的 SGPC 原始说明。"
+    },
+    {
+      "query": "大甲鎮瀾宮 媽祖 主祀神 官方",
+      "tradition": "chinese-folk",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "结果以政府 PDF 和视频为主；后续官方妈祖页面被 403 阻挡。"
+    },
+    {
+      "query": "Mesopotamian gods ORACC ancient Mesopotamian gods goddesses",
+      "tradition": "mesopotamia",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "找到 ORACC 机构项目，但访问超时、TLS 或 502；未将其神祇说明当作已打开证据。"
+    },
+    {
+      "query": "\"Indigital\" \"app\" cultural",
+      "tradition": "aboriginal-australia",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "结果含同名印度业务，未直接形成可靠 app 结论；追加具体学校/First Nations 查询。"
+    },
+    {
+      "query": "\"Ik Onkar\" site.sgpc.net",
+      "tradition": "sikh",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "未取得 SGPC 可核实原文，保留来源缺口。"
+    },
+    {
+      "query": "\"媽祖\" \"主祀\" \"鎮瀾宮\" 官方網站",
+      "tradition": "chinese-folk",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "未新增已打开的直接神祇证据。"
+    },
+    {
+      "query": "\"Ansari\" Islamic AI github official API",
+      "tradition": "islam",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "found",
+      "notes": "官方旧仓库明确迁移；打开新仓库、MIT 与自托管说明，未使用旧安装方案。"
+    },
+    {
+      "query": "Indigital schools app First Nations augmented reality official",
+      "tradition": "aboriginal-australia",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "商店明确扫码、放置和音频流程，机构协议明确贡献者同意、审核与利益安排。"
+    },
+    {
+      "query": "\"Ik Onkar\" site.sikhri.org",
+      "tradition": "sikh",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "结果未提供 SikhRI 可用原文；通过结果中的 SikhNet 官方专题核实，不声称 SikhRI 来源。"
+    },
+    {
+      "query": "site.dajiamazu.org.tw 媽祖",
+      "tradition": "chinese-folk",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "找到官方 /mazu 地址但实际 403，不提升搜索摘要为 source_checked。"
+    },
+    {
+      "query": "site.xingtian.org.tw 恩主 關聖帝君",
+      "tradition": "chinese-folk",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "未取到指定行天宫原文；从结果发现并打开三重义天宫直接神祇介绍，明确更换来源。"
+    },
+    {
+      "query": "site.metmuseum.org Isis goddess Horus",
+      "tradition": "egypt",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "打开馆藏 552064，记录伊西斯母子形象；进一步跟随官方开放数据与 API 链接。"
+    },
+    {
+      "query": "site.metmuseum.org Mesopotamian Anu Enki",
+      "tradition": "mesopotamia",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "打开 Met Mesopotamian Deities，核实 An/Anu、Enki/Ea、Inanna/Ishtar 名称及有限语境。"
+    }
+  ],
+  "insights": [
+    {
+      "title": "文化视觉资料可先从逐件核对的开放馆藏获得",
+      "hypothesis": "待验证假设：带对象编号、年代、公版标记和原始来源的图像，可以为未来文化探索提供比无来源神像更可追溯的基础。The Met 是资料服务，不承担神学解释或占卜功能。",
+      "validation_needed": "选择不同地区与时期的小样本，逐件核实 isPublicDomain、图像条件及文化语境；验证用户是否能理解历史藏品、当代实践与原创艺术的区别。两次 GET 通过不等于网站已集成或所有素材已审核。",
+      "evidence_urls": [
+        "https://metmuseum.github.io/",
+        "https://www.metmuseum.org/hubs/open-access",
+        "https://www.metmuseum.org/art/collection/search/552064"
+      ]
+    },
+    {
+      "title": "知识助手的资料缺失应向用户显式反馈",
+      "hypothesis": "待验证假设：灵性知识助手在资料源不可用时披露限制，并提供可追溯引用，有助于用户判断答案依据。Ansari 的迁移与自托管说明显示，软件开放、检索密钥可得和完整回答能力是不同条件。",
+      "validation_needed": "用经领域审核的问题集比较完整检索、故意缺失资料源和不同模型配置的引用准确性与用户理解；先核实检索供应商数据许可。当前 FAQ 的历史模型说明不能当作线上部署证据。",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/iaser-ai/ansari/develop/README.md",
+        "https://raw.githubusercontent.com/iaser-ai/ansari/develop/docs/self-hosting.md",
+        "https://docs.ansari.chat/faq/"
+      ]
+    }
+  ]
+}

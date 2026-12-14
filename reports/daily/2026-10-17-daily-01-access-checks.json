@@ -1,0 +1,25 @@
+[
+  {
+    "url": "https://ifa256.com/",
+    "status": 200,
+    "final_url": "https://www.ifa256.com/",
+    "text_length": 598
+  },
+  {
+    "url": "https://eloraculodeifa.com/en/",
+    "status": 200,
+    "final_url": "https://eloraculodeifa.com/en/",
+    "text_length": 24127
+  },
+  {
+    "url": "https://www.teksage.app/",
+    "status": 200,
+    "final_url": "https://www.teksage.app/",
+    "text_length": 52
+  },
+  {
+    "url": "https://anqay.com/",
+    "status": 200,
+    "text_length": 48
+  }
+]

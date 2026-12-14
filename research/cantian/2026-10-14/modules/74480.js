@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";var n,a;r.d(t,{oX:function(){return l},sk:function(){return o}}),r(83454),(a=n||(n={})).DEV="dev",a.PRODUCTION="prod";let i=()=>!0,o=()=>!i(),s=()=>i()&&"https://app.cantian.ai"===window.location.origin,l=()=>s()?"main":"dev"})

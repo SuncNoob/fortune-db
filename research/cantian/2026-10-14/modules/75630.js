@@ -1,0 +1,1 @@
+(function(e,t,a){a.d(t,{Y:function(){return r}});var i=a(80387);let r=async e=>await (0,i.J)("".concat("https://openapi.cantian.ai","/rest/users/consume-credit-for-chat-quota"),{requestInit:{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(e)},rawResponse:!0})})

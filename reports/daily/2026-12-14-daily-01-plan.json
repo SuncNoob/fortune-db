@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-12-14T06:14:15+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 11,
+      "tradition_slug": "saju",
+      "language": "ko",
+      "query": "사주 AI 운세 앱 공식",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "韩国四柱与民俗实践",
+      "verified_sites": 1,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 63,
+      "tradition_slug": "maya",
+      "language": "es",
+      "query": "calendario maya aplicación espiritual oficial",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "玛雅诸传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 33,
+      "tradition_slug": "celtic",
+      "language": "en",
+      "query": "Celtic pagan spirituality app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "凯尔特诸传统",
+      "verified_sites": 2,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 41,
+      "tradition_slug": "islam",
+      "language": "en",
+      "query": "Islamic AI Quran prayer app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "伊斯兰传统",
+      "verified_sites": 2,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 54,
+      "tradition_slug": "akan",
+      "language": "en",
+      "query": "Akan Nyame museum Ghana",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "阿坎诸传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-17T05:37:00+00:00"
+    },
+    {
+      "id": 76,
+      "tradition_slug": "aboriginal-australia",
+      "language": "en",
+      "query": "Aboriginal spirituality community authorized museum",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "澳大利亚原住民各社群（待细分）",
+      "verified_sites": 3,
+      "last_executed": "2026-10-18T01:05:25+00:00"
+    },
+    {
+      "id": 14,
+      "tradition_slug": "zen",
+      "language": "zh",
+      "query": "观音 菩萨 佛教 博物馆",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "禅宗与正念实践",
+      "verified_sites": 6,
+      "last_executed": "2026-10-18T01:05:25+00:00"
+    },
+    {
+      "id": 20,
+      "tradition_slug": "hindu",
+      "language": "en",
+      "query": "Hindu deities Ganesha Shiva official temple museum",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "印度教与吠陀占星",
+      "verified_sites": 6,
+      "last_executed": "2026-10-18T01:05:25+00:00"
+    },
+    {
+      "id": 25,
+      "tradition_slug": "western-astrology",
+      "language": "en",
+      "query": "AI astrology horoscope app official website",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "西方占星",
+      "verified_sites": 14,
+      "last_executed": "2026-10-22T02:28:35+00:00"
+    },
+    {
+      "id": 77,
+      "tradition_slug": "turkish-coffee",
+      "language": "tr",
+      "query": "Türk kahvesi fal yapay zeka uygulama resmi",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 5,
+      "last_executed": "2026-11-08T01:02:19+00:00"
+    },
+    {
+      "id": 8,
+      "tradition_slug": "chinese-folk",
+      "language": "zh",
+      "query": "妈祖 关帝 城隍 庙 官方 神祇",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "华人地方与民间信仰",
+      "verified_sites": 3,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 67,
+      "tradition_slug": "andean",
+      "language": "es",
+      "query": "Pachamama espiritual aplicación oficial",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "安第斯诸传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-17T05:37:00+00:00"
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 25,
+      "name": "AKO Māori",
+      "url": "https://ako.maori.nz/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 27,
+      "name": "Fincan",
+      "url": "https://fincan.ai/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 28,
+      "name": "Lumi",
+      "url": "https://tarotlumi.com/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    }
+  ]
+}

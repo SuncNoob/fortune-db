@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.d(t,{b:function(){return a}});var n=r(67294),a=globalThis?.document?n.useLayoutEffect:()=>{}})

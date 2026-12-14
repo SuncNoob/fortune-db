@@ -1,0 +1,10 @@
+{
+  "needs": [
+    {"slug":"settle-feelings","name_zh":"安顿情绪","description":"用简短练习、祈祷或记录整理当下感受。", "features":["meditation","prayer","journal","sleep-audio"]},
+    {"slug":"self-understanding","name_zh":"理解自己","description":"借助文化工具和提问认识自身想法。", "features":["birth-chart","tarot","iching","numerology","ai-dialogue","journal"]},
+    {"slug":"relationships","name_zh":"反思关系","description":"帮助表达和观察关系议题。", "features":["compatibility","tarot","journal"]},
+    {"slug":"daily-practice","name_zh":"建立日常仪式","description":"用提醒、历法和练习保持节律。", "features":["prayer","meditation","reminders","calendar","daily-guidance","qibla-prayer-times"]},
+    {"slug":"cultural-discovery","name_zh":"探索文化与神祇","description":"在来源和语境中学习传统及象征。", "features":["cultural-learning","sacred-texts","deity-knowledge","ifa-learning","runes","coffee-reading","omikuji"]},
+    {"slug":"belonging","name_zh":"寻找社群归属","description":"寻找与自己文化和兴趣相近的交流入口。", "features":["community"]}
+  ]
+}

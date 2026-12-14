@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-11-09T02:47:32+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 7,
+      "tradition_slug": "chinese-folk",
+      "language": "zh",
+      "query": "妈祖 在线 求签 应用 官网",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "华人地方与民间信仰",
+      "verified_sites": 2,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 47,
+      "tradition_slug": "zoroastrian",
+      "language": "en",
+      "query": "Zoroastrian prayer app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "琐罗亚斯德教",
+      "verified_sites": 1,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 61,
+      "tradition_slug": "haitian-vodou",
+      "language": "fr",
+      "query": "Vodou Haiti spiritual app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "海地 Vodou",
+      "verified_sites": 2,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 35,
+      "tradition_slug": "slavic",
+      "language": "ru",
+      "query": "славянские руны приложение гадание",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "斯拉夫诸传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 57,
+      "tradition_slug": "egypt",
+      "language": "en",
+      "query": "Egyptian deity spiritual app oracle official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "古埃及传统",
+      "verified_sites": 3,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    },
+    {
+      "id": 74,
+      "tradition_slug": "hawaiian",
+      "language": "en",
+      "query": "Pele Hawaiian deity official museum",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "夏威夷原住民传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-17T05:37:00+00:00"
+    },
+    {
+      "id": 16,
+      "tradition_slug": "tibetan-buddhism",
+      "language": "en",
+      "query": "Tara bodhisattva museum Tibetan Buddhism",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "藏传佛教",
+      "verified_sites": 3,
+      "last_executed": "2026-10-17T05:37:00+00:00"
+    },
+    {
+      "id": 19,
+      "tradition_slug": "hindu",
+      "language": "en",
+      "query": "Vedic astrology AI app official website",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "印度教与吠陀占星",
+      "verified_sites": 4,
+      "last_executed": "2026-10-17T05:37:00+00:00"
+    },
+    {
+      "id": 28,
+      "tradition_slug": "tarot",
+      "language": "en",
+      "query": "tarot card symbolism museum history",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "塔罗与雷诺曼",
+      "verified_sites": 10,
+      "last_executed": "2026-10-19T02:09:13+00:00"
+    },
+    {
+      "id": 78,
+      "tradition_slug": "turkish-coffee",
+      "language": "en",
+      "query": "coffee fortune telling app API official",
+      "purpose": "integration",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 5,
+      "last_executed": "2026-11-07T08:06:09+00:00"
+    },
+    {
+      "id": 6,
+      "tradition_slug": "daoism",
+      "language": "zh",
+      "query": "道教 三清 神祇 宫观 官网",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "道教",
+      "verified_sites": 1,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 49,
+      "tradition_slug": "mesopotamia",
+      "language": "en",
+      "query": "Mesopotamian mythology spiritual app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "古代两河流域传统",
+      "verified_sites": 1,
+      "last_executed": "2026-10-16T01:07:07+00:00"
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 23,
+      "name": "Jain App",
+      "url": "https://jainapp.com/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 25,
+      "name": "AKO Māori",
+      "url": "https://ako.maori.nz/",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 26,
+      "name": "Terreiro Oráculo IA e Axé",
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "last_seen_at": "2026-10-14T03:31:30+00:00"
+    }
+  ]
+}

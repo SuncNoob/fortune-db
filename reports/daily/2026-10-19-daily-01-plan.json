@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-10-19T02:01:05+00:00",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "id": 48,
+      "tradition_slug": "zoroastrian",
+      "language": "en",
+      "query": "Ahura Mazda official Zoroastrian museum",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "琐罗亚斯德教",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 60,
+      "tradition_slug": "afro-brazilian",
+      "language": "pt",
+      "query": "orixás Candomblé museu Brasil",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "巴西 Candomblé 与 Umbanda",
+      "verified_sites": 1,
+      "last_executed": null
+    },
+    {
+      "id": 29,
+      "tradition_slug": "norse",
+      "language": "en",
+      "query": "Norse rune divination app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "欧洲",
+      "name_zh": "北欧传统与符文",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 51,
+      "tradition_slug": "yoruba-ifa",
+      "language": "en",
+      "query": "Ifa app divination official website Yoruba",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "非洲",
+      "name_zh": "约鲁巴 Ifá 与 Òrìṣà",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 72,
+      "tradition_slug": "maori",
+      "language": "en",
+      "query": "Māori atua Te Ara creation traditions",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "大洋洲",
+      "name_zh": "毛利诸传统",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 3,
+      "tradition_slug": "bazi",
+      "language": "zh",
+      "query": "八字 紫微斗数 AI 应用 官网",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "东亚",
+      "name_zh": "八字与紫微斗数",
+      "verified_sites": 3,
+      "last_executed": null
+    },
+    {
+      "id": 17,
+      "tradition_slug": "theravada",
+      "language": "en",
+      "query": "Theravada Buddhist meditation app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "亚洲与全球",
+      "name_zh": "上座部佛教",
+      "verified_sites": 1,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 21,
+      "tradition_slug": "jain",
+      "language": "en",
+      "query": "Jain prayer learning app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "南亚",
+      "name_zh": "耆那教",
+      "verified_sites": 1,
+      "last_executed": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "id": 28,
+      "tradition_slug": "tarot",
+      "language": "en",
+      "query": "tarot card symbolism museum history",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "欧美与全球",
+      "name_zh": "塔罗与雷诺曼",
+      "verified_sites": 7,
+      "last_executed": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "id": 78,
+      "tradition_slug": "turkish-coffee",
+      "language": "en",
+      "query": "coffee fortune telling app API official",
+      "purpose": "integration",
+      "enabled": 1,
+      "region": "欧亚",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "verified_sites": 4,
+      "last_executed": "2026-10-17T05:37:00+00:00"
+    },
+    {
+      "id": 39,
+      "tradition_slug": "christian",
+      "language": "en",
+      "query": "Christian prayer meditation app official",
+      "purpose": "products",
+      "enabled": 1,
+      "region": "中东与全球",
+      "name_zh": "基督宗教",
+      "verified_sites": 2,
+      "last_executed": null
+    },
+    {
+      "id": 62,
+      "tradition_slug": "haitian-vodou",
+      "language": "fr",
+      "query": "lwa vodou musée Haïti",
+      "purpose": "entities",
+      "enabled": 1,
+      "region": "美洲",
+      "name_zh": "海地 Vodou",
+      "verified_sites": 1,
+      "last_executed": null
+    }
+  ],
+  "recheck_sites": [
+    {
+      "id": 18,
+      "name": "AI Ching / Life's GPS",
+      "url": "https://aiching.app/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 19,
+      "name": "Co–Star",
+      "url": "https://costarastrology.com/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    },
+    {
+      "id": 20,
+      "name": "VedAstro",
+      "url": "https://vedastro.org/",
+      "last_seen_at": "2026-10-14T03:08:00+00:00"
+    }
+  ]
+}

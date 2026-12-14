@@ -1,0 +1,93 @@
+{
+  "sites": [
+    {
+      "url": "https://nayi.net/en",
+      "name": "NanYi / YiMatrix（卜瓜）",
+      "kind": "consumer_app",
+      "summary": "传统易学工具系列，含八字与六爻 AI 解读。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "官方将结果定位为文化研究与娱乐。",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "source_key": "existing-source-44",
+      "traditions": [
+        "bazi",
+        "yi"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "",
+          "source_key": "existing-source-2"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "",
+          "source_key": "existing-source-2"
+        },
+        {
+          "slug": "iching",
+          "details": "",
+          "source_key": "existing-source-2"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-292b87a8920368986a1c",
+        "name": "NanYi / YiMatrix（卜瓜）",
+        "availability": "vendor_listed",
+        "context_notes": "",
+        "source_key": "existing-source-44"
+      },
+      "field_sources": {
+        "summary": "existing-source-2",
+        "ai_status": "existing-source-2",
+        "verification_status": "existing-source-44",
+        "languages": "existing-source-2",
+        "countries": "existing-source-2",
+        "platforms": "existing-source-2",
+        "pricing_notes": "existing-source-2",
+        "personal_data_notes": "existing-source-2",
+        "wellbeing_notes": "existing-source-2"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-2",
+      "url": "https://nayi.net/en",
+      "title": "NanYi 产品官网",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "厂商介绍八字排盘、六爻、梅花易数与 AI 解读，并展示 iOS、Android 下载入口。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "existing-source-44",
+      "url": "https://nayi.net/en",
+      "title": "NanYi 本轮复核",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:31:30+00:00",
+      "published_at": null,
+      "summary": "官网仍介绍八字、六爻工具及 AI 解读产品。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

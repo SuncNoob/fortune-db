@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://www.cultura.gob.ar/cosmovision-andina_7959/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.dpm.org.cn/collection/religion/232969.html",
+    "status": 200,
+    "final_url": "https://www.dpm.org.cn/collection/religion/232969.html",
+    "text_length": 1589,
+    "notes": "web 工具超时后使用直接 HTTP，取得可读的馆藏正文；未保存原文全文。"
+  },
+  {
+    "url": "https://museorojas.cultura.gob.ar/noticia/el-culto-de-la-pacha-mama/",
+    "tool": "web",
+    "status": 403,
+    "notes": "未用搜索摘要替代正文；Pachamama 改由可读的 Argentina.gob.ar 官方文章支持。"
+  },
+  {
+    "url": "https://www.quaibranly.fr/fr/expositions-evenements/au-musee/rendez-vous-du-salon-de-lecture-jacques-kerchache/details-de-levenement/e/lhistoire-dekplekendo-akati-33627",
+    "tool": "web",
+    "error": "Internal Error",
+    "notes": "只取得搜索标题线索，未取得正文；本轮不新增 Gou 实体。"
+  },
+  {
+    "url": "https://journals.openedition.org/actesbranly/213",
+    "tool": "web",
+    "error": "Anubis anti-bot challenge",
+    "notes": "未取得文章正文，未绕过校验。"
+  },
+  {
+    "url": "https://shinmeisha.or.jp/omikuji/draw.html",
+    "tool": "web",
+    "extracted_lines": 0,
+    "notes": "从官方 iframe 入口打开，工具无正文；不等于已实际抽签，也不据此把官方介绍页标成不可用。"
+  }
+]

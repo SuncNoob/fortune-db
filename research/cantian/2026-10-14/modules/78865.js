@@ -1,0 +1,1 @@
+(function(e,t,r){r.d(t,{Z:function(){return n}});let n=(0,r(31134).Z)("Check",[["path",{d:"M20 6 9 17l-5-5",key:"1gmf2c"}]])})

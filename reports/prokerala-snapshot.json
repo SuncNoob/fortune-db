@@ -1,0 +1,123 @@
+{
+  "sites": [
+    {
+      "url": "https://api.prokerala.com/",
+      "name": "Prokerala Astrology API",
+      "kind": "api_provider",
+      "summary": "占星与历法计算 API 候选供应商。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "API"
+      ],
+      "source_key": "existing-source-7",
+      "traditions": [
+        "hindu",
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "",
+          "source_key": "existing-source-7"
+        },
+        {
+          "slug": "calendar",
+          "details": "",
+          "source_key": "existing-source-7"
+        },
+        {
+          "slug": "compatibility",
+          "details": "",
+          "source_key": "existing-source-7"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "",
+          "source_key": "existing-source-7"
+        },
+        {
+          "slug": "numerology",
+          "details": "",
+          "source_key": "existing-source-7"
+        }
+      ],
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://apiorigin.prokerala.com/docs",
+          "auth_notes": "需开发者凭证；认证细节待接入时复核。",
+          "licensing_notes": "仅发现文档，未开通账户或试调接口；应按套餐与条款使用，训练权限未获许可。",
+          "source_key": "existing-source-7"
+        }
+      ],
+      "product": {
+        "key": "product-4f2b0d90eeaf9e327e0e",
+        "name": "Prokerala Astrology API",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-7"
+      },
+      "field_sources": {
+        "summary": "existing-source-7",
+        "ai_status": "existing-source-7",
+        "verification_status": "existing-source-7",
+        "languages": "existing-source-7",
+        "countries": "existing-source-7",
+        "platforms": "existing-source-7",
+        "pricing_notes": "existing-source-7",
+        "personal_data_notes": "existing-source-7",
+        "wellbeing_notes": "existing-source-7"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-7",
+      "url": "https://apiorigin.prokerala.com/docs",
+      "title": "Prokerala Astrology API 文档",
+      "publisher": "",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "接口目录包括吠陀和西方占星、合盘、历法、数字命理与报告。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "existing-source-8",
+      "url": "https://apiorigin.prokerala.com/getting-started",
+      "title": "Prokerala 接入指南",
+      "publisher": "",
+      "source_kind": "api_docs",
+      "access_status": "search_only",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "提供示例客户端与 OpenAPI 规范；文档说明 OAuth 客户端凭证方式。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "existing-source-9",
+      "url": "https://client-api.prokerala.com/tos",
+      "title": "Prokerala API 服务条款",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "服务条款限定调用与展示用途，列出采集、重分发和竞争服务相关限制。",
+      "training_rights": "restricted",
+      "rights_notes": "API 数据用途有限制；未取得用于竞争数据库或训练的书面许可。"
+    }
+  ]
+}

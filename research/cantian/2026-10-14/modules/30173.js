@@ -1,0 +1,1 @@
+(function(e,t,n){"use strict";n.d(t,{M:function(){return a}});var i=n(80387);let a=async(e,t)=>await (0,i.J)("".concat("https://openapi.cantian.ai","/rest/agents/cantian-skills/search"),{authMode:null==t?void 0:t.authMode,requestInit:{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(e)}})})

@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552064",
+    "checked_at": "2026-10-16T01:06:43+00:00",
+    "http_status": 200,
+    "sample": {
+      "objectID": 552064,
+      "title": "Isis with Horus",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/552064",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/DP236817.jpg",
+      "department": "Egyptian Art",
+      "objectDate": "332–30 BCE"
+    },
+    "passed": true
+  },
+  {
+    "url": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=Isis&limit=1",
+    "checked_at": "2026-10-16T01:06:43+00:00",
+    "http_status": 200,
+    "sample": {
+      "total": 397,
+      "objectIDs": [
+        551324
+      ]
+    },
+    "passed": true
+  }
+]

@@ -1,0 +1,2917 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Echo Islands Play</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Echo Islands Play" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Echo Islands Play&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 16px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans:
+    -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;,
+    Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;,
+    &quot;Segoe UI Symbol&quot;;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 8px);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 2);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-weight: var(--font-weight-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+  text-underline-offset: 2px;
+  font-weight: inherit;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+.table {
+  font-family: var(--font-sans);
+}
+
+h1 {
+  font-size: calc(var(--font-size-base) * 1.5);
+  line-height: 1.3333333333;
+}
+
+h2 {
+  font-size: calc(var(--font-size-base) * 1.25);
+  line-height: 1.4;
+}
+h3 {
+  font-size: calc(var(--font-size-base) * 1.125);
+  line-height: 1.5555555556;
+}
+h4 {
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+}
+h5,
+h6 {
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong,
+th {
+  font-weight: 600;
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+pre,
+pre code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: calc(var(--font-size-base) * 0.875);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-family: var(--font-sans);
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 5%, transparent);
+}
+.table :is(th, td):not(:last-child) {
+  padding-inline-end: calc(var(--font-size-base) * 1.5);
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead :is(th, td) {
+  border-bottom-color: var(--border-strong, var(--input));
+  padding-block: calc(var(--font-size-base) / 2);
+  line-height: var(--font-size-base);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+.table tbody :is(th, td) {
+  padding-block: calc(var(--font-size-base) * 0.625);
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 8px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+.widget {
+  min-width: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  box-shadow: 0 0 0 0.5px var(--border-strong, var(--border));
+  color: var(--foreground);
+  background: var(--background);
+}
+
+#widget &gt; :not(.card, .widget, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  border: 1px solid var(--border);
+  corner-shape: var(--corner-shape);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-sans);
+  padding: 5px 12px;
+  border-color: color-mix(
+    in oklab,
+    light-dark(var(--primary-foreground), var(--foreground)) 5%,
+    transparent
+  );
+  border-radius: var(--radius-2xl);
+  color: light-dark(var(--primary-foreground), var(--foreground));
+  background: light-dark(var(--foreground), var(--popover));
+  box-shadow: 0 8px 18px rgb(15 23 42 / 20%);
+  letter-spacing: -0.15px;
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  color: color-mix(in srgb, var(--foreground) 40%, var(--muted-foreground));
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-family: var(--font-sans);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1;
+}
+
+small,
+.text-small {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+/* Match inline alignment without overriding a containing flex or grid layout. */
+.btn,
+.nav-link,
+.form-control,
+.form-select,
+.form-range,
+.form-check {
+  vertical-align: middle;
+}
+
+.btn,
+.nav-link {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: inherit;
+  font-family: var(--font-sans);
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  border-color: transparent;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.btn {
+  border-color: var(--border);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover {
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.btn-primary {
+  border-color: var(--border);
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: border-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: border-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--muted-foreground);
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+/* Shared preview chrome; product styles stay inside each variant. */
+.viz-dotted-background {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--foreground) 14%, transparent) 0.8px,
+    transparent 0.8px
+  );
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.viz-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.viz-carousel:has(&gt; .viz-carousel-controls) {
+  min-height: calc(60px + var(--viz-carousel-picker-height, 0px));
+  padding-bottom: 60px;
+}
+
+.viz-carousel &gt; [data-variant][hidden] {
+  display: none !important;
+}
+
+.viz-carousel &gt; [data-variant] {
+  isolation: isolate;
+}
+
+.viz-carousel-controls {
+  --viz-carousel-hover: light-dark(
+    color-mix(in srgb, var(--foreground) 5.4%, transparent),
+    color-mix(in srgb, var(--foreground) 7.8%, transparent)
+  );
+  position: absolute;
+  z-index: 2;
+  bottom: 8px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  /* Leave room for the host&#x27;s design-controls launcher at the trailing edge. */
+  max-width: calc(100% - 96px);
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  /* Match the settings dropdown chrome independently of the content font size. */
+  font-size: 13px;
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+  transform: translateX(-50%);
+  user-select: none;
+}
+
+/* Keep authored mockup button styles out of the shared carousel chrome. */
+.viz-carousel-controls button,
+.viz-carousel-picker &gt; summary {
+  display: flex !important;
+  height: auto !important;
+  min-height: 30px;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px;
+  padding: 0 6px !important;
+  -webkit-app-region: no-drag;
+  border: 0 !important;
+  border-radius: 14px !important;
+  color: inherit !important;
+  background: transparent !important;
+  font: inherit !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-picker &gt; summary {
+  position: relative;
+  isolation: isolate;
+}
+
+.viz-carousel-controls &gt; button {
+  --icon-size: 16px;
+  width: 30px !important;
+  padding: 0 !important;
+}
+
+.viz-carousel-picker &gt; summary {
+  padding-inline: 12px !important;
+}
+
+.viz-carousel-controls .viz-carousel-caret {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin: 0;
+  color: inherit;
+  transform: rotate(180deg);
+}
+
+.viz-carousel-controls &gt; button &gt; svg,
+.viz-carousel-controls .viz-carousel-caret,
+.viz-carousel-count {
+  opacity: 0.5;
+}
+
+.viz-carousel-controls &gt; button::before,
+.viz-carousel-picker &gt; summary::before {
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  border-radius: 12px;
+  content: &quot;&quot;;
+  pointer-events: none;
+}
+
+.viz-carousel-controls &gt; button:hover::before,
+.viz-carousel-picker &gt; summary:hover::before {
+  background: var(--viz-carousel-hover);
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-controls [data-lucide],
+.viz-carousel-controls .lucide {
+  flex-shrink: 0;
+}
+
+.viz-carousel-picker {
+  min-width: 0;
+}
+
+.viz-carousel-picker &gt; summary {
+  min-width: 0;
+  list-style: none;
+}
+
+.viz-carousel-picker &gt; summary::-webkit-details-marker {
+  display: none;
+}
+
+.viz-carousel-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.viz-carousel-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viz-carousel-options {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  left: 0;
+  display: flex;
+  max-height: 240px;
+  flex-direction: column;
+  gap: 2px;
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--background);
+  box-shadow: 0 4px 12px light-dark(rgb(0 0 0 / 6%), rgb(0 0 0 / 25%));
+}
+
+.viz-carousel-options &gt; button {
+  border-radius: max(0px, calc(var(--radius-lg) - 5px)) !important;
+  width: 100% !important;
+  min-height: 28px;
+  justify-content: flex-start !important;
+  padding: 4px 8px !important;
+  font-size: var(--font-size-small) !important;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.viz-carousel-options &gt; [aria-current=&quot;true&quot;],
+.viz-carousel-options &gt; button:hover {
+  background: var(--viz-carousel-hover) !important;
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: calc(4px + var(--control-spacing, 12px) / 2);
+  border-color: var(--input);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--popover) 96%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.4285714286;
+}
+.form-control:is(
+  [type=&quot;file&quot;],
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;],
+  [type=&quot;color&quot;]
+) {
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  line-height: 18px;
+}
+.form-control:is(
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;]
+) {
+  padding-inline: var(--control-spacing, 12px);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+  padding: 0;
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+  min-height: calc(10px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  margin-inline-end: var(--control-spacing, 12px);
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  resize: vertical;
+  min-height: 96px;
+  padding: 8px 10px;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: none;
+}
+.form-control:disabled {
+  color: var(--muted-foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  opacity: 1;
+}
+.form-control[aria-invalid=&quot;true&quot;] {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--red) 20%, transparent);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  margin: 0;
+  /* The secondary icon role is 14px at compact density and 16px at web density. */
+  --icon-size: calc(10px + var(--control-spacing, 12px) / 2);
+  /* Settings dropdowns retain a 12px inset and a 4px text-to-chevron gap. */
+  padding: 0 calc(16px + var(--icon-size)) 0 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(
+      45deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    ),
+    linear-gradient(
+      135deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    );
+  background-position:
+    calc(100% - 12px - var(--icon-size) / 2) 50%,
+    calc(100% - 12px - var(--icon-size) * 0.18) 50%;
+  background-repeat: no-repeat;
+  background-size: calc(var(--icon-size) * 0.32) calc(var(--icon-size) * 0.32);
+  cursor: var(--cursor-interaction, default);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.form-select option {
+  color: var(--popover-foreground);
+  background-color: var(--popover);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.form-select:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+.form-select:disabled {
+  opacity: 0.4;
+}
+
+.form-check {
+  display: flex;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  corner-shape: round;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  width: calc(10px + var(--control-spacing, 12px) / 2);
+  height: calc(10px + var(--control-spacing, 12px) / 2);
+  border-color: var(--border-strong, var(--input));
+  border-radius: calc(var(--radius-sm) / 2);
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:is(:checked, :indeterminate) {
+  border-color: var(--border-strong, var(--input));
+  background-color: color-mix(in srgb, var(--popover) 96%, transparent);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+  background-color: var(--foreground);
+}
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:indeterminate::before {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 65%;
+  height: 6.65%;
+  margin: auto;
+  border-radius: var(--radius-full);
+  background: var(--foreground);
+  mask: none;
+  content: &quot;&quot;;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  border-radius: var(--radius-full);
+  width: 16px;
+  height: 16px;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--input);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 0;
+  background: radial-gradient(
+    circle,
+    var(--primary-foreground) 0 3px,
+    var(--foreground) 3px
+  );
+  box-shadow: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:focus-visible {
+  border-color: var(--ring);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;radio&quot;]:disabled,
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;radio&quot;]:disabled
+  + .form-check-label {
+  opacity: 0.5;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+  border-color: #fff;
+  background: #fff;
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--blue);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+  outline: none;
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  accent-color: var(--primary);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  outline: none;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: transparent;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  margin-top: -9px;
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Outline the native track and thumb, preserving the larger input hit area. */
+.form-range:focus-visible::-webkit-slider-runnable-track {
+  outline: 2px auto Highlight;
+  outline-color: -webkit-focus-ring-color;
+}
+
+.form-range::-moz-range-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+.form-range:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--blue);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline-offset: 2px;
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.viz-carousel-controls :is(button, summary):focus-visible {
+  outline: 2px solid var(--ring) !important;
+  outline-offset: 2px !important;
+}
+
+/* Web recipes are the default, including on renderers without inline style queries. */
+@supports (border-radius: if(style(--corner-shape: round): 1px; else: 2px)) {
+  /* Match the host&#x27;s proportional text-sm scale at every text preference. */
+  .tooltip,
+  .viz-badge,
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 14 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 13 / 14), 1px)
+    );
+  }
+
+  .btn,
+  .nav-link,
+  .form-select {
+    border-radius: if(
+      style(--corner-shape: round): var(--radius-full); else: var(--radius-lg)
+    );
+  }
+
+  .form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+    border-radius: if(
+      style(--corner-shape: round): calc(var(--radius-sm) / 2);
+        else: calc(var(--radius-lg) * 0.4)
+    );
+  }
+
+  .tooltip {
+    font-weight: if(
+      style(--corner-shape: round): 600; else: var(--font-weight-normal)
+    );
+  }
+}
+
+@media (pointer: coarse) {
+  .viz-carousel:has(&gt; .viz-carousel-controls) {
+    min-height: calc(76px + var(--viz-carousel-picker-height, 0px));
+    padding-bottom: 76px;
+  }
+
+  .btn,
+  .nav-link,
+  .viz-carousel-controls button,
+  .viz-carousel-picker &gt; summary,
+  .form-control,
+  .form-select {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+  .form-control:is(
+    [type=&quot;file&quot;],
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;week&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;color&quot;]
+  ) {
+    height: 44px;
+    min-height: 44px;
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;div id=&quot;echo-islands-play&quot; class=&quot;echo-game&quot; aria-label=&quot;回声群岛互动体验&quot;&gt;
+  &lt;header class=&quot;echo-topbar&quot;&gt;
+    &lt;div class=&quot;echo-brand&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;✦&lt;/span&gt; 回声群岛 &lt;span class=&quot;echo-prototype&quot;&gt;玩法试游&lt;/span&gt;&lt;/div&gt;
+    &lt;button class=&quot;echo-soft cursor-interaction&quot; data-action=&quot;sound&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;音效关闭&lt;/button&gt;
+  &lt;/header&gt;
+  &lt;div class=&quot;echo-hud&quot;&gt;&lt;span data-part=&quot;chapter&quot;&gt;选一座岛，故事就开始了&lt;/span&gt;&lt;span data-part=&quot;collection&quot;&gt;口袋里还没有星种&lt;/span&gt;&lt;/div&gt;
+  &lt;main class=&quot;echo-stage&quot;&gt;
+    &lt;div class=&quot;echo-world&quot; data-world=&quot;storm&quot; data-effect=&quot;none&quot; role=&quot;region&quot; aria-label=&quot;可触摸星门和旅伴的冒险场景&quot;&gt;
+      &lt;div class=&quot;echo-stars&quot; aria-hidden=&quot;true&quot;&gt;✧ &lt;span&gt;·&lt;/span&gt; ✦ &lt;span&gt;·&lt;/span&gt; ✧&lt;/div&gt;
+      &lt;div class=&quot;echo-moon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;echo-cloud echo-cloud-a&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;&lt;div class=&quot;echo-cloud echo-cloud-b&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;echo-island echo-island-back&quot; aria-hidden=&quot;true&quot;&gt;&lt;div class=&quot;echo-tree&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;div class=&quot;echo-island echo-island-front&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;echo-door cursor-interaction&quot; data-action=&quot;touch-door&quot; aria-label=&quot;走进星门&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;✧&lt;/span&gt;&lt;/button&gt;&lt;div class=&quot;echo-tree echo-tree-small&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;div class=&quot;echo-bridge&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;echo-shelter&quot; aria-hidden=&quot;true&quot;&gt;&lt;span&gt;⌂&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&quot;echo-shared-light&quot; aria-hidden=&quot;true&quot;&gt;✦&lt;span&gt;✦&lt;/span&gt;&lt;/div&gt;
+      &lt;button type=&quot;button&quot; class=&quot;echo-familiar cursor-interaction&quot; data-action=&quot;familiar&quot; aria-label=&quot;找旅伴说句话&quot;&gt;&lt;span aria-hidden=&quot;true&quot; class=&quot;echo-familiar-face&quot;&gt;◕&lt;/span&gt;&lt;span aria-hidden=&quot;true&quot;&gt;✦&lt;/span&gt;&lt;/button&gt;
+      &lt;div class=&quot;echo-ground-caption&quot; data-part=&quot;scene-caption&quot;&gt;风把三座小岛吹到了你面前。&lt;/div&gt;
+      &lt;div class=&quot;echo-new-seed&quot; aria-hidden=&quot;true&quot;&gt;✦&lt;/div&gt;
+      &lt;div class=&quot;echo-garden&quot; data-part=&quot;garden&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;section class=&quot;echo-console&quot; aria-label=&quot;旅程操作&quot;&gt;
+      &lt;div class=&quot;echo-step-line&quot;&gt;&lt;span data-part=&quot;step&quot;&gt;启程&lt;/span&gt;&lt;div class=&quot;echo-step-dots&quot; data-part=&quot;step-dots&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;h2 data-part=&quot;heading&quot;&gt;你想先去哪儿？&lt;/h2&gt;
+      &lt;p class=&quot;echo-one-line&quot; data-part=&quot;prompt&quot;&gt;选一座岛，跟着一点好奇心走。&lt;/p&gt;
+      &lt;div data-part=&quot;actions&quot; class=&quot;echo-actions&quot;&gt;
+        &lt;button type=&quot;button&quot; class=&quot;echo-world-choice cursor-interaction&quot; data-action=&quot;world&quot; data-value=&quot;storm&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;ϟ&lt;/span&gt;&lt;span&gt;雷声小径&lt;small&gt;听回声 · 接星火&lt;/small&gt;&lt;/span&gt;&lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/button&gt;
+        &lt;button type=&quot;button&quot; class=&quot;echo-world-choice cursor-interaction&quot; data-action=&quot;world&quot; data-value=&quot;lake&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;≈&lt;/span&gt;&lt;span&gt;镜湖夜航&lt;small&gt;寻一束光 · 留一条路&lt;/small&gt;&lt;/span&gt;&lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/button&gt;
+        &lt;button type=&quot;button&quot; class=&quot;echo-world-choice cursor-interaction&quot; data-action=&quot;world&quot; data-value=&quot;garden&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;✿&lt;/span&gt;&lt;span&gt;星牌温室&lt;small&gt;翻开符号 · 种一个念头&lt;/small&gt;&lt;/span&gt;&lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;p class=&quot;echo-feedback&quot; data-part=&quot;feedback&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+      &lt;div class=&quot;echo-narrative&quot; data-part=&quot;narrative&quot; hidden&gt;&lt;/div&gt;
+      &lt;div class=&quot;echo-secondary-actions&quot; data-part=&quot;secondary&quot;&gt;&lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer class=&quot;echo-bottom&quot;&gt;&lt;span data-part=&quot;bottom&quot;&gt;一次选择，一点新变化。&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;echo-text-button cursor-interaction&quot; data-action=&quot;map&quot;&gt;回到群岛&lt;/button&gt;&lt;/footer&gt;
+&lt;/div&gt;
+&lt;style&gt;
+#echo-islands-play {
+  --eg-bg:light-dark(#f9f5eb,#111f26); --eg-panel:light-dark(#fffdf7,#1a2b32); --eg-ink:light-dark(#253d3e,#eef5ef);
+  --eg-muted:light-dark(#647477,#b5c6c7); --eg-line:light-dark(#dfdfd1,#3b5054); --eg-primary:light-dark(#22534e,#c7e6db);
+  --eg-on-primary:light-dark(#fffdf3,#13382e); --eg-gold:light-dark(#b18134,#e5c782); --eg-soft:light-dark(#eeeede,#2e4244);
+  font-family:ui-sans-serif,system-ui,&quot;Microsoft YaHei&quot;,sans-serif; color:var(--eg-ink); background:var(--eg-bg);
+  border:1px solid var(--eg-line); border-radius:22px; overflow:hidden; width:100%; box-sizing:border-box;
+}
+#echo-islands-play * {box-sizing:border-box}
+#echo-islands-play button {font:inherit;color:inherit;touch-action:manipulation}
+#echo-islands-play .echo-topbar {display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 24px 14px;padding-right:110px;flex-wrap:wrap}
+#echo-islands-play .echo-brand {font-size:20px;font-weight:600;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#echo-islands-play .echo-brand&gt;span:first-child {color:var(--eg-gold)}
+#echo-islands-play .echo-prototype {font-size:11px;font-weight:400;color:var(--eg-muted);border:1px solid var(--eg-line);border-radius:20px;padding:3px 8px}
+#echo-islands-play .echo-soft {background:transparent;border:1px solid var(--eg-line);border-radius:20px;font-size:12px;padding:8px 13px;min-height:36px}
+#echo-islands-play .echo-hud {display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--eg-muted);padding:0 24px 18px}
+#echo-islands-play .echo-stage {display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:0;border-block:1px solid var(--eg-line)}
+#echo-islands-play .echo-world {position:relative;min-height:430px;overflow:hidden;isolation:isolate;background:linear-gradient(165deg,light-dark(#d8e5db,#1d3843),light-dark(#e9eee1,#284b48) 55%,light-dark(#d3e0cc,#28413a));--island-top:light-dark(#82ac8b,#557d66);--island-rock:light-dark(#657e75,#314d48)}
+#echo-islands-play .echo-world[data-world=&quot;lake&quot;] {background:linear-gradient(155deg,light-dark(#dfe4ee,#263342),light-dark(#ece6ee,#434359) 60%,light-dark(#d8dbe3,#30424a));--island-top:light-dark(#a2a9bc,#696d88);--island-rock:light-dark(#7d8096,#41495f)}
+#echo-islands-play .echo-world[data-world=&quot;garden&quot;] {background:linear-gradient(155deg,light-dark(#e9e2c9,#403a2c),light-dark(#ecebcf,#454b34) 55%,light-dark(#d8dfbd,#364536));--island-top:light-dark(#a4b17b,#829766);--island-rock:light-dark(#8d9671,#455742)}
+#echo-islands-play .echo-stars {position:absolute;inset:34px 22px auto;display:flex;justify-content:space-around;gap:17px;color:light-dark(#799696,#9abec1);font-size:20px}
+#echo-islands-play .echo-stars span {opacity:.55}
+#echo-islands-play .echo-moon {position:absolute;right:48px;top:68px;width:43px;height:43px;border-radius:50%;background:light-dark(#fdf8df,#e2d6a3);box-shadow:0 0 35px light-dark(#fff8e9,#d7c77a30)}
+#echo-islands-play .echo-cloud {position:absolute;width:115px;height:22px;border-radius:70%;background:light-dark(#f7faf199,#97b0b226)}
+#echo-islands-play .echo-cloud-a {top:105px;left:19px;transform:rotate(-7deg)}
+#echo-islands-play .echo-cloud-b {top:155px;right:-18px;transform:rotate(4deg)}
+#echo-islands-play .echo-island {position:absolute;border-radius:52% 43% 15% 15%;background:var(--island-top);box-shadow:inset 0 -19px 0 var(--island-rock);transform:rotate(-4deg)}
+#echo-islands-play .echo-island-back {top:158px;right:25px;width:132px;height:66px;opacity:.65}
+#echo-islands-play .echo-island-front {top:255px;left:17%;width:205px;max-width:65%;height:92px;transition:transform .45s ease}
+#echo-islands-play .echo-door {position:absolute;left:38%;top:-89px;width:63px;height:106px;border-radius:45px 45px 0 0;border:8px solid light-dark(#d4ccab,#817c65);background:linear-gradient(0deg,light-dark(#92c7be,#60a599),light-dark(#e2efce,#ccdfb3));display:grid;place-items:center;color:light-dark(#eaffcf,#effada);font-size:26px;box-shadow:0 0 29px light-dark(#c3e4ae77,#c3e4ae33);transition:box-shadow .35s,filter .35s}
+#echo-islands-play .echo-tree {position:absolute;left:22px;top:-33px;width:34px;height:43px;border-radius:50% 50% 42% 38%;background:light-dark(#567e60,#69846e);box-shadow:0 9px 0 -12px light-dark(#48534d,#abc5ae)}
+#echo-islands-play .echo-tree:after {content:&quot;&quot;;position:absolute;left:15px;top:28px;width:4px;height:26px;background:light-dark(#69715e,#7f8b73)}
+#echo-islands-play .echo-tree-small {left:auto;right:18px;top:-34px;transform:scale(.8)}
+#echo-islands-play .echo-familiar {position:absolute;left:11%;top:217px;width:45px;height:53px;padding:0;border:0;background:light-dark(#fff5d8,#e6d6b1);border-radius:40% 40% 36% 36%;color:#364940;display:flex;justify-content:center;align-items:center;font-size:27px;transform:rotate(-10deg);transition:transform .5s ease}
+#echo-islands-play .echo-familiar:before,#echo-islands-play .echo-familiar:after {content:&quot;&quot;;position:absolute;top:-9px;width:15px;height:21px;background:inherit;border-radius:9px 9px 0 0}
+#echo-islands-play .echo-familiar:before {left:3px;transform:rotate(-22deg)}
+#echo-islands-play .echo-familiar:after {right:3px;transform:rotate(22deg)}
+#echo-islands-play .echo-familiar span {position:absolute;right:-12px;top:10px;font-size:14px;color:var(--eg-gold)}
+#echo-islands-play .echo-familiar span.echo-familiar-face {position:static;color:#364940;font-size:27px}
+#echo-islands-play .echo-ground-caption {position:absolute;bottom:26px;inset-inline:25px;text-align:center;color:light-dark(#3a615c,#d6e6db);font-size:13px}
+#echo-islands-play .echo-bridge {position:absolute;left:54%;top:235px;width:35%;height:18px;border-top:7px dashed light-dark(#fff1b0,#e7cd8e);transform:rotate(-27deg) scaleX(0);transform-origin:left;transition:transform .7s ease;opacity:0}
+#echo-islands-play .echo-world[data-effect=&quot;forward&quot;] .echo-bridge {transform:rotate(-27deg) scaleX(1);opacity:1}
+#echo-islands-play .echo-shared-light {position:absolute;left:48%;top:198px;color:light-dark(#bc8730,#f5d887);font-size:26px;opacity:0;transform:translateY(15px);transition:transform .65s,opacity .5s}
+#echo-islands-play .echo-shared-light span {position:absolute;left:63px;top:-35px;font-size:20px}
+#echo-islands-play .echo-world[data-effect=&quot;share&quot;] .echo-shared-light {opacity:1;transform:translateY(0)}
+#echo-islands-play .echo-shelter {position:absolute;left:16%;top:205px;font-size:75px;line-height:1;color:light-dark(#fff0bb,#e6ce9c);opacity:0;transform:scale(.3);transition:transform .6s,opacity .45s}
+#echo-islands-play .echo-world[data-effect=&quot;rest&quot;] .echo-shelter {opacity:1;transform:scale(1)}
+#echo-islands-play .echo-world[data-effect=&quot;rest&quot;] .echo-familiar {transform:translate(17px,13px) rotate(0)}
+#echo-islands-play .echo-world.is-lit .echo-door {box-shadow:0 0 42px light-dark(#d9eeaabb,#d9eeaa77);filter:brightness(1.15)}
+#echo-islands-play .echo-new-seed {position:absolute;left:55%;top:175px;font-size:39px;color:light-dark(#bb8d33,#f5dfa0);opacity:0;transform:scale(.2);transition:transform .6s,opacity .4s}
+#echo-islands-play .echo-world.has-seed .echo-new-seed {opacity:1;transform:scale(1)}
+#echo-islands-play .echo-garden {position:absolute;left:14px;right:14px;bottom:55px;display:flex;justify-content:center;gap:15px;flex-wrap:wrap;max-height:68px;overflow:hidden}
+#echo-islands-play .echo-garden span {color:light-dark(#32664d,#c1e0ac);font-size:26px}
+#echo-islands-play .echo-console {background:var(--eg-panel);padding:27px 27px 22px;min-width:0;display:flex;flex-direction:column;justify-content:flex-start}
+#echo-islands-play .echo-step-line {display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--eg-muted);font-size:11px;margin-bottom:21px}
+#echo-islands-play .echo-step-dots {display:flex;gap:5px}
+#echo-islands-play .echo-step-dots i {display:block;width:5px;height:5px;border-radius:50%;background:var(--eg-line)}
+#echo-islands-play .echo-step-dots i.on {background:var(--eg-gold)}
+#echo-islands-play h2 {font-size:24px;line-height:1.4;margin:0 0 10px;font-weight:500;letter-spacing:.025em}
+#echo-islands-play .echo-one-line {font-size:14px;line-height:1.65;margin:0 0 21px;color:var(--eg-muted);min-height:22px}
+#echo-islands-play .echo-actions {display:flex;flex-direction:column;gap:10px}
+#echo-islands-play .echo-world-choice {display:flex;width:100%;align-items:center;text-align:left;gap:14px;padding:14px 15px;border:1px solid var(--eg-line);background:var(--eg-bg);border-radius:12px;min-height:68px;transition:transform .18s,background .2s}
+#echo-islands-play .echo-world-choice:hover {transform:translateX(3px);background:var(--eg-soft)}
+#echo-islands-play .echo-world-choice&gt;span:first-child {font-size:23px;color:var(--eg-gold);width:22px;text-align:center;flex:none}
+#echo-islands-play .echo-world-choice&gt;span:nth-child(2) {flex:1;font-size:14px}
+#echo-islands-play .echo-world-choice small {font-size:11px;display:block;color:var(--eg-muted);margin-top:5px}
+#echo-islands-play .echo-primary {background:var(--eg-primary);color:var(--eg-on-primary);border:0;border-radius:11px;padding:13px 17px;min-height:44px;width:100%;font-size:14px}
+#echo-islands-play .echo-primary:disabled {opacity:.45}
+#echo-islands-play .echo-chimes {display:flex;gap:10px;margin:11px 0 6px}
+#echo-islands-play .echo-chime {flex:1;min-width:0;min-height:95px;border-radius:45% 45% 25% 25%;border:1px solid var(--eg-line);background:var(--eg-bg);color:var(--eg-muted);position:relative;transition:transform .16s,background .16s,color .16s}
+#echo-islands-play .echo-chime span {display:block;font-size:28px;line-height:1.4}
+#echo-islands-play .echo-chime small {font-size:11px}
+#echo-islands-play .echo-chime.is-ringing {background:var(--eg-primary);color:var(--eg-on-primary);transform:translateY(-6px)}
+#echo-islands-play .echo-chime:disabled {opacity:.7}
+#echo-islands-play .echo-rhythm {display:flex;justify-content:center;gap:7px;margin:5px 0 8px}
+#echo-islands-play .echo-rhythm span {width:13px;height:13px;border-radius:50%;background:var(--eg-line);transition:background .2s,transform .2s}
+#echo-islands-play .echo-rhythm span.filled {background:var(--eg-gold);transform:scale(1.05)}
+#echo-islands-play .echo-deck {display:flex;gap:9px;margin-block:12px 16px}
+#echo-islands-play .echo-card {flex:1;min-width:0;border:1px solid var(--eg-line);border-radius:12px;min-height:132px;background:var(--eg-bg);display:grid;place-content:center;gap:9px;transition:transform .35s,background .35s}
+#echo-islands-play .echo-card span {font-size:32px;color:var(--eg-gold)}
+#echo-islands-play .echo-card small {font-size:11px}
+#echo-islands-play .echo-card:hover {transform:translateY(-6px) rotate(-3deg)}
+#echo-islands-play .echo-card[aria-pressed=&quot;true&quot;] {background:var(--eg-primary);color:var(--eg-on-primary);transform:translateY(-8px)}
+#echo-islands-play .echo-card[aria-pressed=&quot;true&quot;] span {color:var(--eg-on-primary)}
+#echo-islands-play .echo-response {text-align:left;min-height:49px;padding:13px 14px;border:1px solid var(--eg-line);border-radius:10px;background:var(--eg-bg);display:flex;justify-content:space-between;gap:8px;font-size:14px}
+#echo-islands-play .echo-response:hover {background:var(--eg-soft)}
+#echo-islands-play .echo-feedback {font-size:12px;line-height:1.6;color:var(--eg-gold);min-height:19px;margin:15px 0 5px}
+#echo-islands-play .echo-narrative {border-left:2px solid var(--eg-gold);padding-left:13px;font-size:13px;line-height:1.85;color:var(--eg-ink);margin-top:10px}
+#echo-islands-play .echo-narrative p {margin:0 0 10px}
+#echo-islands-play .echo-narrative a {color:var(--eg-primary)}
+#echo-islands-play .echo-secondary-actions {display:flex;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:16px}
+#echo-islands-play .echo-text-button {border:0;background:transparent;padding:8px 0;min-height:32px;color:var(--eg-muted);font-size:12px;text-decoration:underline;text-underline-offset:4px}
+#echo-islands-play .echo-bottom {padding:14px 24px;display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:11px;color:var(--eg-muted);flex-wrap:wrap}
+#echo-islands-play .echo-collection-card {padding:18px 15px;background:var(--eg-bg);border:1px solid var(--eg-line);border-radius:13px;text-align:center}
+#echo-islands-play .echo-collection-card&gt;span {font-size:35px;color:var(--eg-gold);display:block;margin-bottom:10px}
+#echo-islands-play .echo-collection-card strong {font-size:15px;font-weight:500;display:block}
+#echo-islands-play .echo-collection-card small {display:block;font-size:11px;color:var(--eg-muted);margin-top:8px}
+@media(max-width:620px) {
+  #echo-islands-play .echo-stage {grid-template-columns:1fr}
+  #echo-islands-play .echo-world {min-height:275px}
+  #echo-islands-play .echo-island-front {top:158px;left:34%;width:175px;height:72px}
+  #echo-islands-play .echo-island-back {top:103px;right:17px;width:105px;height:54px}
+  #echo-islands-play .echo-door {width:47px;height:79px;top:-66px;border-width:6px}
+  #echo-islands-play .echo-familiar {top:138px;left:19%;width:44px;height:48px;font-size:23px}
+  #echo-islands-play .echo-stars {top:20px;font-size:17px}
+  #echo-islands-play .echo-moon {top:36px;right:49px;width:33px;height:33px}
+  #echo-islands-play .echo-cloud-a {top:69px}
+  #echo-islands-play .echo-cloud-b {top:125px}
+  #echo-islands-play .echo-ground-caption {bottom:14px;font-size:12px}
+  #echo-islands-play .echo-console {padding:24px 22px 20px}
+  #echo-islands-play .echo-bridge {top:146px;left:58%;width:24%}
+  #echo-islands-play .echo-shared-light {top:109px;left:49%}
+  #echo-islands-play .echo-shelter {top:124px;left:23%;font-size:56px}
+  #echo-islands-play .echo-new-seed {top:91px;left:54%;font-size:30px}
+  #echo-islands-play .echo-garden {bottom:40px}
+  #echo-islands-play .echo-topbar {padding-left:20px;padding-right:100px;gap:12px}
+  #echo-islands-play .echo-hud {padding-inline:20px}
+  #echo-islands-play h2 {font-size:22px}
+}
+@media(prefers-reduced-motion:reduce) {#echo-islands-play *,#echo-islands-play *:before,#echo-islands-play *:after {transition:none!important;animation:none!important}}
+&lt;/style&gt;
+&lt;script&gt;
+(() =&gt; {
+  const root = document.getElementById(&#x27;echo-islands-play&#x27;);
+  if (!root) return;
+  const worlds = {
+    storm:{name:&#x27;雷声小径&#x27;,caption:&#x27;风把星火藏进了三块石头。&#x27;,pattern:[0,2,1,0],theme:&#x27;北欧文化线索&#x27;,
+      lore:&#x27;北欧传统中的托尔与雷声、保护人间的主题相关。这段石头回声谜题是原创冒险，借用“守护”的主题，让你选择怎样面对一场风暴。&#x27;,
+      source:&#x27;https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-religion/&#x27;},
+    lake:{name:&#x27;镜湖夜航&#x27;,caption:&#x27;三圈涟漪，记着湖的回声。&#x27;,pattern:[2,1,0,1],theme:&#x27;原创东方意象&#x27;,
+      lore:&#x27;这座镜湖是原创故事场景。水面会映出你刚才的选择；你可以带着这段小故事，去探索自己感兴趣的文化与象征。&#x27;},
+    garden:{name:&#x27;星牌温室&#x27;,caption:&#x27;给一颗尚未发芽的念头留点位置。&#x27;,pattern:[1,0,2,2],theme:&#x27;原创象征游戏&#x27;,
+      lore:&#x27;灯、羽毛与镜子是这段冒险的原创符号。每个符号都打开一种看问题的角度，选择由你完成，故事也由你的回应继续生长。&#x27;}
+  };
+  const motifs = [{name:&#x27;灯&#x27;,glyph:&#x27;✧&#x27;,seed:&#x27;照路星种&#x27;,line:&#x27;它不照亮所有路，只照亮你的下一步。&#x27;},
+    {name:&#x27;羽&#x27;,glyph:&#x27;❧&#x27;,seed:&#x27;轻风星种&#x27;,line:&#x27;风没有催你。你可以带走，也可以放下。&#x27;},
+    {name:&#x27;镜&#x27;,glyph:&#x27;◇&#x27;,seed:&#x27;回望星种&#x27;,line:&#x27;镜里藏着的，是你已经走过的那一点勇气。&#x27;}];
+  const answers = [{text:&#x27;点亮前方一小段路&#x27;,effect:&#x27;forward&#x27;,label:&#x27;向前一步&#x27;,line:&#x27;你点亮了前方的小桥。先走一小步，就足够了。&#x27;},
+    {text:&#x27;给同行者留一点光&#x27;,effect:&#x27;share&#x27;,label:&#x27;分享一点光&#x27;,line:&#x27;第二盏灯亮了。有些路，可以一起走。&#x27;},
+    {text:&#x27;搭个亭子，先歇一会&#x27;,effect:&#x27;rest&#x27;,label:&#x27;给自己留个停靠点&#x27;,line:&#x27;亭子接住了风。停一会，也是一种选择。&#x27;}];
+  const defaults = () =&gt; ({v:1,step:0,world:&#x27;storm&#x27;,motif:null,response:null,reading:0,sequencePos:0,inventory:[],feedback:&#x27;&#x27;});
+  let state = defaults(), ringing = -1, listening = false, listened = false, sound = false, audio = null, timerToken = 0;
+  const design = {challenge:&#x27;轻探索&#x27;,storyStyle:&#x27;点开再读&#x27;};
+  const part = name =&gt; root.querySelector(&#x27;[data-part=&quot;&#x27;+name+&#x27;&quot;]&#x27;);
+  const escape = s =&gt; String(s).replace(/[&amp;&lt;&gt;&quot;&#x27;]/g,c=&gt;({&#x27;&amp;&#x27;:&#x27;&amp;amp;&#x27;,&#x27;&lt;&#x27;:&#x27;&amp;lt;&#x27;,&#x27;&gt;&#x27;:&#x27;&amp;gt;&#x27;,&#x27;&quot;&#x27;:&#x27;&amp;quot;&#x27;,&quot;&#x27;&quot;:&#x27;&amp;#39;&#x27;}[c]));
+  function restore(raw) {
+    const p = raw &amp;&amp; raw.privateContent &amp;&amp; raw.privateContent.echoPlay;
+    if (!p || p.v!==1 || !Number.isInteger(p.step) || p.step&lt;0 || p.step&gt;5 || !worlds[p.world]) return;
+    const inv=Array.isArray(p.inventory)?p.inventory.filter(x=&gt;x &amp;&amp; typeof x.id===&#x27;string&#x27; &amp;&amp; worlds[x.world] &amp;&amp; Number.isInteger(x.motif) &amp;&amp; x.motif&gt;=0 &amp;&amp; x.motif&lt;3 &amp;&amp; Number.isInteger(x.response) &amp;&amp; x.response&gt;=0 &amp;&amp; x.response&lt;3).slice(-12):[];
+    state={...defaults(),...p,inventory:inv,motif:Number.isInteger(p.motif)&amp;&amp;p.motif&gt;=0&amp;&amp;p.motif&lt;3?p.motif:null,
+      response:Number.isInteger(p.response)&amp;&amp;p.response&gt;=0&amp;&amp;p.response&lt;3?p.response:null,
+      reading:Number.isInteger(p.reading)?Math.max(0,Math.min(3,p.reading)):0,sequencePos:0,feedback:&#x27;&#x27;};
+    if (state.step&gt;=3 &amp;&amp; state.motif===null || state.step&gt;=4 &amp;&amp; state.response===null) state.step=0;
+    listened=false;listening=false;ringing=-1;timerToken++;
+  }
+  function persist() {
+    if (!window.openai || !window.openai.setWidgetState) return;
+    const info={world:worlds[state.world].name,phase:[&#x27;群岛&#x27;,&#x27;回声谜题&#x27;,&#x27;符号卡&#x27;,&#x27;场景选择&#x27;,&#x27;故事&#x27;,&#x27;收藏&#x27;][state.step],
+      chosenSymbol:state.motif===null?null:motifs[state.motif].name,chosenResponse:state.response===null?null:answers[state.response].label,storyLayersOpened:state.reading,collected:state.inventory.length};
+    window.openai.setWidgetState({modelContent:{echoIslands:info},privateContent:{echoPlay:state}}).catch(()=&gt;{});
+  }
+  function pattern() {return design.challenge===&#x27;小挑战&#x27;?worlds[state.world].pattern:worlds[state.world].pattern.slice(0,3)}
+  function tone(index) {
+    if(!sound) return;
+    try {
+      const AudioCtx=window.AudioContext||window.webkitAudioContext;
+      if(!AudioCtx) return;
+      if(!audio) audio=new AudioCtx();
+      if(audio.state===&#x27;suspended&#x27;) audio.resume().catch(()=&gt;{});
+      const osc=audio.createOscillator(),gain=audio.createGain();osc.type=&#x27;sine&#x27;;osc.frequency.value=[330,440,554][index];
+      const t=audio.currentTime;gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(.075,t+.02);gain.gain.exponentialRampToValueAtTime(.001,t+.32);
+      osc.connect(gain);gain.connect(audio.destination);osc.start(t);osc.stop(t+.34);
+    }catch(_){}
+  }
+  async function playSequence() {
+    const token=++timerToken;listening=true;listened=false;state.sequencePos=0;state.feedback=&#x27;看它们亮起来，按同样的顺序轻敲。&#x27;;render();
+    const wait=ms=&gt;new Promise(r=&gt;setTimeout(r,ms));
+    for(const index of pattern()) {
+      if(token!==timerToken) return;
+      ringing=index;tone(index);render();await wait(470);if(token!==timerToken)return;ringing=-1;render();await wait(160);
+    }
+    if(token!==timerToken)return;listening=false;listened=true;state.feedback=&#x27;轮到你了。&#x27;;render();
+  }
+  function ring(index) {
+    if(state.step!==1 || listening || !listened)return;
+    tone(index);ringing=index;
+    setTimeout(()=&gt;{if(ringing===index){ringing=-1;render();}},190);
+    const seq=pattern();
+    if(index!==seq[state.sequencePos]) {state.sequencePos=0;state.feedback=&#x27;风又吹了一遍。再试试，或让旅伴帮你。&#x27;;render();persist();return;}
+    state.sequencePos++;
+    if(state.sequencePos===seq.length) {
+      state.step=2;state.feedback=&#x27;星门亮了。你接住了它的回声。&#x27;;listened=false;ringing=-1;timerToken++;persist();
+    } else state.feedback=&#x27;接住了 &#x27;+state.sequencePos+&#x27; 段回声。&#x27;;
+    render();
+  }
+  function enterWorld(key) {
+    timerToken++;state={...defaults(),world:key,step:1,inventory:state.inventory};listened=false;listening=false;ringing=-1;render();persist();
+  }
+  function narrative() {
+    if(state.step&lt;3 || state.reading===0)return &#x27;&#x27;;
+    const m=motifs[state.motif], a=state.response===null?null:answers[state.response];
+    const lines=state.reading===1?[m.line]:state.reading===2?[a?a.line:&#x27;旅伴把&#x27;+m.name+&#x27;交到你手里。它会记住你接下来的选择。&#x27;]:[worlds[state.world].lore];
+    let html=lines.map(x=&gt;&#x27;&lt;p&gt;&#x27;+escape(x)+&#x27;&lt;/p&gt;&#x27;).join(&#x27;&#x27;);
+    if(state.reading&gt;=3 &amp;&amp; worlds[state.world].source) html+=&#x27;&lt;a href=&quot;&#x27;+worlds[state.world].source+&#x27;&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;看看托尔的文化线索 ↗&lt;/a&gt;&#x27;;
+    return html;
+  }
+  function render() {
+    const active=document.activeElement&amp;&amp;root.contains(document.activeElement)?document.activeElement.closest(&#x27;button[data-action]&#x27;):null;
+    const focusToken=active?{action:active.dataset.action,value:active.dataset.value}:null;
+    const w=worlds[state.world],m=state.motif===null?null:motifs[state.motif],a=state.response===null?null:answers[state.response];
+    root.querySelector(&#x27;.echo-world&#x27;).dataset.world=state.step===0?&#x27;storm&#x27;:state.world;
+    root.querySelector(&#x27;.echo-world&#x27;).dataset.effect=a?a.effect:&#x27;none&#x27;;
+    root.querySelector(&#x27;.echo-world&#x27;).classList.toggle(&#x27;is-lit&#x27;,state.step&gt;=2);
+    root.querySelector(&#x27;.echo-world&#x27;).classList.toggle(&#x27;has-seed&#x27;,state.step===4);
+    root.querySelector(&#x27;.echo-door&#x27;).setAttribute(&#x27;aria-label&#x27;,[&#x27;走进星门&#x27;,&#x27;听星门里的回声&#x27;,&#x27;翻开一张星门符号&#x27;,&#x27;看看星门&#x27;,&#x27;收下星门送来的星种&#x27;,&#x27;从星门去下一座岛&#x27;][state.step]);
+    const soundButton=root.querySelector(&#x27;[data-action=&quot;sound&quot;]&#x27;);soundButton.textContent=sound?&#x27;音效开启&#x27;:&#x27;音效关闭&#x27;;soundButton.setAttribute(&#x27;aria-pressed&#x27;,String(sound));
+    part(&#x27;chapter&#x27;).textContent=state.step===0?&#x27;选一座岛，故事就开始了&#x27;:w.name+&#x27; · &#x27;+w.theme;
+    part(&#x27;collection&#x27;).textContent=state.inventory.length?&#x27;已留下 &#x27;+state.inventory.length+&#x27; 枚星种&#x27;:&#x27;口袋里还没有星种&#x27;;
+    part(&#x27;step&#x27;).textContent=[&#x27;启程&#x27;,&#x27;接住回声&#x27;,&#x27;选一个符号&#x27;,&#x27;让世界回应&#x27;,&#x27;再听一点&#x27;,&#x27;把故事种下&#x27;][state.step];
+    part(&#x27;step-dots&#x27;).innerHTML=Array.from({length:5},(_,i)=&gt;&#x27;&lt;i class=&quot;&#x27;+(state.step&gt;i?&#x27;on&#x27;:&#x27;&#x27;)+&#x27;&quot;&gt;&lt;/i&gt;&#x27;).join(&#x27;&#x27;);
+    part(&#x27;garden&#x27;).innerHTML=state.step===5?state.inventory.map(x=&gt;&#x27;&lt;span&gt;&#x27;+motifs[x.motif].glyph+&#x27;&lt;/span&gt;&#x27;).join(&#x27;&#x27;):&#x27;&#x27;;
+    const captions=[&#x27;风把三座小岛吹到了你面前。&#x27;,w.caption,&#x27;门后，三个符号正等着你。&#x27;,m?m.line:&#x27;&#x27;,a?a.line:&#x27;&#x27;,&#x27;故事在这里，长成了一点新光。&#x27;];
+    part(&#x27;scene-caption&#x27;).textContent=captions[state.step];
+    const headings=[&#x27;你想先去哪儿？&#x27;,&#x27;把这段回声接回来&#x27;,&#x27;挑一个想带走的符号&#x27;,&#x27;这一刻，你想怎么做？&#x27;,&#x27;世界记住了你的选择&#x27;,&#x27;你的小岛，多了一点光&#x27;];
+    const prompts=[&#x27;选一座岛，跟着一点好奇心走。&#x27;,&#x27;先看，再按相同顺序轻敲。&#x27;,&#x27;凭好奇心选一张，让它翻过来。&#x27;,&#x27;选一个动作，看看小岛会怎么变。&#x27;,&#x27;故事停在这里，也可以再听一点。&#x27;,&#x27;换一座岛，试试另一种回应。&#x27;];
+    part(&#x27;heading&#x27;).textContent=headings[state.step];part(&#x27;prompt&#x27;).textContent=prompts[state.step];
+    let html=&#x27;&#x27;,secondary=&#x27;&#x27;;
+    if(state.step===0) {
+      html=Object.entries(worlds).map(([k,x],i)=&gt;&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-world-choice cursor-interaction&quot; data-action=&quot;world&quot; data-value=&quot;&#x27;+k+&#x27;&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;&#x27;+[&#x27;ϟ&#x27;,&#x27;≈&#x27;,&#x27;✿&#x27;][i]+&#x27;&lt;/span&gt;&lt;span&gt;&#x27;+x.name+&#x27;&lt;small&gt;&#x27;+[&#x27;听回声 · 接星火&#x27;,&#x27;寻一束光 · 留一条路&#x27;,&#x27;翻开符号 · 种一个念头&#x27;][i]+&#x27;&lt;/small&gt;&lt;/span&gt;&lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/button&gt;&#x27;).join(&#x27;&#x27;);
+    } else if(state.step===1) {
+      html=&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-primary cursor-interaction&quot; data-action=&quot;listen&quot; &#x27;+(listening?&#x27;disabled&#x27;:&#x27;&#x27;)+&#x27;&gt;&#x27;+(listening?&#x27;风正在回响…&#x27;:listened?&#x27;再看一遍&#x27;:&#x27;听听石头的回声&#x27;)+&#x27;&lt;/button&gt;&#x27;;
+      html+=&#x27;&lt;div class=&quot;echo-chimes&quot;&gt;&#x27;+[&#x27;点&#x27;,&#x27;叶&#x27;,&#x27;月&#x27;].map((x,i)=&gt;&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-chime cursor-interaction &#x27;+(ringing===i?&#x27;is-ringing&#x27;:&#x27;&#x27;)+&#x27;&quot; data-action=&quot;ring&quot; data-value=&quot;&#x27;+i+&#x27;&quot; aria-label=&quot;轻敲&#x27;+x+&#x27;石&quot; &#x27;+(!listened||listening?&#x27;disabled&#x27;:&#x27;&#x27;)+&#x27;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;&#x27;+[&#x27;•&#x27;,&#x27;❧&#x27;,&#x27;☾&#x27;][i]+&#x27;&lt;/span&gt;&lt;small&gt;&#x27;+x+&#x27;石&lt;/small&gt;&lt;/button&gt;&#x27;).join(&#x27;&#x27;)+&#x27;&lt;/div&gt;&#x27;;
+      html+=&#x27;&lt;div class=&quot;echo-rhythm&quot; aria-label=&quot;已接住 &#x27;+state.sequencePos+&#x27; 段，共 &#x27;+pattern().length+&#x27; 段&quot;&gt;&#x27;+pattern().map((_,i)=&gt;&#x27;&lt;span class=&quot;&#x27;+(i&lt;state.sequencePos?&#x27;filled&#x27;:&#x27;&#x27;)+&#x27;&quot;&gt;&lt;/span&gt;&#x27;).join(&#x27;&#x27;)+&#x27;&lt;/div&gt;&#x27;;
+      secondary=&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-text-button cursor-interaction&quot; data-action=&quot;help&quot;&gt;让旅伴帮我接回来&lt;/button&gt;&#x27;;
+    } else if(state.step===2) {
+      html=&#x27;&lt;div class=&quot;echo-deck&quot;&gt;&#x27;+motifs.map((x,i)=&gt;&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-card cursor-interaction&quot; data-action=&quot;card&quot; data-value=&quot;&#x27;+i+&#x27;&quot; aria-label=&quot;翻开第&#x27;+(i+1)+&#x27;张符号卡&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;✦&lt;/span&gt;&lt;small&gt;&#x27;+[&#x27;微亮的&#x27;,&#x27;轻盈的&#x27;,&#x27;安静的&#x27;][i]+&#x27;&lt;/small&gt;&lt;/button&gt;&#x27;).join(&#x27;&#x27;)+&#x27;&lt;/div&gt;&#x27;;
+    } else if(state.step===3) {
+      html=&#x27;&lt;div class=&quot;echo-collection-card&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;&#x27;+m.glyph+&#x27;&lt;/span&gt;&lt;strong&gt;&#x27;+m.name+&#x27;&lt;/strong&gt;&lt;small&gt;&#x27;+m.line+&#x27;&lt;/small&gt;&lt;/div&gt;&#x27;;
+      html+=answers.map((x,i)=&gt;&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-response cursor-interaction&quot; data-action=&quot;answer&quot; data-value=&quot;&#x27;+i+&#x27;&quot;&gt;&lt;span&gt;&#x27;+x.text+&#x27;&lt;/span&gt;&lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;&lt;/button&gt;&#x27;).join(&#x27;&#x27;);
+      secondary=&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-text-button cursor-interaction&quot; data-action=&quot;read&quot;&gt;&#x27;+(state.reading?&#x27;再听一点&#x27;:&#x27;它为什么会亮？&#x27;)+&#x27;&lt;/button&gt;&#x27;;
+    } else if(state.step===4) {
+      html=&#x27;&lt;div class=&quot;echo-collection-card&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;&#x27;+m.glyph+&#x27;&lt;/span&gt;&lt;strong&gt;&#x27;+m.seed+&#x27;&lt;/strong&gt;&lt;small&gt;&#x27;+a.label+&#x27;&lt;/small&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;echo-primary cursor-interaction&quot; data-action=&quot;collect&quot;&gt;把它种在我的小岛&lt;/button&gt;&#x27;;
+      if(state.reading&lt;3)secondary=&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-text-button cursor-interaction&quot; data-action=&quot;read&quot;&gt;&#x27;+(state.reading?&#x27;再听一点&#x27;:&#x27;听听这段小故事&#x27;)+&#x27;&lt;/button&gt;&#x27;;
+      if(state.reading)secondary+=&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-text-button cursor-interaction&quot; data-action=&quot;close-story&quot;&gt;先收起来&lt;/button&gt;&#x27;;
+    } else {
+      html=&#x27;&lt;div class=&quot;echo-collection-card&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;&#x27;+m.glyph+&#x27;&lt;/span&gt;&lt;strong&gt;&#x27;+m.seed+&#x27;已种下&lt;/strong&gt;&lt;small&gt;&#x27;+state.inventory.length+&#x27; 段选择，留下了 &#x27;+state.inventory.length+&#x27; 点光&lt;/small&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;echo-primary cursor-interaction&quot; data-action=&quot;map&quot;&gt;再探一座岛&lt;/button&gt;&#x27;;
+      if(state.reading&lt;3)secondary=&#x27;&lt;button type=&quot;button&quot; class=&quot;echo-text-button cursor-interaction&quot; data-action=&quot;read&quot;&gt;再听一点&lt;/button&gt;&#x27;;
+    }
+    part(&#x27;actions&#x27;).innerHTML=html;part(&#x27;secondary&#x27;).innerHTML=secondary;part(&#x27;feedback&#x27;).textContent=state.feedback;
+    const n=narrative();part(&#x27;narrative&#x27;).hidden=!n;part(&#x27;narrative&#x27;).innerHTML=n;
+    part(&#x27;bottom&#x27;).textContent=state.step===0?&#x27;一次选择，一点新变化。&#x27;:state.step&lt;3?&#x27;动作先走，故事跟上。&#x27;:state.reading?&#x27;故事已展开 &#x27;+state.reading+&#x27; 层&#x27;:&#x27;想多知道一点时，再打开故事。&#x27;;
+    if(focusToken){
+      const matching=Array.from(root.querySelectorAll(&#x27;button[data-action]&#x27;)).find(b=&gt;b.dataset.action===focusToken.action&amp;&amp;b.dataset.value===focusToken.value&amp;&amp;!b.disabled);
+      const fallback=part(&#x27;actions&#x27;).querySelector(&#x27;button:not(:disabled)&#x27;);
+      if(matching||fallback)(matching||fallback).focus({preventScroll:true});
+    }
+  }
+  root.addEventListener(&#x27;click&#x27;,event=&gt;{
+    const button=event.target.closest(&#x27;button[data-action]&#x27;);if(!button||!root.contains(button)||button.disabled)return;
+    const action=button.dataset.action,value=button.dataset.value;
+    if(action===&#x27;touch-door&#x27;){
+      if(state.step===0){enterWorld(state.world);return;}
+      if(state.step===1){if(!listening)playSequence();return;}
+      if(state.step===2){state.motif=0;state.step=3;state.reading=0;state.feedback=&#x27;星门递给你一盏灯。&#x27;;render();persist();return;}
+      if(state.step===4){root.querySelector(&#x27;[data-action=&quot;collect&quot;]&#x27;).click();return;}
+      if(state.step===5){root.querySelector(&#x27;[data-action=&quot;map&quot;]&#x27;).click();return;}
+      state.feedback=&#x27;门在等你决定，把光留在哪里。&#x27;;render();return;
+    }
+    if(action===&#x27;familiar&#x27;){
+      const target=root.querySelector(&#x27;.echo-familiar&#x27;);
+      if(!window.matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches &amp;&amp; target.animate)target.animate([{translate:&#x27;0 0&#x27;},{translate:&#x27;0 -10px&#x27;},{translate:&#x27;0 0&#x27;}],{duration:340});
+      if(state.step===1){root.querySelector(&#x27;[data-action=&quot;help&quot;]&#x27;).click();return;}
+      if(state.step&gt;=3){state.reading=Math.min(3,state.reading+1);state.feedback=&#x27;旅伴靠近了一点，轻轻说给你听。&#x27;;render();persist();return;}
+      state.feedback=state.step===0?&#x27;旅伴指了指门：一起去看看？&#x27;:&#x27;旅伴：选你最想带走的那张。&#x27;;render();return;
+    }
+    if(action===&#x27;world&#x27; &amp;&amp; worlds[value]){enterWorld(value);return;}
+    if(action===&#x27;sound&#x27;){sound=!sound;render();return;}
+    if(action===&#x27;listen&#x27;){if(state.step===1)playSequence();return;}
+    if(action===&#x27;ring&#x27;){ring(Number(value));return;}
+    if(action===&#x27;map&#x27;){timerToken++;listening=false;listened=false;ringing=-1;state={...defaults(),inventory:state.inventory};render();persist();return;}
+    if(action===&#x27;help&#x27; &amp;&amp; state.step===1){timerToken++;listening=false;state.step=2;state.feedback=&#x27;旅伴替你把星火接了回来。&#x27;;}
+    if(action===&#x27;card&#x27; &amp;&amp; state.step===2){state.motif=Number(value);state.step=3;state.reading=design.storyStyle===&#x27;完成后短说&#x27;?1:0;state.feedback=&#x27;你带走了「&#x27;+motifs[state.motif].name+&#x27;」。&#x27;;}
+    if(action===&#x27;answer&#x27; &amp;&amp; state.step===3){state.response=Number(value);state.step=4;state.feedback=answers[state.response].line;}
+    if(action===&#x27;read&#x27; &amp;&amp; state.step&gt;=3){state.reading=Math.min(3,state.reading+1);state.feedback=&#x27;故事只往前展开一点。&#x27;;}
+    if(action===&#x27;close-story&#x27;){state.reading=0;state.feedback=&#x27;故事在这里等你。&#x27;;}
+    if(action===&#x27;collect&#x27; &amp;&amp; state.step===4){
+      const id=state.world+&#x27;-&#x27;+state.motif+&#x27;-&#x27;+state.response;
+      if(!state.inventory.some(x=&gt;x.id===id))state.inventory.push({id,world:state.world,motif:state.motif,response:state.response});
+      state.inventory=state.inventory.slice(-12);state.step=5;state.feedback=&#x27;星种落下，小岛亮了一点。&#x27;;
+    }
+    render();persist();
+  });
+  restore(window.openai&amp;&amp;window.openai.widgetState);render();
+  window.addEventListener(&#x27;openai:set_globals&#x27;,event=&gt;{if(event.detail&amp;&amp;event.detail.globals&amp;&amp;event.detail.globals.widgetState){restore(event.detail.globals.widgetState);render();}});
+  if(globalThis.Tweak) {
+    const tweak=new Tweak({container:root,onChange:()=&gt;{timerToken++;listening=false;listened=false;ringing=-1;state.sequencePos=0;render();}});
+    tweak.addSelect(design,&#x27;challenge&#x27;,{label:&#x27;回声挑战&#x27;,options:[&#x27;轻探索&#x27;,&#x27;小挑战&#x27;]});
+    tweak.addSelect(design,&#x27;storyStyle&#x27;,{label:&#x27;文字出现方式&#x27;,options:[&#x27;点开再读&#x27;,&#x27;完成后短说&#x27;]});
+  }
+})();
+&lt;/script&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-carousel&quot;&gt;
+  (() =&gt; {
+    for (const root of document.querySelectorAll(&quot;.viz-carousel&quot;)) {
+      const panels = Array.from(
+        root.querySelectorAll(&quot;:scope &gt; [data-variant]&quot;),
+      );
+      if (panels.length === 0) {
+        continue;
+      }
+      root.setAttribute(&quot;role&quot;, &quot;group&quot;);
+      panels.forEach((panel, index) =&gt; {
+        panel.hidden = index !== 0;
+        panel.setAttribute(&quot;role&quot;, &quot;group&quot;);
+        if (!panel.hasAttribute(&quot;aria-label&quot;)) {
+          panel.setAttribute(&quot;aria-label&quot;, panel.dataset.variant);
+        }
+      });
+      root.dataset.activeVariant = panels[0].dataset.variant;
+      if (panels.length === 1) {
+        continue;
+      }
+
+      const controls = document.createElement(&quot;div&quot;);
+      controls.className = &quot;viz-carousel-controls&quot;;
+      // Portable copy of the settings dropdown&#x27;s legacy glyph; no 14px icon-package preset matches it.
+      // https://github.com/openai/openai/blob/master/codex/codex-apps/webview/src/icons/chevron.svg
+      controls.innerHTML = `
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-previous cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+      &lt;details class=&quot;viz-carousel-picker&quot;&gt;
+        &lt;summary class=&quot;cursor-interaction&quot;&gt;
+          &lt;span class=&quot;viz-carousel-count tabular-nums&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;viz-carousel-name&quot;&gt;&lt;/span&gt;
+          &lt;svg class=&quot;viz-carousel-caret&quot; width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 20 21&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot; focusable=&quot;false&quot;&gt;
+            &lt;path d=&quot;M15.2793 7.71101C15.539 7.45131 15.961 7.45131 16.2207 7.71101C16.4804 7.97071 16.4804 8.39272 16.2207 8.65242L10.4707 14.4024C10.211 14.6621 9.78902 14.6621 9.52932 14.4024L3.77932 8.65242L3.69436 8.54792C3.52385 8.28979 3.55205 7.93828 3.77932 7.71101C4.00659 7.48374 4.3581 7.45554 4.61623 7.62605L4.72073 7.71101L10 12.9903L15.2793 7.71101Z&quot; fill=&quot;currentColor&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;0.6&quot; /&gt;
+          &lt;/svg&gt;
+        &lt;/summary&gt;
+        &lt;div class=&quot;viz-carousel-options&quot;&gt;&lt;/div&gt;
+      &lt;/details&gt;
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-next cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;`;
+      const previous = controls.querySelector(&quot;.viz-carousel-previous&quot;);
+      const next = controls.querySelector(&quot;.viz-carousel-next&quot;);
+      const picker = controls.querySelector(&quot;.viz-carousel-picker&quot;);
+      const summary = picker.querySelector(&quot;summary&quot;);
+      const count = controls.querySelector(&quot;.viz-carousel-count&quot;);
+      const name = controls.querySelector(&quot;.viz-carousel-name&quot;);
+      const options = controls.querySelector(&quot;.viz-carousel-options&quot;);
+      const status = document.createElement(&quot;span&quot;);
+      status.className = &quot;sr-only&quot;;
+      status.setAttribute(&quot;role&quot;, &quot;status&quot;);
+      status.setAttribute(&quot;aria-live&quot;, &quot;polite&quot;);
+      status.setAttribute(&quot;aria-atomic&quot;, &quot;true&quot;);
+      previous.setAttribute(
+        &quot;aria-label&quot;,
+        root.dataset.previousLabel ?? &quot;Previous variant&quot;,
+      );
+      next.setAttribute(&quot;aria-label&quot;, root.dataset.nextLabel ?? &quot;Next variant&quot;);
+
+      let active = 0;
+      let mousePointerId = null;
+      let summaryPointerHandled = false;
+      summary.addEventListener(&quot;pointerdown&quot;, (event) =&gt; {
+        summaryPointerHandled =
+          event.pointerType === &quot;mouse&quot; &amp;&amp; event.button === 0 &amp;&amp; !event.ctrlKey;
+        if (!summaryPointerHandled) {
+          return;
+        }
+        event.preventDefault();
+        summary.focus({ preventScroll: true });
+        picker.open = !picker.open;
+        mousePointerId = picker.open ? event.pointerId : null;
+      });
+      summary.addEventListener(&quot;click&quot;, (event) =&gt; {
+        if (summaryPointerHandled &amp;&amp; event.detail &gt; 0) {
+          event.preventDefault();
+        }
+      });
+      const choices = panels.map((panel, index) =&gt; {
+        const choice = document.createElement(&quot;button&quot;);
+        choice.type = &quot;button&quot;;
+        choice.className = &quot;cursor-interaction&quot;;
+        choice.textContent = panel.dataset.variant;
+        choice.addEventListener(&quot;click&quot;, () =&gt; {
+          select(index);
+          summary.focus();
+        });
+        choice.addEventListener(&quot;pointerup&quot;, (event) =&gt; {
+          if (
+            picker.open &amp;&amp;
+            event.pointerType === &quot;mouse&quot; &amp;&amp;
+            event.button === 0 &amp;&amp;
+            event.pointerId === mousePointerId
+          ) {
+            choice.click();
+          }
+        });
+        options.appendChild(choice);
+        return choice;
+      });
+      const select = (index) =&gt; {
+        const changed = active !== index;
+        active = index;
+        panels.forEach((panel, position) =&gt; {
+          panel.hidden = position !== active;
+          choices[position].setAttribute(
+            &quot;aria-current&quot;,
+            String(position === active),
+          );
+        });
+        root.dataset.activeVariant = panels[active].dataset.variant;
+        count.textContent = `${active + 1} / ${panels.length}`;
+        name.textContent = panels[active].dataset.variant;
+        picker.open = false;
+        mousePointerId = null;
+        if (changed) {
+          status.textContent = `${count.textContent}: ${name.textContent}`;
+        }
+      };
+      previous.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + panels.length - 1) % panels.length),
+      );
+      next.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + 1) % panels.length),
+      );
+      picker.addEventListener(&quot;keydown&quot;, (event) =&gt; {
+        if (event.key === &quot;Escape&quot; &amp;&amp; picker.open) {
+          event.preventDefault();
+          picker.open = false;
+          mousePointerId = null;
+          summary.focus();
+          return;
+        }
+        if (event.altKey || event.ctrlKey || event.metaKey) {
+          return;
+        }
+        const index = choices.indexOf(document.activeElement);
+        let nextIndex;
+        if (event.key === &quot;ArrowDown&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + 1) % choices.length;
+        } else if (event.key === &quot;ArrowUp&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + choices.length - 1) % choices.length;
+        } else if (picker.open &amp;&amp; event.key === &quot;Home&quot;) {
+          nextIndex = 0;
+        } else if (picker.open &amp;&amp; event.key === &quot;End&quot;) {
+          nextIndex = choices.length - 1;
+        } else {
+          return;
+        }
+        event.preventDefault();
+        picker.open = true;
+        choices[nextIndex].focus();
+      });
+      picker.addEventListener(&quot;focusout&quot;, (event) =&gt; {
+        if (!picker.contains(event.relatedTarget)) {
+          picker.open = false;
+          mousePointerId = null;
+        }
+      });
+      const dismiss = (event) =&gt; {
+        if (!summary.contains(event.target)) {
+          mousePointerId = null;
+        }
+        if (!picker.contains(event.target)) {
+          picker.open = false;
+        }
+      };
+      const endPointerSelection = () =&gt; {
+        mousePointerId = null;
+      };
+      const sizePicker = () =&gt; {
+        root.style.setProperty(
+          &quot;--viz-carousel-picker-height&quot;,
+          `${picker.open ? options.offsetHeight : 0}px`,
+        );
+      };
+      picker.addEventListener(&quot;toggle&quot;, sizePicker);
+      window.addEventListener(&quot;resize&quot;, sizePicker);
+      document.addEventListener(&quot;pointerdown&quot;, dismiss);
+      document.addEventListener(&quot;pointerup&quot;, endPointerSelection);
+      document.addEventListener(&quot;pointercancel&quot;, endPointerSelection);
+      window.addEventListener(&quot;blur&quot;, endPointerSelection);
+      window.addEventListener(
+        &quot;pagehide&quot;,
+        () =&gt; {
+          document.removeEventListener(&quot;pointerdown&quot;, dismiss);
+          document.removeEventListener(&quot;pointerup&quot;, endPointerSelection);
+          document.removeEventListener(&quot;pointercancel&quot;, endPointerSelection);
+          window.removeEventListener(&quot;blur&quot;, endPointerSelection);
+          window.removeEventListener(&quot;resize&quot;, sizePicker);
+        },
+        { once: true },
+      );
+      root.append(controls, status);
+      select(0);
+    }
+  })();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  let viewportHeight = globalThis.innerHeight;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height === "number" &&
+        Number.isFinite(height) &&
+        height >= 0 &&
+        height <= 10_000
+      ) {
+        frame.style.height = Math.ceil(height) + "px";
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!Number.isFinite(height) || height <= viewportHeight) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  frame.srcdoc = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>

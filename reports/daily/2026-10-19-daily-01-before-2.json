@@ -1,0 +1,65 @@
+{
+  "sites": [
+    {
+      "url": "https://costarastrology.com/",
+      "name": "Co–Star",
+      "kind": "consumer_app",
+      "summary": "个性化社交占星产品，待复核页面。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "candidate",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [],
+      "source_key": "existing-source-23",
+      "traditions": [
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "daily-guidance",
+          "details": "",
+          "source_key": "existing-source-23"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-4c2ceabb4caea95827c4",
+        "name": "Co–Star",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-23"
+      },
+      "field_sources": {
+        "summary": "existing-source-23",
+        "ai_status": "existing-source-23",
+        "verification_status": "existing-source-23",
+        "languages": "existing-source-23",
+        "countries": "existing-source-23",
+        "platforms": "existing-source-23",
+        "pricing_notes": "existing-source-23",
+        "personal_data_notes": "existing-source-23",
+        "wellbeing_notes": "existing-source-23"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-23",
+      "url": "https://www.costarastrology.com/download",
+      "title": "Co–Star 官方下载页索引",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "search_only",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "官方搜索索引称结合占星师与 AI 提供个性化星座；页面读取间歇超时，本轮作为候选。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

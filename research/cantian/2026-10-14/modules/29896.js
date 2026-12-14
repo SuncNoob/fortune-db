@@ -1,0 +1,1 @@
+(function(e,t,a){a.d(t,{p:function(){return r}});var i=a(80387);let r=async()=>await (0,i.J)("".concat("https://openapi.cantian.ai","/rest/orders/subscription"),{requestInit:{method:"GET",headers:{"Content-Type":"application/json"}}})})

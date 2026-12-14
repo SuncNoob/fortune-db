@@ -1,0 +1,53 @@
+{
+  "run_id": "2026-10-17-daily-01",
+  "run_status": "completed",
+  "counts": {
+    "search_executions": 20,
+    "site_observations": 12,
+    "entity_observations": 3,
+    "integration_checks": 2,
+    "import_receipts": 1
+  },
+  "patch_preservation": {
+    "plum": true,
+    "ifa256": true,
+    "ifa-oracle": true
+  },
+  "restricted_integrations": [
+    {
+      "mode": "api",
+      "commercial_permission": "restricted",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested"
+    },
+    {
+      "mode": "sdk",
+      "commercial_permission": "restricted",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested"
+    }
+  ],
+  "export_products": 53,
+  "candidates_excluded": true,
+  "available_inside_aggregator": false,
+  "training_examples": 0,
+  "cultures_without_verified_product": [
+    {
+      "slug": "andean",
+      "name_zh": "安第斯诸传统"
+    },
+    {
+      "slug": "daoism",
+      "name_zh": "道教"
+    },
+    {
+      "slug": "dine",
+      "name_zh": "Diné／纳瓦霍传统"
+    },
+    {
+      "slug": "mesopotamia",
+      "name_zh": "古代两河流域传统"
+    }
+  ],
+  "post_backup_integrity": "ok"
+}

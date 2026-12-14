@@ -1,0 +1,4045 @@
+{
+  "format_version": 1,
+  "generated_at": "2026-12-14T06:22:30+00:00",
+  "purpose": "Future app discovery catalog; no live provider integrations.",
+  "products": [
+    {
+      "product_key": "product-243649823033a3d2c386",
+      "name": "14 Main Stars 公共排盘 API",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://14mainstars.com/api-docs",
+          "source_url": "https://www.14mainstars.com/api-docs",
+          "summary": "免密钥的八字／紫微结构化排盘服务；已读文档和 OpenAPI，功能及商业用途待核实。",
+          "languages": [
+            "zh",
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart"
+      ],
+      "need_hypotheses": [
+        "self-understanding"
+      ],
+      "traditions": [
+        "bazi"
+      ],
+      "integration_research": [
+        {
+          "site_id": 79,
+          "mode": "api",
+          "url": "https://14mainstars.com/api-docs",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "not_required",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-22T02:28:35+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-7580dcafdcec89d7a981",
+      "name": "40 Rules: Knighthood of Purity",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://inayatiyya.org/40-rules-knighthood-of-purity-app/",
+          "source_url": "https://inayatiyya.org/40-rules-knighthood-of-purity-app/",
+          "summary": "Inayatiyya 传承的默观进度与个人反思工具。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "daily-guidance",
+        "journal",
+        "reminders"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "sufism"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-f16d4e1607743b3874ac",
+      "name": "AI Ching / Life's GPS",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://aiching.app/",
+          "source_url": "https://aiching.app/",
+          "summary": "当前页面自称 I Ching Online Guide，列示逐爻揭示、卦义、变爻和不同阅读主题；未实际起卦或确认旧 Life’s GPS 命名。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "iching"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "self-understanding"
+      ],
+      "traditions": [
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-fd3ea6e3e383ec113004",
+      "name": "AI-Tarot",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://ai-tarot.app/",
+          "source_url": "https://www.ai-tarot.app/",
+          "summary": "iPhone 六张牌 AI 阅读，支持原牌阵追问、保存和回复风格切换。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "journal",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "tarot"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-0c84cebcef1fad37db6b",
+      "name": "AI六爻（易行合一）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://sixyao.cn/",
+          "source_url": "https://www.sixyao.cn/",
+          "summary": "六爻与大模型解读的厂商列示产品。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "iching"
+      ],
+      "need_hypotheses": [
+        "self-understanding"
+      ],
+      "traditions": [
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "ako-maori",
+      "name": "AKO Māori",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://ako.maori.nz/",
+          "source_url": "https://ako.maori.nz/",
+          "summary": "毛利人拥有运营的学习平台，本轮官网恢复可读，列分龄资源、创作者课程及AI helper政策。",
+          "languages": [
+            "en",
+            "mi"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "self-understanding"
+      ],
+      "traditions": [
+        "maori"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-be0677e367d90b49aeb4",
+      "name": "Abide",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://abide.com/",
+          "source_url": "https://abide.com/",
+          "summary": "基督宗教引导冥想、灵修、圣经音频及睡前故事应用。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "meditation",
+        "prayer",
+        "sacred-texts",
+        "sleep-audio"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "christian"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-ea5af67051ef709efefe",
+      "name": "Adoone’é",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://adoonee.com/adoone-e",
+          "source_url": "https://www.adoonee.com/adoone-e",
+          "summary": "Diné 氏族与 K’é 亲属称谓学习应用，列示个人档案和氏族结果。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "dine"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "akan-calendar",
+      "name": "Akan Calendar",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://kwasikonadu.info/apps",
+          "source_url": "https://kwasikonadu.info/apps",
+          "summary": "作者列示公历转换、42日历法周期及出生星期相关文化学习；未试用转换。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "akan"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-c515ff49a3fb28e302c8",
+      "name": "Ansari",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://ansari.chat/",
+          "source_url": "https://raw.githubusercontent.com/iaser-ai/ansari/develop/README.md",
+          "summary": "以经文、圣训与解释资料检索支持伊斯兰知识问答的开源 AI 产品。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "self-understanding"
+      ],
+      "traditions": [
+        "islam"
+      ],
+      "integration_research": [
+        {
+          "site_id": 51,
+          "mode": "api",
+          "url": "https://raw.githubusercontent.com/iaser-ai/ansari/develop/docs/self-hosting.md",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-16T01:07:07+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-669d6ad699d8eeb53311",
+      "name": "AstroLogics Western API",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://developers.astrologics.in/reference/western",
+          "source_url": "https://developers.astrologics.in/reference/western",
+          "summary": "西方占星计算 API；已读技术指南及有条件的输出使用条款。",
+          "languages": [
+            "en",
+            "hi"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart",
+        "compatibility"
+      ],
+      "need_hypotheses": [
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "western-astrology"
+      ],
+      "integration_research": [
+        {
+          "site_id": 89,
+          "mode": "api",
+          "url": "https://developers.astrologics.in/reference/western",
+          "documentation_status": "documented",
+          "commercial_permission": "permitted",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-11-07T08:06:09+00:00",
+          "readiness": "needs_credentials"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-e809680c58dc0f305294",
+      "name": "AstroPrompt（Timecasters）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://timecasters.com/",
+          "source_url": "https://timecasters.com/",
+          "summary": "官网列示的占星计算与外部 AI 提示辅助工具。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart"
+      ],
+      "need_hypotheses": [
+        "self-understanding"
+      ],
+      "traditions": [
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-8e8fcb66c12cc255d3c3",
+      "name": "AstroSage AI",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://astrosage.com/",
+          "source_url": "https://astrosage.com/",
+          "summary": "官网仍提供排盘、配对、历法和 AI 占星师相关入口；本轮为公开页面复核。",
+          "languages": [
+            "en",
+            "hi"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "birth-chart",
+        "calendar",
+        "compatibility",
+        "daily-guidance"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "hindu"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-4d76867027321ec2c00c",
+      "name": "Astrodienst / astro.com",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://astro.com/",
+          "source_url": "https://www.astro.com/horoscope",
+          "summary": "Astrodienst 公开列示星盘、AstroClick、每日阅读以及免费和付费服务入口；未输入出生资料或检查个人结果。",
+          "languages": [
+            "en",
+            "de",
+            "fr",
+            "es",
+            "pt",
+            "it",
+            "ru",
+            "zh",
+            "ja"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart",
+        "compatibility",
+        "daily-guidance"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-75d028221631656fcdae",
+      "name": "AstrologyAPI 西方占星与官方 SDK",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://astrologyapi.com/developers/v1/western",
+          "source_url": "https://www.astrologyapi.com/developers/v1/western",
+          "summary": "提供西方占星计算和解释接口，并有官方 Python SDK。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart",
+        "calendar",
+        "compatibility"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "western-astrology"
+      ],
+      "integration_research": [
+        {
+          "site_id": 56,
+          "mode": "api",
+          "url": "https://astrologyapi.com/developers/v1/western/western_chart_data",
+          "documentation_status": "documented",
+          "commercial_permission": "restricted",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-17T05:37:00+00:00",
+          "readiness": "restricted"
+        },
+        {
+          "site_id": 56,
+          "mode": "sdk",
+          "url": "https://github.com/astrologyapi/astro-api-python-client",
+          "documentation_status": "documented",
+          "commercial_permission": "restricted",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-17T05:37:00+00:00",
+          "readiness": "restricted"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-43c09c66811035f091e9",
+      "name": "Avestan",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/in/app/avestan/id6762494868",
+          "source_url": "https://apps.apple.com/in/app/avestan/id6762494868",
+          "summary": "琐罗亚斯德教日常实践工具，结合祈祷、历法、家庭纪念日和 Parsi 传统纸牌游戏。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "community",
+        "cultural-learning",
+        "prayer",
+        "reminders"
+      ],
+      "need_hypotheses": [
+        "belonging",
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "zoroastrian"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-55d6b80b181786b83230",
+      "name": "Calculadora de Tonalli — Sagrado Trece",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://tonalpohualli.org/",
+          "source_url": "https://tonalpohualli.org/",
+          "summary": "按公开说明的 Sagrado Trece 方法进行纳瓦日符号与公历日期双向换算。",
+          "languages": [
+            "es",
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "nahua"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-00dc24c19175a07b0fb2",
+      "name": "Camino Medio",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/us/app/camino-medio/id6755344349",
+          "source_url": "https://apps.apple.com/us/app/camino-medio/id6755344349",
+          "summary": "Camino Medio 曹洞禅社群的练习支持应用。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "journal",
+        "meditation",
+        "reminders"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "zen"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-d7188b770ee9c002e556",
+      "name": "Canadian Museum of History：Vodou 网上展览资料",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://historymuseum.ca/vodou/",
+          "source_url": "https://www.historymuseum.ca/vodou/",
+          "summary": "通过判断题与短篇说明介绍海地 Vodou，并澄清流行刻板印象的公开网上展览资料。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "haitian-vodou"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-ca8c7eaafc8f7041d554",
+      "name": "Cantian AI",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://cantian.ai/",
+          "source_url": "https://www.cantian.ai/en",
+          "summary": "官网列示 Web、iPhone 与 Android 的 AI 东方命理产品，并公开链接 Bazi MCP。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue"
+      ],
+      "need_hypotheses": [
+        "self-understanding"
+      ],
+      "traditions": [
+        "bazi",
+        "yi"
+      ],
+      "integration_research": [
+        {
+          "site_id": 5,
+          "mode": "link",
+          "url": "https://github.com/cantian-ai/bazi-mcp",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": null,
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-b242fd21a1ed0b931d5c",
+      "name": "Cantian Bazi MCP",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://github.com/cantian-ai/bazi-mcp",
+          "source_url": "https://github.com/cantian-ai/bazi-mcp",
+          "summary": "参天公开的八字计算 MCP 软件项目，有输入说明、源码和 ISC 许可文件。",
+          "languages": [
+            "zh",
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart",
+        "calendar"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "self-understanding"
+      ],
+      "traditions": [
+        "bazi",
+        "yi"
+      ],
+      "integration_research": [
+        {
+          "site_id": 43,
+          "mode": "sdk",
+          "url": "https://github.com/cantian-ai/bazi-mcp",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-15T01:08:39+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-a07bf46db3be3d2773f7",
+      "name": "Celtic Whispers / Celtic Mythology Norse & Wicca",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/us/app/celtic-mythology-norse-wicca/id1458930889",
+          "source_url": "https://apps.apple.com/us/app/celtic-mythology-norse-wicca/id1458930889",
+          "summary": "以凯尔特主题冥想、神话故事及季节内容组织的音频应用。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "meditation",
+        "sleep-audio"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "celtic",
+        "wicca"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-2b582d952b3451d0ea66",
+      "name": "Centro Xangô Luz da Lapa 学习门户",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://centroxangoluzdalapa.org/estudos/",
+          "source_url": "https://www.centroxangoluzdalapa.org/estudos/",
+          "summary": "特定 Umbanda 宗教中心的学习门户与公开介绍。",
+          "languages": [
+            "pt-BR"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "afro-brazilian"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-995dd0f146826acae4a9",
+      "name": "CoffeeTells",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://coffeetells.app/",
+          "source_url": "https://coffeetells.app/",
+          "summary": "iPhone 咖啡杯照片 AI 解读，并列示塔罗聊天、星盘与关系比较。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart",
+        "coffee-reading",
+        "compatibility",
+        "daily-guidance",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "tarot",
+        "turkish-coffee",
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-c8d91193f155ef08c6b2",
+      "name": "Cosmo-360 符文网页",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://cosmo-360.com/runes/",
+          "source_url": "https://cosmo-360.com/runes/",
+          "summary": "俄语符文网页，提供两套符号模式和四种解读排布。",
+          "languages": [
+            "ru"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "runes"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "norse",
+        "slavic"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-4c2ceabb4caea95827c4",
+      "name": "Co–Star",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://costarastrology.com/",
+          "source_url": "https://www.costarastrology.com/",
+          "summary": "已读官方主页列示出生图、朋友关系比较与随行运变化的阅读，并有 iOS、Android 下载入口。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart",
+        "compatibility",
+        "daily-guidance"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-a2225b5d4f05015cf501",
+      "name": "Cuneiform Digital Library Initiative（CDLI）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://cdli.earth/",
+          "source_url": "https://cdli.earth/",
+          "summary": "古代两河等楔形文字资料库及公开接口文档。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "mesopotamia"
+      ],
+      "integration_research": [
+        {
+          "site_id": 88,
+          "mode": "api",
+          "url": "https://cdli.earth/docs/api",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-11-07T08:06:09+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-bf6ac6cd0fa16482fbcb",
+      "name": "Dechen Study",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://dechen.study/",
+          "source_url": "https://www.dechen.study/",
+          "summary": "藏传佛教经典的渐进阅读、记忆与自测工具。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "reminders",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "tibetan-buddhism"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-2f2a7bec33aa34ffa1a1",
+      "name": "Dhamma.org Mobile App",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://dhamma.org/en/about/mobile-app",
+          "source_url": "https://www.dhamma.org/en/about/mobile-app",
+          "summary": "Goenka／U Ba Khin 传承的内观学习与课程工具，区分公开内容和旧学员资源。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "community",
+        "cultural-learning",
+        "journal",
+        "meditation"
+      ],
+      "need_hypotheses": [
+        "belonging",
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "theravada"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-4513e021ce9907967b03",
+      "name": "Diné Bizaad（Nyzhon Studios 词典）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://adoonee.com/dine-bizaad",
+          "source_url": "https://www.adoonee.com/dine-bizaad",
+          "summary": "Diné 词汇、音频和动词词典，结合收藏、随机词与练习游戏。",
+          "languages": [
+            "en",
+            "nv"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "dine"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-3c2fa6feeaacb68c544c",
+      "name": "Druid Path",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://vixenstudios.co.uk/",
+          "source_url": "https://vixenstudios.co.uk/",
+          "summary": "面向当代德鲁伊和自然灵性实践者的月相节庆、Ogham 与自然日记应用。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning",
+        "daily-guidance",
+        "journal"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "celtic"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-2e8f0898c7bbab9170e3",
+      "name": "Fa & Vodun Connect",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://fa-vodun-connect.com/",
+          "source_url": "https://www.fa-vodun-connect.com/",
+          "summary": "列示贝宁 Fâ 咨询、Bokonon 预约与文化学习服务的网站。",
+          "languages": [
+            "fr"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "community",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "belonging",
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "vodun"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-b19d889bd7af58652813",
+      "name": "Faladdin",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://faladdin.com/",
+          "source_url": "https://faladdin.com/",
+          "summary": "Faladdin 当前官方主页提供下载、社交和促销入口；本轮页面不足以重新核实全部咖啡、塔罗、AI 与价格细节。",
+          "languages": [
+            "en",
+            "tr",
+            "ar",
+            "es"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "coffee-reading",
+        "daily-guidance",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "tarot",
+        "turkish-coffee",
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-169d3025331fa17cb00f",
+      "name": "Falita",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://falita.app/tr/",
+          "source_url": "https://falita.app/tr/",
+          "summary": "以土耳其咖啡杯照片生成 AI 解读，并列示视觉符号解释与双人体验。",
+          "languages": [
+            "tr",
+            "en",
+            "fa",
+            "ar"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "coffee-reading",
+        "compatibility",
+        "cultural-learning",
+        "journal"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "turkish-coffee"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "fincan",
+      "name": "Fincan",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://fincan.ai/",
+          "source_url": "https://fincan.ai/",
+          "summary": "杯照解读、追问、记录与社交应用；官网现列Android、19语与配套Apple Watch功能。",
+          "languages": [
+            "tr",
+            "en",
+            "es",
+            "it",
+            "el",
+            "ar",
+            "de",
+            "fr",
+            "az",
+            "sq",
+            "bs",
+            "hr",
+            "sr",
+            "ru",
+            "hy",
+            "fa",
+            "he",
+            "ro",
+            "bg"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "calendar",
+        "coffee-reading",
+        "community",
+        "journal"
+      ],
+      "need_hypotheses": [
+        "belonging",
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "turkish-coffee"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-c36dfdc2eed0b70d24e3",
+      "name": "FreeAstrologyAPI",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://freeastrologyapi.com/",
+          "source_url": "https://freeastrologyapi.com/",
+          "summary": "提供印度和西方占星计算的开发者API目录。",
+          "languages": [
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "ru",
+            "de",
+            "ja",
+            "pl",
+            "tr"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart"
+      ],
+      "need_hypotheses": [
+        "self-understanding"
+      ],
+      "traditions": [
+        "hindu",
+        "western-astrology"
+      ],
+      "integration_research": [
+        {
+          "site_id": 119,
+          "mode": "api",
+          "url": "https://freeastrologyapi.com/api-reference/western-astrology/planets",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-12-14T06:22:02+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-b245e798df204b9c0293",
+      "name": "Hallow",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://hallow.com/",
+          "source_url": "https://hallow.com/",
+          "summary": "主页仍列示祈祷应用、免费试用与登录，以及祈祷和圣经教学入口；未登录体验。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "prayer",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "christian"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-8f91435fd1b7a4dc1c5b",
+      "name": "Hori AI（호리）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://hori.chat/",
+          "source_url": "https://hori.chat/",
+          "summary": "韩国厂商列示15工具的AI对话聚合产品。",
+          "languages": [
+            "ko"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "birth-chart",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "bazi",
+        "hindu",
+        "saju",
+        "tarot",
+        "western-astrology",
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-d12eb01f3a1b5dd27c6e",
+      "name": "Hui Mauli Ola Ke Ala o Ka Mahina",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://huimauliola.org/",
+          "source_url": "https://huimauliola.org/",
+          "summary": "夏威夷文化社群官网提供交互月历入口及其地方知识来源。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "hawaiian"
+      ],
+      "integration_research": [
+        {
+          "site_id": 38,
+          "mode": "embed",
+          "url": "https://apps.ksbe.edu/mooncalendar/",
+          "documentation_status": "unknown",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-15T01:08:39+00:00",
+          "readiness": "needs_documentation"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-7594b9850e0b5f099c14",
+      "name": "I Ching AI",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://ichingai.info/en/",
+          "source_url": "https://ichingai.info/en/",
+          "summary": "官网仍提供 AI 易经解释、行动提示与后续追问，列示 iPhone 免费试用后月订阅。",
+          "languages": [
+            "en",
+            "ja",
+            "fr"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "iching",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "self-understanding"
+      ],
+      "traditions": [
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-5dab0999d8996ad4bb0b",
+      "name": "Ifá App / Ifa256",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://ifa256.com/",
+          "source_url": "https://ifa256.com/",
+          "summary": "官网列示 256 Odù 的音频叙事、文本、文化教学和 Yorùbá 传统歌诵；完整性未独立核验。",
+          "languages": [
+            "en",
+            "yo"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "ifa-learning",
+        "prayer"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "yoruba-ifa"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-8cda4b264e53ee57a8b3",
+      "name": "Indigital Storytelling",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/gb/app/indigital-storytelling/id1498563357",
+          "source_url": "https://apps.apple.com/gb/app/indigital-storytelling/id1498563357",
+          "summary": "以扫码、三维内容放置和声音播放支持文化故事教学的增强现实查看器。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "aboriginal-australia"
+      ],
+      "integration_research": [
+        {
+          "site_id": 48,
+          "mode": "partnership",
+          "url": "https://indigital.net.au/cultural-protocol",
+          "documentation_status": "unknown",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": null,
+          "readiness": "needs_documentation"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-f5717dbb8a6a130f247f",
+      "name": "Intarot",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://intarot.com/home",
+          "source_url": "https://www.intarot.com/home",
+          "summary": "由不同图像牌组引导自我反思的塔罗网页工具。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "tarot"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-937e5db8ba236a1b5a45",
+      "name": "Islam AI: Quran, Prayer & Chat",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.ai.islam",
+          "source_url": "https://play.google.com/store/apps/details?id=com.ai.islam",
+          "summary": "列来源问答、宗教学习与礼拜工具的Android应用。",
+          "languages": [
+            "en",
+            "ar",
+            "bn",
+            "zh",
+            "fil",
+            "fr",
+            "de",
+            "hi",
+            "id",
+            "ms",
+            "pt",
+            "ru",
+            "es",
+            "tr"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "qibla-prayer-times",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "self-understanding"
+      ],
+      "traditions": [
+        "islam"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "jain-app",
+      "name": "Jain App",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://jainapp.com/",
+          "source_url": "https://jainapp.com/",
+          "summary": "官网列离线经典、收藏、拖拽排序和阅读样式调节；本轮以普通HTTPS读到正文，未安装应用。",
+          "languages": [
+            "en",
+            "hi"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "prayer",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "jain"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-0f8d60a0facb1d016326",
+      "name": "Jain Pathshala（Saurabh Kale）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/in/app/jain-pathshala/id1643842686",
+          "source_url": "https://apps.apple.com/in/app/jain-pathshala/id1643842686",
+          "summary": "耆那教学生学习与出勤工具，结合月度进度、积分奖励和社区活动。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "community",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "belonging",
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "jain"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-b6e2f998be943ad5b451",
+      "name": "Jajoo Warrngara: The Culture Classroom",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://jajoowarrngara.org/",
+          "source_url": "https://jajoowarrngara.org/",
+          "summary": "面向教师、按具体 First Nations 社群组织的数字文化课堂。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "aboriginal-australia"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-59e89dc2dcc375489dde",
+      "name": "Labyrinthos",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://labyrinthos.co/",
+          "source_url": "https://labyrinthos.co/",
+          "summary": "官网仍列示塔罗学习、数字抽牌及牌义练习；应用入口本轮零正文，未实测。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "runes",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "norse",
+        "tarot",
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "lumi",
+      "name": "Lumi",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://tarotlumi.com/",
+          "source_url": "https://tarotlumi.com/",
+          "summary": "官网列选牌组、抽牌、AI追问、自建及社区牌阵、每日引导和月历。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "calendar",
+        "community",
+        "compatibility",
+        "cultural-learning",
+        "daily-guidance",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "belonging",
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "tarot",
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-54c2d57da85c8917869c",
+      "name": "Mamutjitji Story",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/au/app/mamutjitji-story/id6468971137",
+          "source_url": "https://apps.apple.com/au/app/mamutjitji-story/id6468971137",
+          "summary": "Ngalia 语言及文化与科学学习应用。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "aboriginal-australia"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-30114b5826b2b55c863b",
+      "name": "Metztli — Lunar+Aztec Calendar",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=org.poca.metztli",
+          "source_url": "https://play.google.com/store/apps/details?id=org.poca.metztli",
+          "summary": "结合 Tonalpohualli、Xiuhpohualli、月相和设备日历的 Android 应用。",
+          "languages": [
+            "en",
+            "es",
+            "fr"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning",
+        "reminders"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "nahua"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-d62b03e55427b12ac1f3",
+      "name": "Mogura 斯拉夫符文网页",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://mogura.ru/apps/slav_runi.php",
+          "source_url": "https://mogura.ru/apps/slav_runi.php",
+          "summary": "提供情境和爱情两类十八符号符文占卜的俄文网页。",
+          "languages": [
+            "ru"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "runes"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "slavic"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-2a80961a2607db1cba6c",
+      "name": "Muslim Pro / AiDeen",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://muslimpro.com/",
+          "source_url": "https://www.muslimpro.com/",
+          "summary": "主页继续列示 AiDeen 问答、礼拜提醒、古兰经、Ummah 社区和免费/付费层。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "community",
+        "prayer",
+        "qibla-prayer-times",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "belonging",
+        "cultural-discovery",
+        "daily-practice",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "islam"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-4c39802472246c90baca",
+      "name": "Musée Virtuel de la Révolution Haïtienne（MVRH）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://haitirevolution.org/",
+          "source_url": "https://www.haitirevolution.org/",
+          "summary": "包含Rara与Vodou文化语境的海地历史数字资料门户。",
+          "languages": [
+            "fr",
+            "en",
+            "ht"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "haitian-vodou"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-e01ceaee877c0939f374",
+      "name": "My First Gutka",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://khalisfoundation.org/portfolio/my-first-gutka/",
+          "source_url": "https://khalisfoundation.org/portfolio/my-first-gutka/",
+          "summary": "Khalis Foundation 的 Gurbani 跟读跟唱应用。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "prayer",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "sikh"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-6eccbb529667359dd60a",
+      "name": "MythologyNow",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://mythologynow.app/en",
+          "source_url": "https://www.mythologynow.app/en",
+          "summary": "神话音频、漫画、收藏卡与厂商自述 AI 问答应用。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "self-understanding"
+      ],
+      "traditions": [
+        "egypt",
+        "greco-roman",
+        "norse"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-58edaff11bb770c1c2ba",
+      "name": "Nahuales Mayas（ENImod）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.enimod.software.nahuales",
+          "source_url": "https://play.google.com/store/apps/details?hl=es&id=com.enimod.software.nahuales",
+          "summary": "以个人与每日 Nahual、玛雅日期及术语学习为主的教育应用。",
+          "languages": [
+            "es"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "maya"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-292b87a8920368986a1c",
+      "name": "NanYi / YiMatrix（卜瓜）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://nayi.net/en",
+          "source_url": "https://nayi.net/en",
+          "summary": "NanYi 易学产品系列，官网列示 YiMatrix 八字、多种易学工具与 AI 自述，另有独立六爻应用线索。",
+          "languages": [
+            "zh",
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart",
+        "daily-guidance",
+        "iching"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "self-understanding"
+      ],
+      "traditions": [
+        "bazi",
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-6d8c70c87f9420096008",
+      "name": "Navajo Nation Diné Bizaad 故事与音频",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://opvp.navajo-nsn.gov/dine-bizaad/",
+          "source_url": "https://opvp.navajo-nsn.gov/dine-bizaad/",
+          "summary": "纳瓦霍民族政府提供的公开语言学习页面，以故事和流利母语者音频介绍 Diné 语言及文化语境。",
+          "languages": [
+            "en",
+            "nv"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "dine"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-ebbfb946792cdd6ce5dc",
+      "name": "Netjeru Oracle",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/us/app/netjeru-oracle/id6759075512",
+          "source_url": "https://apps.apple.com/us/app/netjeru-oracle/id6759075512",
+          "summary": "以古埃及神祇形象组织抽牌、语音和收藏的当代娱乐应用。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "daily-guidance",
+        "deity-knowledge"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "egypt"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-4e31d8a502869cf7ec6a",
+      "name": "OU Torah App",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://ou.org/apps/",
+          "source_url": "https://www.ou.org/apps/",
+          "summary": "Orthodox Union 的每日、每周 Torah 学习应用，提供文本、音频与播放列表。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "judaism"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-9573049a9ac726c9b91b",
+      "name": "Oracle - Consult the Angels",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.discoveryscience.oracle",
+          "source_url": "https://play.google.com/store/apps/details?id=com.discoveryscience.oracle",
+          "summary": "以八种符号系统、日常抽取和反思日记构成的跨文化消费应用。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "daily-guidance",
+        "iching",
+        "journal",
+        "runes",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "egypt",
+        "greco-roman",
+        "norse",
+        "tarot",
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-de19e71e6c54ba587be8",
+      "name": "PRAY.COM",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://pray.com/",
+          "source_url": "https://pray.com/",
+          "summary": "公开内容目录包含圣经、祈祷、睡前音频、播客和广播，收藏需登录。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "prayer",
+        "sacred-texts",
+        "sleep-audio"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "christian"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "theravada-vn",
+      "name": "Phật Giáo Theravāda",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://theravada.vn/app/",
+          "source_url": "https://theravada.vn/app/",
+          "summary": "越南上座部佛教经典与学习资料应用。",
+          "languages": [
+            "vi"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-14T03:31:30+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "theravada"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-3029b4b097a94357bc0d",
+      "name": "Plum Village App",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://plumvillage.app/",
+          "source_url": "https://plumvillage.app/",
+          "summary": "官网继续列示一行禅师及僧团提供的引导冥想、深度放松与情绪照护练习。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "meditation"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "zen"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-4f2b0d90eeaf9e327e0e",
+      "name": "Prokerala Astrology API",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://api.prokerala.com/",
+          "source_url": "https://api.prokerala.com/",
+          "summary": "已读官方占星与历法 API 产品、现行指南及用途条款；未取得凭证或调用。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart",
+        "calendar",
+        "compatibility",
+        "daily-guidance",
+        "numerology"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "hindu",
+        "western-astrology"
+      ],
+      "integration_research": [
+        {
+          "site_id": 7,
+          "mode": "api",
+          "url": "https://api.prokerala.com/getting-started",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-11-07T08:06:09+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-9014447176563ad660ef",
+      "name": "Qosqo App（Saywa media）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?hl=es&id=com.qosqo_app_cultural_municipalidad_cusco.app",
+          "source_url": "https://play.google.com/store/apps/details?hl=es&id=com.qosqo_app_cultural_municipalidad_cusco.app",
+          "summary": "Cusco 文化导览应用，提供安第斯地区文化学习线索。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "andean"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-264abaaf05859184d72e",
+      "name": "Remil（remil.com.tr）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://remil.com.tr/",
+          "source_url": "https://www.remil.com.tr/",
+          "summary": "以角色、杯照与等待揭示组织体验的当代占卜娱乐产品。",
+          "languages": [
+            "tr"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "coffee-reading",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "tarot",
+        "turkish-coffee"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-2607311640aa0477ece9",
+      "name": "Runic Divination - Runes Tarot",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.evansir.odinrunedivination",
+          "source_url": "https://play.google.com/store/apps/details?id=com.evansir.odinrunedivination",
+          "summary": "现代符文阅读与学习应用，列示自由摆放、自定义布局和测验。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "daily-guidance",
+        "runes"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "norse"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-1d4c038d82b1ab18fe0e",
+      "name": "Sefaria",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://sefaria.org/",
+          "source_url": "https://sefaria.org/",
+          "summary": "已读 Sefaria 图书馆、主题和学习日程入口，以及无需密钥的已记录开发接口。",
+          "languages": [
+            "en",
+            "he"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-07T08:07:40+00:00"
+        }
+      ],
+      "features": [
+        "prayer",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "judaism"
+      ],
+      "integration_research": [
+        {
+          "site_id": 11,
+          "mode": "api",
+          "url": "https://developers.sefaria.org/reference/getting-started",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "not_required",
+          "functional_test": "not_tested",
+          "checked_at": "2026-11-07T08:06:09+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-ce94b2a9b3ad782ff109",
+      "name": "ShivAI / Lyana",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://shivai.io/",
+          "source_url": "https://shivai.io/",
+          "summary": "将吠陀排盘、AI对话、配对和每日引导组合的应用。",
+          "languages": [
+            "en",
+            "hi",
+            "ta"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "birth-chart",
+        "compatibility",
+        "daily-guidance",
+        "meditation"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "hindu"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-e3647e2be296e4d635c1",
+      "name": "Sikh App: Gurbani in English",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=sikhi.guru.granth.sahib",
+          "source_url": "https://play.google.com/store/apps/details?id=sikhi.guru.granth.sahib",
+          "summary": "面向锡克教经文阅读、诵念和日常实践的应用；Pro AI 问答为厂商自述。",
+          "languages": [
+            "en",
+            "pa"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "prayer",
+        "reminders",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "sikh"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "sufi-spirituality",
+      "name": "Sufi Spirituality",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://sufispirituality.com/download",
+          "source_url": "https://sufispirituality.com/download",
+          "summary": "官网列示苏菲文本、引导冥想、每日智慧、离线资源及分级学习路径，使用过程未实测。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "daily-guidance",
+        "meditation",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "sufism"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-97863fe6c83eaf44786a",
+      "name": "Swiss Ephemeris",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://astro.com/swisseph/swephinfo_e.htm",
+          "source_url": "https://www.astro.com/swisseph/swephinfo_e.htm",
+          "summary": "Astrodienst 的星历计算开发库，公开编程接口及双许可说明。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart"
+      ],
+      "need_hypotheses": [
+        "self-understanding"
+      ],
+      "traditions": [
+        "western-astrology"
+      ],
+      "integration_research": [
+        {
+          "site_id": 70,
+          "mode": "sdk",
+          "url": "https://astro.com/swisseph/swephprg.htm",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-18T01:05:25+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-0ee0c94471fb8c7fc96e",
+      "name": "Tarot API（ekelen）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://tarotapi.dev/",
+          "source_url": "https://tarotapi.dev/",
+          "summary": "Rider-Waite-Smith 牌名和牌义的开发者 REST API。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "tarot"
+      ],
+      "integration_research": [
+        {
+          "site_id": 103,
+          "mode": "api",
+          "url": "https://github.com/ekelen/tarot-api",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-11-08T01:02:19+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-c856885733299ddd76af",
+      "name": "Te Ara Whānui",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://tauranga.govt.nz/culture-and-community/tangata-whenua/te-ara-wh%C4%81nui-app",
+          "source_url": "https://www.tauranga.govt.nz/culture-and-community/tangata-whenua/te-ara-wh%C4%81nui-app",
+          "summary": "Tauranga Moana 地方文化学习应用。",
+          "languages": [
+            "en",
+            "mi"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "prayer"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "maori"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-5ade0d30877fd076ab63",
+      "name": "Telve",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://telve.ai/",
+          "source_url": "https://telve.ai/",
+          "summary": "杯照、塔罗及梦日记的 AI 解读产品。",
+          "languages": [
+            "en",
+            "tr",
+            "ar",
+            "bs",
+            "sr",
+            "hr",
+            "sq",
+            "mk",
+            "el",
+            "fa",
+            "de",
+            "fr",
+            "es",
+            "ro",
+            "bg"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "coffee-reading",
+        "journal",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "tarot",
+        "turkish-coffee",
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "tergar-jol",
+      "name": "Tergar Joy of Living",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://joy.tergar.org/",
+          "source_url": "https://joy.tergar.org/anytime-anywhere-meditation/",
+          "summary": "Tergar 的冥想学习平台与应用。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-14T03:31:30+00:00"
+        },
+        {
+          "url": "https://joy.tergar.org/anytime-anywhere-meditation/",
+          "source_url": "https://joy.tergar.org/anytime-anywhere-meditation/",
+          "summary": "同一 Joy of Living 产品的入门课程入口。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-14T03:31:30+00:00"
+        }
+      ],
+      "features": [
+        "meditation"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "tibetan-buddhism"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "terreiro-app",
+      "name": "Terreiro Oráculo IA e Axé",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+          "source_url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+          "summary": "开发者列示非洲裔巴西传统学习、AI神谕、渐进练习与私人日记；更新记录列路径完成和重启提示。",
+          "languages": [
+            "pt"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "daily-guidance",
+        "deity-knowledge",
+        "journal"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "afro-brazilian"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-ec64e3c951a23daea896",
+      "name": "The Ifá Oracle",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://eloraculodeifa.com/en/",
+          "source_url": "https://eloraculodeifa.com/en/",
+          "summary": "官网继续列示西英双语 256 Odù 学习、最多三符号同屏、保存与分享咨询，面向传统学习者与实践者。",
+          "languages": [
+            "en",
+            "es"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "ifa-learning",
+        "journal",
+        "prayer"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "yoruba-ifa"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-1302c8b63bba33ebfb1f",
+      "name": "The Met Collection API / Open Access",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://metmuseum.github.io/",
+          "source_url": "https://metmuseum.github.io/",
+          "summary": "提供馆藏开放元数据与符合开放条件的公版作品图片的 REST JSON 服务。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-16T01:07:07+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "deity-knowledge"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "egypt"
+      ],
+      "integration_research": [
+        {
+          "site_id": 52,
+          "mode": "api",
+          "url": "https://metmuseum.github.io/",
+          "documentation_status": "tested",
+          "commercial_permission": "permitted",
+          "credentials_status": "not_required",
+          "functional_test": "passed",
+          "checked_at": "2026-10-16T01:07:07+00:00",
+          "readiness": "ready_for_trial"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-6c1b81729f1e0f09eaab",
+      "name": "Tonalama · Tu Códice 260",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://tonalama.app/",
+          "source_url": "https://tonalama.app/",
+          "summary": "按声明的相关方案计算纳瓦历法结果，再提供独立的当代符号解释。",
+          "languages": [
+            "es",
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "calendar",
+        "compatibility",
+        "cultural-learning",
+        "daily-guidance"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "nahua"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-1922946316c32781259b",
+      "name": "TorahApp（Herztech）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=org.thetorahapp.thetorahapp",
+          "source_url": "https://play.google.com/store/apps/details?hl=en-US&id=org.thetorahapp.thetorahapp",
+          "summary": "面向 Orthodox 受众的经文、注释、历法感知祈祷本、诵读和音频学习工具。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning",
+        "prayer",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "judaism"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-80339c75a07e58f1cbc3",
+      "name": "Tzolkin – Mayan Calendar（Mayatime）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?hl=es&id=ru.mayatime.calculator",
+          "source_url": "https://play.google.com/store/apps/details?hl=es&id=ru.mayatime.calculator",
+          "summary": "开发者标示为Dreamspell相关的Tzolkin符号与周期工具。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "maya"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-6070f16418bd284f2173",
+      "name": "VedAstro",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://vedastro.org/",
+          "source_url": "https://github.com/VedAstro/VedAstro",
+          "summary": "官方项目仓库列示吠陀占星 AI、星盘、合盘与日记，并提供 REST 和 MCP 开发文档；前端仍未读到功能正文。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "birth-chart",
+        "compatibility",
+        "journal"
+      ],
+      "need_hypotheses": [
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "hindu"
+      ],
+      "integration_research": [
+        {
+          "site_id": 20,
+          "mode": "api",
+          "url": "https://github.com/VedAstro/vedastro-api-examples",
+          "documentation_status": "documented",
+          "commercial_permission": "unknown",
+          "credentials_status": "not_required",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-19T02:09:13+00:00",
+          "readiness": "needs_permission"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-caef830a58f211803622",
+      "name": "Vedic Astrology AI（Magnocode）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://vedicastrologyai.com/",
+          "source_url": "https://vedicastrologyai.com/",
+          "summary": "列免费排盘、AI Report和开发者入口的吠陀占星网站。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart"
+      ],
+      "need_hypotheses": [
+        "self-understanding"
+      ],
+      "traditions": [
+        "hindu"
+      ],
+      "integration_research": [
+        {
+          "site_id": 110,
+          "mode": "api",
+          "url": "https://astrologyapi.vedicastrologyai.com/",
+          "documentation_status": "unknown",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-11-09T02:55:13+00:00",
+          "readiness": "needs_documentation"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-d95afcd70874e89107ef",
+      "name": "Vidhata",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://vidhata.app/about",
+          "source_url": "https://vidhata.app/about",
+          "summary": "以出生图与古典文献声称为基础，提供 Ask Acharya 问答及吠陀工具。",
+          "languages": [
+            "en",
+            "hi",
+            "bn",
+            "te",
+            "mr",
+            "ta",
+            "gu",
+            "kn",
+            "pa",
+            "or"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "birth-chart",
+        "calendar",
+        "compatibility",
+        "daily-guidance",
+        "numerology"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "hindu"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-a56095f1ada59b4bcaab",
+      "name": "Vodou Lakay Ask the Lwa",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.vodoulakay.app",
+          "source_url": "https://play.google.com/store/apps/details?id=com.vodoulakay.app",
+          "summary": "厂商介绍海地 Vodou 知识聊天、课程测验、徽章及日常反思。",
+          "languages": [
+            "en",
+            "fr",
+            "ht"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "cultural-learning",
+        "daily-guidance",
+        "deity-knowledge"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "self-understanding"
+      ],
+      "traditions": [
+        "haitian-vodou"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-e52ff5936b692ab4e48b",
+      "name": "Wheel of the Year - Moon Magic",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/us/app/wheel-of-the-year-moon-magic/id1661354949",
+          "source_url": "https://apps.apple.com/us/app/wheel-of-the-year-moon-magic/id1661354949",
+          "summary": "围绕节令、半球选择与Ogham学习的当代文化应用。",
+          "languages": [
+            "en"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-12-14T06:22:02+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning",
+        "reminders"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "celtic",
+        "wicca"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-789427bf1805f63e7fc6",
+      "name": "Wicca: Witchcraft & Spells",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://getwicca.com/app/",
+          "source_url": "https://getwicca.com/app/",
+          "summary": "现代威卡与异教参考应用，结合分步实践、月历、年度节庆和厂商所称 AI 问答。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "calendar",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "self-understanding"
+      ],
+      "traditions": [
+        "wicca"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-7f2c62f809b63aedc500",
+      "name": "Zambi",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://zambi.com.br/",
+          "source_url": "https://www.zambi.com.br/",
+          "summary": "巴西 Candomblé／Umbanda 文化与社群应用及网页入口。",
+          "languages": [
+            "pt-BR"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-08T01:02:19+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "community",
+        "cultural-learning"
+      ],
+      "need_hypotheses": [
+        "belonging",
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "afro-brazilian"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-ac38eb2ca420dfa3ec8b",
+      "name": "ZenGPT",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://zengpt.com/",
+          "source_url": "https://www.zengpt.com/",
+          "summary": "根据当下状态描述编排个性化引导冥想的 iPhone 产品。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "meditation"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "zen"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-5101407110488273b690",
+      "name": "ZenOto",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://zenapp.jp/app_zenoto/index_en.html",
+          "source_url": "https://zenapp.jp/app_zenoto/index_en.html",
+          "summary": "官方介绍含入门引导、趣味任务、日记和计时器的冥想应用。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "journal",
+        "meditation"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "zen"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-34fd50dfddd509e119ab",
+      "name": "Zo Calendar",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.zo.calendar",
+          "source_url": "https://play.google.com/store/apps/details?id=com.zo.calendar",
+          "summary": "按不同历法及手选城市组织日历、祈祷时段和纪念日的文化工具。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "calendar",
+        "prayer",
+        "reminders"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "zoroastrian"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-c7814b46e56f40b17964",
+      "name": "omikujiAI",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/jp/app/omikujiai-%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98ai-%E6%92%AE%E5%BD%B1-ai%E8%A6%81%E7%B4%84-%E4%BF%9D%E5%AD%98/id6756251016",
+          "source_url": "https://apps.apple.com/jp/app/omikujiai-%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98ai-%E6%92%AE%E5%BD%B1-ai%E8%A6%81%E7%B4%84-%E4%BF%9D%E5%AD%98/id6756251016",
+          "summary": "实体御神签拍照后生成 AI 摘要，并作为神社巡访日记保存。",
+          "languages": [
+            "ja"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-17T05:37:00+00:00"
+        }
+      ],
+      "features": [
+        "journal",
+        "omikuji"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "shinto"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-0f2c6f490acbdc6b78c4",
+      "name": "台中天后宮官方線上求籤",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://tcmazu.org/pray/",
+          "source_url": "https://tcmazu.org/pray/",
+          "summary": "特定妈祖庙方发布的分步求签网页。",
+          "languages": [
+            "zh-Hant"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-09T02:55:13+00:00"
+        }
+      ],
+      "features": [
+        "omikuji"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "chinese-folk"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "mazu-lingqian",
+      "name": "妈祖灵签 MintMinter",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?hl=zh&id=com.mintminter.mazulingqian",
+          "source_url": "https://play.google.com/store/apps/details?hl=zh&id=com.mintminter.mazulingqian",
+          "summary": "妈祖主题的抽签与签文学习应用。",
+          "languages": [
+            "zh-Hans",
+            "zh-Hant"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-14T03:31:30+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "daily-guidance",
+        "omikuji"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice"
+      ],
+      "traditions": [
+        "chinese-folk"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-5c0af02054182bc6d7fe",
+      "name": "很讚天機／MyFate.AI",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/tw/app/%E5%BE%88%E8%AE%9A%E5%A4%A9%E6%A9%9F-%E5%85%AB%E5%AD%97%E6%8E%92%E7%9B%A4%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8ai%E7%AE%97%E5%91%BD/id1439752810",
+          "source_url": "https://apps.apple.com/tw/app/%E5%BE%88%E8%AE%9A%E5%A4%A9%E6%A9%9F-%E5%85%AB%E5%AD%97%E6%8E%92%E7%9B%A4%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8ai%E7%AE%97%E5%91%BD/id1439752810",
+          "summary": "八字、紫微、易经和灵签应用，列示本地排盘、AI 解释、追问及任务点数。",
+          "languages": [
+            "zh-Hans",
+            "zh-Hant",
+            "en",
+            "ja",
+            "ko"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "birth-chart",
+        "calendar",
+        "cultural-learning",
+        "iching",
+        "journal"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "relationships",
+        "self-understanding",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "bazi",
+        "chinese-folk",
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-7ab7bdd33634f0bb831e",
+      "name": "慈山寺佛教艺术博物馆线上馆藏",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://tszshanmuseum.org/cn/collection/item/%E8%A7%82%E9%9F%B3%E8%8F%A9%E8%90%A8%E5%9D%90%E5%83%8F/21",
+          "source_url": "https://www.tszshanmuseum.org/cn/collection/item/%E8%A7%82%E9%9F%B3%E8%8F%A9%E8%90%A8%E5%9D%90%E5%83%8F/21",
+          "summary": "有出处的佛教艺术馆藏介绍，此次检查观音坐像及立体预览入口。",
+          "languages": [
+            "zh"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "deity-knowledge"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "zen"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-df364f30eef25b288bc8",
+      "name": "所澤神明社 Web 御神签",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://shinmeisha.or.jp/omikuji/",
+          "source_url": "https://shinmeisha.or.jp/omikuji/",
+          "summary": "所澤神明社公开 Web 御神签入口，说明拍手、祈念后点击抽签；本轮未操作抽签。",
+          "languages": [
+            "ja"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-18T01:05:25+00:00"
+        }
+      ],
+      "features": [
+        "omikuji",
+        "prayer"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery",
+        "daily-practice",
+        "settle-feelings"
+      ],
+      "traditions": [
+        "shinto"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-371bd5944e4681c764e5",
+      "name": "易決 EasyJue",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://easyjue.com/",
+          "source_url": "https://easyjue.com/",
+          "summary": "面向问题整理与自我反思的易经 AI 网页工具。",
+          "languages": [
+            "zh-Hant"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "daily-guidance",
+        "iching"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "self-understanding"
+      ],
+      "traditions": [
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-ab55208bc44d3b4e9803",
+      "name": "曹洞宗経典",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?hl=ja&id=jp.or.sotoshu",
+          "source_url": "https://play.google.com/store/apps/details?hl=ja&id=jp.or.sotoshu",
+          "summary": "曹洞宗官方经书阅读应用。",
+          "languages": [
+            "ja"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "zen"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-bd2fb83850770dd926d0",
+      "name": "正一经书（Windsails）",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://play.google.com/store/apps/details?hl=zh&id=gz.aas.zybooks",
+          "source_url": "https://play.google.com/store/apps/details?hl=zh&id=gz.aas.zybooks",
+          "summary": "独立开发者发布的道教经书与文化阅读应用。",
+          "languages": [],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "cultural-learning",
+        "sacred-texts"
+      ],
+      "need_hypotheses": [
+        "cultural-discovery"
+      ],
+      "traditions": [
+        "daoism"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-3a10949aa76d48c11830",
+      "name": "测天机 Tianji",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://cetianji.com/",
+          "source_url": "https://www.cetianji.com/",
+          "summary": "厂商声称结合多套命理计算与 DeepSeek 生成分析和追问的产品。",
+          "languages": [],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-19T02:09:13+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "birth-chart",
+        "compatibility",
+        "iching"
+      ],
+      "need_hypotheses": [
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "bazi",
+        "western-astrology",
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-a3ae7b7fcd3f9daf4c1f",
+      "name": "爻知 YaoWise",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://yaowise.com/en/",
+          "source_url": "https://yaowise.com/en/",
+          "summary": "官网列示写下问题、六次触控起卦、AI 解读及日历提醒，操作未实测。",
+          "languages": [
+            "zh",
+            "en",
+            "ja",
+            "ko"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-11-07T08:06:09+00:00"
+        }
+      ],
+      "features": [
+        "iching",
+        "reminders"
+      ],
+      "need_hypotheses": [
+        "daily-practice",
+        "self-understanding"
+      ],
+      "traditions": [
+        "yi"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-2be2de5dce37e0676d15",
+      "name": "缘份居紫微排盘 API",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+          "source_url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+          "summary": "需要密钥的紫微排盘接口；主站明确服务地域限制。",
+          "languages": [
+            "zh-Hans",
+            "zh-Hant"
+          ],
+          "ai_status": "unknown",
+          "last_checked_at": "2026-10-22T02:28:35+00:00"
+        }
+      ],
+      "features": [
+        "birth-chart"
+      ],
+      "need_hypotheses": [
+        "self-understanding"
+      ],
+      "traditions": [
+        "bazi"
+      ],
+      "integration_research": [
+        {
+          "site_id": 80,
+          "mode": "api",
+          "url": "https://doc.yuanfenju.com/bazi/zwpan.html",
+          "documentation_status": "documented",
+          "commercial_permission": "restricted",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "checked_at": "2026-10-22T02:28:35+00:00",
+          "readiness": "restricted"
+        }
+      ],
+      "available_inside_aggregator": false
+    },
+    {
+      "product_key": "product-56d4bfa833391773d15b",
+      "name": "사주GPT SajuGPT",
+      "availability": "vendor_listed",
+      "cultural_review": "pending",
+      "entrypoints": [
+        {
+          "url": "https://apps.apple.com/kr/app/%EC%82%AC%EC%A3%BCgpt/id1547399137",
+          "source_url": "https://apps.apple.com/kr/app/%EC%82%AC%EC%A3%BCgpt/id1547399137",
+          "summary": "韩国厂商列示结合四柱、塔罗和西方占星的 AI 咨询应用。",
+          "languages": [
+            "ko"
+          ],
+          "ai_status": "vendor_claimed",
+          "last_checked_at": "2026-10-15T01:08:39+00:00"
+        }
+      ],
+      "features": [
+        "ai-dialogue",
+        "birth-chart",
+        "compatibility",
+        "tarot"
+      ],
+      "need_hypotheses": [
+        "relationships",
+        "self-understanding"
+      ],
+      "traditions": [
+        "saju",
+        "tarot",
+        "western-astrology"
+      ],
+      "integration_research": [],
+      "available_inside_aggregator": false
+    }
+  ],
+  "needs": [
+    {
+      "slug": "settle-feelings",
+      "name_zh": "安顿情绪",
+      "description": "用简短练习、祈祷或记录整理当下感受。"
+    },
+    {
+      "slug": "self-understanding",
+      "name_zh": "理解自己",
+      "description": "借助文化工具和提问认识自身想法。"
+    },
+    {
+      "slug": "relationships",
+      "name_zh": "反思关系",
+      "description": "帮助表达和观察关系议题。"
+    },
+    {
+      "slug": "daily-practice",
+      "name_zh": "建立日常仪式",
+      "description": "用提醒、历法和练习保持节律。"
+    },
+    {
+      "slug": "cultural-discovery",
+      "name_zh": "探索文化与神祇",
+      "description": "在来源和语境中学习传统及象征。"
+    },
+    {
+      "slug": "belonging",
+      "name_zh": "寻找社群归属",
+      "description": "寻找与自己文化和兴趣相近的交流入口。"
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "yi",
+      "name_zh": "易经与六爻",
+      "region": "东亚",
+      "context_notes": "作为经典与占筮实践记录；不等同于所有道教信仰。"
+    },
+    {
+      "slug": "bazi",
+      "name_zh": "八字与紫微斗数",
+      "region": "东亚",
+      "context_notes": "命理计算与解释单独研究，不假定每种方法都有神祇。"
+    },
+    {
+      "slug": "daoism",
+      "name_zh": "道教",
+      "region": "东亚",
+      "context_notes": "区分道教宗派、神祇、经典与民俗；优先宫观及学术来源。"
+    },
+    {
+      "slug": "chinese-folk",
+      "name_zh": "华人地方与民间信仰",
+      "region": "东亚",
+      "context_notes": "妈祖、城隍等按地域与庙宇记录，避免与道教强制合并。"
+    },
+    {
+      "slug": "shinto",
+      "name_zh": "日本神道",
+      "region": "东亚",
+      "context_notes": "神道的 kami 保留本地称谓与神社语境。"
+    },
+    {
+      "slug": "saju",
+      "name_zh": "韩国四柱与民俗实践",
+      "region": "东亚",
+      "context_notes": "四柱、巫俗和地方信仰应在后续拆分。"
+    },
+    {
+      "slug": "zen",
+      "name_zh": "禅宗与正念实践",
+      "region": "亚洲与全球",
+      "context_notes": "区分佛教修习、世俗正念、菩萨和神祇。"
+    },
+    {
+      "slug": "tibetan-buddhism",
+      "name_zh": "藏传佛教",
+      "region": "亚洲与全球",
+      "context_notes": "尊、菩萨和护法的类别与传承语境分别保存。"
+    },
+    {
+      "slug": "theravada",
+      "name_zh": "上座部佛教",
+      "region": "亚洲与全球",
+      "context_notes": "不强行套用有神论分类；分开记录经典、佛陀与禅修。"
+    },
+    {
+      "slug": "hindu",
+      "name_zh": "印度教与吠陀占星",
+      "region": "南亚",
+      "context_notes": "多个宗派和地方传统待细分；占星产品与神祇知识分开。"
+    },
+    {
+      "slug": "jain",
+      "name_zh": "耆那教",
+      "region": "南亚",
+      "context_notes": "祖师、修行和宗教概念保留自身分类。"
+    },
+    {
+      "slug": "sikh",
+      "name_zh": "锡克教",
+      "region": "南亚",
+      "context_notes": "独一神概念与 Guru 分开；不把宗师等同神祇。"
+    },
+    {
+      "slug": "western-astrology",
+      "name_zh": "西方占星",
+      "region": "欧美与全球",
+      "context_notes": "现代产品与占星历史分开；不把天文计算精度等同预测有效性。"
+    },
+    {
+      "slug": "tarot",
+      "name_zh": "塔罗与雷诺曼",
+      "region": "欧美与全球",
+      "context_notes": "象征性反思产品；牌面形象不自动当作宗教神祇。"
+    },
+    {
+      "slug": "norse",
+      "name_zh": "北欧传统与符文",
+      "region": "欧洲",
+      "context_notes": "区分历史资料、当代信仰和现代符文占卜。"
+    },
+    {
+      "slug": "greco-roman",
+      "name_zh": "古希腊与古罗马传统",
+      "region": "欧洲",
+      "context_notes": "希腊与罗马神名保留独立记录，不机械视作同一实体。"
+    },
+    {
+      "slug": "celtic",
+      "name_zh": "凯尔特诸传统",
+      "region": "欧洲",
+      "context_notes": "不同地域的传统待拆分，避免以现代想象概括历史。"
+    },
+    {
+      "slug": "slavic",
+      "name_zh": "斯拉夫诸传统",
+      "region": "欧洲",
+      "context_notes": "区分地区、历史证据与现代重建实践。"
+    },
+    {
+      "slug": "wicca",
+      "name_zh": "威卡与当代异教",
+      "region": "欧洲",
+      "context_notes": "当代宗教实践与历史神祇研究分开。"
+    },
+    {
+      "slug": "christian",
+      "name_zh": "基督宗教",
+      "region": "中东与全球",
+      "context_notes": "宗派待细分；上帝、耶稣、圣人和天使保留不同类型。"
+    },
+    {
+      "slug": "islam",
+      "name_zh": "伊斯兰传统",
+      "region": "中东与全球",
+      "context_notes": "独一神信仰按自身语境记录；不归入占卜功能。"
+    },
+    {
+      "slug": "sufism",
+      "name_zh": "苏菲诸传统",
+      "region": "中东与全球",
+      "context_notes": "区分不同传承的 dhikr 和修习，不将实践商品化结论预设为事实。"
+    },
+    {
+      "slug": "judaism",
+      "name_zh": "犹太传统",
+      "region": "中东与全球",
+      "context_notes": "经典、卡巴拉和礼仪分开；不将独一神概念当作多神谱系。"
+    },
+    {
+      "slug": "zoroastrian",
+      "name_zh": "琐罗亚斯德教",
+      "region": "中东与全球",
+      "context_notes": "历史与当代社群分开记录。"
+    },
+    {
+      "slug": "mesopotamia",
+      "name_zh": "古代两河流域传统",
+      "region": "中东与全球",
+      "context_notes": "古代资料与当代复兴实践分别标记。"
+    },
+    {
+      "slug": "yoruba-ifa",
+      "name_zh": "约鲁巴 Ifá 与 Òrìṣà",
+      "region": "非洲",
+      "context_notes": "标记具体传承与社群；学习工具不等同传统祭司服务。"
+    },
+    {
+      "slug": "akan",
+      "name_zh": "阿坎诸传统",
+      "region": "非洲",
+      "context_notes": "按地域与社群研究；优先加纳文化机构。"
+    },
+    {
+      "slug": "vodun",
+      "name_zh": "西非 Vodun 诸传统",
+      "region": "非洲",
+      "context_notes": "西非 Vodun、海地 Vodou 以及媒体刻板印象分开。"
+    },
+    {
+      "slug": "egypt",
+      "name_zh": "古埃及传统",
+      "region": "非洲",
+      "context_notes": "博物馆知识、历史崇拜与当代重建信仰分开。"
+    },
+    {
+      "slug": "afro-brazilian",
+      "name_zh": "巴西 Candomblé 与 Umbanda",
+      "region": "美洲",
+      "context_notes": "两者和各支系待拆分；不把 Orixá 与其他传统自动合并。"
+    },
+    {
+      "slug": "haitian-vodou",
+      "name_zh": "海地 Vodou",
+      "region": "美洲",
+      "context_notes": "lwa 保留当地称谓；不与西非 Vodun 或约鲁巴直接等同。"
+    },
+    {
+      "slug": "maya",
+      "name_zh": "玛雅诸传统",
+      "region": "美洲",
+      "context_notes": "区分当代玛雅社群与古代史料；传统历法不等同西方占星。"
+    },
+    {
+      "slug": "nahua",
+      "name_zh": "纳瓦诸传统",
+      "region": "美洲",
+      "context_notes": "保留具体社群及历史语境。"
+    },
+    {
+      "slug": "andean",
+      "name_zh": "安第斯诸传统",
+      "region": "美洲",
+      "context_notes": "克丘亚、艾马拉及地方传统待细分。"
+    },
+    {
+      "slug": "dine",
+      "name_zh": "Diné／纳瓦霍传统",
+      "region": "美洲",
+      "context_notes": "优先社群授权资料，不泛化为全部北美原住民传统。"
+    },
+    {
+      "slug": "maori",
+      "name_zh": "毛利诸传统",
+      "region": "大洋洲",
+      "context_notes": "保留 iwi 差异；atua 按文化语境解释；优先社群与公共机构。"
+    },
+    {
+      "slug": "hawaiian",
+      "name_zh": "夏威夷原住民传统",
+      "region": "大洋洲",
+      "context_notes": "区分夏威夷社群资料与泛波利尼西亚商业叙事。"
+    },
+    {
+      "slug": "aboriginal-australia",
+      "name_zh": "澳大利亚原住民各社群（待细分）",
+      "region": "大洋洲",
+      "context_notes": "必须按具体 Nation/语言社群细分；不收录未授权的受限知识。"
+    },
+    {
+      "slug": "turkish-coffee",
+      "name_zh": "土耳其咖啡占卜与民俗",
+      "region": "欧亚",
+      "context_notes": "民俗娱乐与宗教信仰分开；不推断咖啡占卜代表伊斯兰。"
+    }
+  ]
+}

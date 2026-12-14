@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.d(t,{M:function(){return l}});var n,a=r(67294),i=r(9981),o=(n||(n=r.t(a,2)))[" useId ".trim().toString()]||(()=>void 0),s=0;function l(e){let[t,r]=a.useState(o());return(0,i.b)(()=>{e||r(e=>e??String(s++))},[e]),e||(t?`radix-${t}`:"")}})

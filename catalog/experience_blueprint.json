@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "status": "design_proposal",
+  "product_direction": "以可玩的全球神秘群岛承接娱乐、文化探索和自我表达，文字依动作与主动兴趣分层出现。",
+  "experience_id": "echo-islands-first-chapter",
+  "working_title": "回声群岛",
+  "content_type": "original_fiction_with_cultural_references",
+  "culture_references": [
+    {"entity_slug": "thor", "theme": "雷声与守护", "source_url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-religion/", "use": "文化线索，原创小游戏另行标识"}
+  ],
+  "steps": [
+    {"id":"arrival","action":"select_island","feedback":"场景靠近所选小岛","copy_budget_chars":[6,16],"next":"echo"},
+    {"id":"echo","action":"repeat_chime_pattern","feedback":"每次敲击有光和可选音效，完成后星门点亮","help":"旅伴可帮助完成，不扣除收藏","copy_budget_chars":[6,16],"next":"symbol"},
+    {"id":"symbol","action":"flip_symbol_card","feedback":"获得灯、羽或镜的原创符号","copy_budget_chars":[15,35],"next":"choice"},
+    {"id":"choice","action":"choose_response","choices":[{"id":"forward","effect":"出现发光小桥"},{"id":"share","effect":"同行者的灯亮起"},{"id":"rest","effect":"出现避雨亭"}],"next":"story"},
+    {"id":"story","action":"optional_reveal","reading_gate":false,"layers":[{"id":"hint","copy_budget_chars":[15,35]},{"id":"short_story","copy_budget_chars":[40,90]},{"id":"culture","copy_budget_chars":[100,220],"requires":"reviewed_cultural_reference"}],"next":"collection"},
+    {"id":"collection","action":"plant_souvenir","feedback":"个人岛屿增加可见物件，保留世界、符号与回应","next":"arrival"}
+  ],
+  "future_minigames": ["符号拼合","阴阳爻拖动","咖啡图案观察","神话渡口分支","双人星桥"],
+  "prototype_state": ["world","step","motif","response","reading","inventory"],
+  "persistence": "原型使用当前可视化的本地互动状态；生产用户进度在独立用户存储中实现。",
+  "success_metrics": ["首次动作启动","首回合完成","分支尝试","主动展开文字","下一章选择"],
+  "runtime": "原型为预设分支，不调用第三方 API 或生成模型。"
+}

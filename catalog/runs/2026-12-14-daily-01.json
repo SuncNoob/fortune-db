@@ -1,0 +1,1212 @@
+{
+  "format_version": 1,
+  "run_id": "2026-12-14-daily-01",
+  "observed_at": "2026-12-14T06:22:02+00:00",
+  "status": "completed",
+  "notes": "实际执行12个计划与10次补充搜索，其中Akan定向查询重复一次，保存21条不同查询执行。新增6个有官方发布资料的产品／资源、1个候选及6个限定文化语境的实体；局部复核AKO/Fincan/Lumi，保留未修改字段。新API文档需要密钥，聚合用途许可仍未知，未调用。最近既有完成记录为2026-11-09，未见11-10至12-13运行记录，原因未知且未回填。未购买、开户、申请合作、提交个人资料、发送第三方消息或训练模型。",
+  "sources": [
+    {
+      "key": "ako",
+      "url": "https://ako.maori.nz/",
+      "title": "AKO 本轮恢复可读的官网",
+      "publisher": "Māori Net Limited",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列Māori自主学习、创作分享与Tamariki/Wānanga/Tuku Iho三个入口，厂商称由毛利人拥有和运营，未登录。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "ako-kids",
+      "url": "https://ako.maori.nz/explore/kids",
+      "title": "AKO Tamariki 公共资源导航",
+      "publisher": "Māori Net Limited",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "公共页按年龄组织书、卡片及游戏入口；只读目录，未打开或下载课程资源。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "ako-terms",
+      "url": "https://ako.maori.nz/legal/learner-terms",
+      "title": "AKO 学员条款",
+      "publisher": "Māori Net Limited",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "2026-11-09版说明创作者内容审核、年龄账户边界及课程访问时长；未经许可不能复制、分享或转售学习材料。",
+      "training_rights": "restricted",
+      "rights_notes": "条款明确限制未经许可复制、分享、转售课程和资源；仅保存自写短摘要，不建立训练样本。"
+    },
+    {
+      "key": "ako-privacy",
+      "url": "https://ako.maori.nz/legal/privacy",
+      "title": "AKO 隐私政策",
+      "publisher": "Māori Net Limited",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "政策列账户、课程进度、社区与AI helper问题，问答可传给AI提供方并留存12个月；不据此推断所有课程由AI生成。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "fincan",
+      "url": "https://fincan.ai/",
+      "title": "Fincan 本轮官方说明",
+      "publisher": "Tanzi Labs LLC",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列19种语言、Android及iPhone与配套Apple Watch；四张杯照、追问、日记、日历及社交入口均为厂商说明，未上传照片。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "fincan-privacy",
+      "url": "https://fincan.ai/privacy",
+      "title": "Fincan 隐私政策",
+      "publisher": "Tanzi Labs LLC",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "政策披露OpenAI主路径、Gemini备用及可选语音、Firebase和广告处理；上传照片和个人化资料范围分别说明，未验证实际网络流量。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "fincan-android-fail",
+      "url": "https://play.google.com/store/apps/details?id=com.tanzilabs.fincan",
+      "title": "Fincan Android 商店读取失败",
+      "publisher": "Tanzi Labs LLC",
+      "source_kind": "official_store",
+      "access_status": "blocked",
+      "summary": "官网有Android链接，但该商店页工具不可读；平台仅记录为官网列示，不认定已安装验证。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "lumi",
+      "url": "https://tarotlumi.com/",
+      "title": "Lumi 本轮功能复核",
+      "publisher": "Lumi",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列牌组选择、抽牌、AI追问、自建牌阵、社区牌阵与月历；网页与应用范围有区别，未进入对话或复制牌义。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "lumi-privacy",
+      "url": "https://tarotlumi.com/privacy/",
+      "title": "Lumi 隐私政策",
+      "publisher": "Lumi",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "政策区分临时AI请求、可选注册后进度同步和Firebase分析；头像本地保存为厂商承诺，未进行数据流测试。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "hori",
+      "url": "https://hori.chat/",
+      "title": "Hori AI 官方15工具说明",
+      "publisher": "Yumeta Lab",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网列15工具与Web/Android/iOS，称先计算历法和天文坐标再回答；计算一致性与AI解释效果未实测。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "hori-store",
+      "url": "https://play.google.com/store/apps/details?hl=ko&id=chat.hori.app",
+      "title": "Hori Android 开发者发布页",
+      "publisher": "Yumeta Lab",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列在同一对话结合不同工具、15类运势工具及内购；开发者申报可能收集个人、财务等数据，未读取用户评论作功能证据。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "hori-privacy",
+      "url": "https://hori.chat/privacy",
+      "title": "Hori 隐私政策",
+      "publisher": "Yumeta Lab",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "政策列出生信息、对话和记忆，披露AI3主路径及OpenRouter备用与模型提供商；删除后受限留存14日等均未独立验证。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "islam",
+      "url": "https://play.google.com/store/apps/details?id=com.ai.islam",
+      "title": "Islam AI 开发者商店说明",
+      "publisher": "Mohamed-el-Amine Mansouri",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列来源卡片、经文与圣训学习、学派差异、礼拜及14语；更新说明问答可保留90天以改进答案且不关联账户，实际范围未测试。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "islam-policy-link",
+      "url": "https://islam-app.co.uk/privacy-policy.html",
+      "title": "Islam AI 政策迁移入口",
+      "publisher": "Islam AI",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "商店政策链接仅指向新的privacy页面；没有读到完整政策正文。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "islam-policy-fail",
+      "url": "https://islam-app.co.uk/privacy",
+      "title": "Islam AI 完整隐私政策读取失败",
+      "publisher": "Islam AI",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "目标政策页工具不可访问，仅保留商店披露，未声称完整政策已核实。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "wheel",
+      "url": "https://apps.apple.com/us/app/wheel-of-the-year-moon-magic/id1661354949",
+      "title": "Wheel of the Year 开发者商店说明",
+      "publisher": "Runic Labs LLC",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "列南北半球、两套节日选项、触感转轮、倒计时组件与Ogham学习；当代厂商文化解释不视为所有凯尔特传统共同标准。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "wheel-privacy",
+      "url": "https://runiclabs.com/privacy.html",
+      "title": "Runic Labs 通用隐私政策",
+      "publisher": "Runic Labs LLC",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "公司政策列账户、设备、文件和第三方处理；为跨服务通用政策，不能据此认定每项权限均由该应用调用。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "mayatime",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=ru.mayatime.calculator",
+      "title": "Tzolkin / Mayatime 开发者商店说明",
+      "publisher": "Mayatime",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "当前正文列Dreamspell、出生日期Kin计算、Oracle Cross与周期及离线；搜索摘要与正文名称范围不同，以本次正文为准。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "mayatime-privacy-fail",
+      "url": "https://mayatime.ru/privacy",
+      "title": "Mayatime 隐私页读取失败",
+      "publisher": "Mayatime",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "官方商店指向政策不可读，不将开发者不收集数据的申报当作独立验证。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "remil",
+      "url": "https://www.remil.com.tr/",
+      "title": "Remil 官方产品与体验说明",
+      "publisher": "Remil",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列角色选择、杯照等输入、刻意等待后通知并揭开模糊解读，称使用Claude且全免费；与商店内购说明存在范围差异。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "remil-store",
+      "url": "https://play.google.com/store/apps/details?hl=tr&id=com.remil.app",
+      "title": "Remil 官网链接的Android商店",
+      "publisher": "Adixi İnovatif Yazılım",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "同名角色与官网直接链接支持产品对应；商店列内购，更新说明看广告可缩短等待，数据申报列第三方分享，未实测。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "remil-privacy-fail",
+      "url": "https://www.remil.com.tr/gizlilik",
+      "title": "Remil 官网隐私页读取失败",
+      "publisher": "Remil",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "官网政策入口无法读取；照片传AI与不分享表述的具体边界待澄清。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "remil-app-privacy-fail",
+      "url": "https://www.remil.app/yasal/gizlilik",
+      "title": "Remil 商店政策页无正文",
+      "publisher": "Remil",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "商店政策页仅要求JavaScript，没有可读隐私正文。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "free-home",
+      "url": "https://freeastrologyapi.com/",
+      "title": "FreeAstrologyAPI 官方目录",
+      "publisher": "FreeAstrologyAPI",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "列印度与西方占星、Panchang和位置时区工具；未将品牌Free或预览200响应当作无限免费或实测成功。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "free-docs",
+      "url": "https://freeastrologyapi.com/api-docs",
+      "title": "FreeAstrologyAPI 文档入口",
+      "publisher": "FreeAstrologyAPI",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "正式文档列多个类别，PDF报告接口标尚未发布；不将预告计为当前可用功能。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "free-endpoint",
+      "url": "https://freeastrologyapi.com/api-reference/western-astrology/planets",
+      "title": "FreeAstrologyAPI 西方行星接口文档",
+      "publisher": "FreeAstrologyAPI",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "文档列POST /western/planets、API Key、日期时间地点时区及JSON响应；九语表格与te示例范围有出入，未调用。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "free-price",
+      "url": "https://freeastrologyapi.com/pricing",
+      "title": "FreeAstrologyAPI 配额与价格",
+      "publisher": "FreeAstrologyAPI",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "免费层列每日500请求与每秒1请求，另有付费层；各层权限与税费需按使用范围核实，未注册或购买。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "free-terms",
+      "url": "https://freeastrologyapi.com/terms-of-use",
+      "title": "FreeAstrologyAPI 使用条款",
+      "publisher": "FreeAstrologyAPI",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "允许在自有应用集成，但未经书面许可不能转售、转授权、再分发或建立竞争服务；未来聚合用途仍需界定。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "free-privacy",
+      "url": "https://freeastrologyapi.com/privacy-policy",
+      "title": "FreeAstrologyAPI 隐私政策",
+      "publisher": "FreeAstrologyAPI",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "政策列注册姓名邮箱与使用分析；条款又称不收集个人信息，未据此认定无数据收集，出生参数保留方式未充分说明。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "pachacamac",
+      "url": "https://museos.cultura.pe/museos/museo-de-sitio-pachacamac/",
+      "title": "秘鲁文化部 Pachacamac 馆藏与数字入口",
+      "publisher": "Ministerio de Cultura del Perú",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "机构说明Lima/Wari/Ychma/Inca文物与Pachacamac偶像，并链接虚拟参观与在线馆藏；Pachacamac与Pachamama不等同。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "pachacamac-runtime-fail",
+      "url": "https://visitavirtual.cultura.pe/recorridos/MSPAC/museo-sitio-pachacamac/index.html",
+      "title": "Pachacamac 虚拟参观正文缺失",
+      "publisher": "Ministerio de Cultura del Perú",
+      "source_kind": "official",
+      "access_status": "blocked",
+      "summary": "运行页只有外壳，未读到展览内容或完成漫游，按候选保留。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "peru-gov-fail",
+      "url": "https://www.gob.pe/20871-visitar-los-museos-virtuales-del-ministerio-de-cultura",
+      "title": "秘鲁政府虚拟博物馆说明读取失败",
+      "publisher": "Gobierno del Perú",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "政府服务页工具不可访问，不据搜索摘要认定具体展览已可用。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "nyame",
+      "url": "https://www.getty.edu/cona/CONAIconographyRecord.aspx?iconid=901002517",
+      "title": "Getty Nyame 图像学词条",
+      "publisher": "Getty Research Institute",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "词条将Nyame归入Asante神祇与创造者语境；只保留机构分类，不扩成所有阿坎人的唯一神学表述。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "nyame-history",
+      "url": "https://ugspace.ug.edu.gh/items/bdac8efa-df5e-4ffb-b7f2-e4b638485629",
+      "title": "加纳大学 Nyame 历史研究条目",
+      "publisher": "University of Ghana / Ghana Journal of Religion and Theology",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "只读题录及短摘要，反映Akan神观念有历史研究维度；未下载论文，不从摘要推断全文结论。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "gye-stamp",
+      "url": "https://collections.si.edu/search/record/ark%3A/65665/ys751a864bfa82e4e7583ebe85731de573c",
+      "title": "史密森尼 gye nyame 印章馆藏",
+      "publisher": "National Museum of African Art / Smithsonian",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "记录阿坎作者与加纳来源的gye nyame印章，权利标usage conditions apply；未下载图片，不因目录存在推断CC0或完整符号义。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "gye-original-fail",
+      "url": "https://africa.si.edu/collection/object/nmafa_2010-10-388",
+      "title": "非洲艺术馆原页面读取失败",
+      "publisher": "National Museum of African Art",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "原馆页不可读，另读到史密森尼馆藏目录；未把搜索摘要含义直接入库。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "wonnarua",
+      "url": "https://australian.museum/learn/cultures/first-nations-collections/hunter-valley/the-wonnarua/",
+      "title": "Australian Museum Wonnarua 说明",
+      "publisher": "Australian Museum",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "公开资料将Baiame记为Wonnarua造景叙事中的spirit；特定社群和土地关系需保留，公开不等于商业或训练许可。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "hssa",
+      "url": "https://hindusocietysa.com.au/temple-deities/",
+      "title": "南澳印度教社群寺庙尊像介绍",
+      "publisher": "Hindu Society of South Australia",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "该寺庙将Durga、Lakshmi和Saraswati分别关联Shakti、财富和知识；不复制祈祷文，不以特定寺庙表述覆盖全部教派。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "citygod",
+      "url": "https://www.citygod.org.tw/",
+      "title": "松山霞海城隍廟主祀说明",
+      "publisher": "松山霞海城隍廟",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "庙方说明城隍老爷的地方守护与善恶审理角色、移民分灵背景；不与大稻埕同名庙或全部城隍实体合并。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    },
+    {
+      "key": "guanyin-fail",
+      "url": "https://www.dpm.org.cn/collection/religion/232969.html",
+      "title": "故宫狮吼观音页面读取失败",
+      "publisher": "故宫博物院",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "实际页面工具不可访问，未以搜索摘要新增显现或改写已有观音实体。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开产品信息、原始链接和自主短摘要；未取得模型训练授权，不复制课程、图像、经文或用户内容。"
+    }
+  ],
+  "sites": [
+    {
+      "name": "Hori AI（호리）",
+      "url": "https://hori.chat/",
+      "kind": "consumer_app",
+      "update_mode": "snapshot",
+      "summary": "韩国厂商列示15工具的AI对话聚合产品。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "hori",
+      "traditions": [
+        "saju",
+        "western-astrology",
+        "tarot",
+        "bazi",
+        "hindu",
+        "yi"
+      ],
+      "features": [
+        {
+          "slug": "ai-dialogue",
+          "details": "厂商称在一个对话中组合15类工具，先计算再解释；工具选择、计算与回答未实测。",
+          "source_key": "hori"
+        },
+        {
+          "slug": "birth-chart",
+          "details": "列四柱、西方占星、紫微和吠陀等不同计算系统，不合并其文化含义。",
+          "source_key": "hori"
+        },
+        {
+          "slug": "tarot",
+          "details": "官网列牌阵解释，未抽牌。",
+          "source_key": "hori"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "pricing_notes": "商店有内购，金额未核实。",
+      "personal_data_notes": "政策列出生信息、对话及记忆，披露AI3及OpenRouter与模型商；删除可受限保留14日。未验证数据路由或所谓不训练承诺。",
+      "wellbeing_notes": "厂商功能、文化解释和预测或疗愈效果未经独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Hori AI（호리）",
+        "availability": "vendor_listed",
+        "source_key": "hori"
+      },
+      "field_sources": {
+        "personal_data_notes": "hori-privacy",
+        "pricing_notes": "hori-store"
+      },
+      "additional_source_keys": [
+        "hori-store",
+        "hori-privacy"
+      ]
+    },
+    {
+      "name": "Islam AI: Quran, Prayer & Chat",
+      "url": "https://play.google.com/store/apps/details?id=com.ai.islam",
+      "kind": "consumer_app",
+      "update_mode": "snapshot",
+      "summary": "列来源问答、宗教学习与礼拜工具的Android应用。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "islam",
+      "traditions": [
+        "islam"
+      ],
+      "features": [
+        {
+          "slug": "ai-dialogue",
+          "details": "列带来源卡片的问答与学派差异；引用真实性、学术可靠性未测试。",
+          "source_key": "islam"
+        },
+        {
+          "slug": "sacred-texts",
+          "details": "列经文阅读、tafsir及圣训来源查阅，未复制文本或下载音频。",
+          "source_key": "islam"
+        },
+        {
+          "slug": "qibla-prayer-times",
+          "details": "列礼拜时段、朝向和提醒，未验证位置或计算方法。",
+          "source_key": "islam"
+        }
+      ],
+      "languages": [
+        "en",
+        "ar",
+        "bn",
+        "zh",
+        "fil",
+        "fr",
+        "de",
+        "hi",
+        "id",
+        "ms",
+        "pt",
+        "ru",
+        "es",
+        "tr"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "商店列内购，金额未核实。",
+      "personal_data_notes": "开发者申报可能收集个人资料及消息等；商店更新称问答不关联账户保留最多90日。完整政策页迁移后不可读；设备端功能声明不泛化到所有问答。",
+      "wellbeing_notes": "厂商功能、文化解释和预测或疗愈效果未经独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Islam AI: Quran, Prayer & Chat",
+        "availability": "vendor_listed",
+        "source_key": "islam"
+      },
+      "additional_source_keys": [
+        "islam-policy-link",
+        "islam-policy-fail"
+      ]
+    },
+    {
+      "name": "Wheel of the Year - Moon Magic",
+      "url": "https://apps.apple.com/us/app/wheel-of-the-year-moon-magic/id1661354949",
+      "kind": "consumer_app",
+      "update_mode": "snapshot",
+      "summary": "围绕节令、半球选择与Ogham学习的当代文化应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "wheel",
+      "traditions": [
+        "celtic",
+        "wicca"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "列南北半球与两套节日选项、交互转轮及倒计时组件；改半球后组件可能延迟4小时，未实测。",
+          "source_key": "wheel"
+        },
+        {
+          "slug": "reminders",
+          "details": "可选节日、月相、Ogham等提醒。",
+          "source_key": "wheel"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "列Ogham学习、触感反馈和自然象征；当代厂商解释不当作全部凯尔特传统统一标准。",
+          "source_key": "wheel"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS"
+      ],
+      "pricing_notes": "免费安装及内购，未核实当前付费项目具体金额。",
+      "personal_data_notes": "公司通用政策列账户、文件、设备与合作商处理；不能认定该应用一定调用所有列示权限。",
+      "wellbeing_notes": "厂商功能、文化解释和预测或疗愈效果未经独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Wheel of the Year - Moon Magic",
+        "availability": "vendor_listed",
+        "source_key": "wheel"
+      },
+      "field_sources": {
+        "personal_data_notes": "wheel-privacy"
+      },
+      "additional_source_keys": [
+        "wheel-privacy"
+      ]
+    },
+    {
+      "name": "Tzolkin – Mayan Calendar（Mayatime）",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=ru.mayatime.calculator",
+      "kind": "consumer_app",
+      "update_mode": "snapshot",
+      "summary": "开发者标示为Dreamspell相关的Tzolkin符号与周期工具。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "mayatime",
+      "traditions": [
+        "maya"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "实际正文列出生日期Kin、Oracle Cross、Kin合计与周期及离线，未执行日期换算。",
+          "source_key": "mayatime"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "开发者明确采用Dreamspell相关体系，不认定为玛雅社群传统历法的权威版本。",
+          "source_key": "mayatime"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "商店开发者申报不收集、不分享；完整隐私页读取失败，离线与数据流未实测。",
+      "wellbeing_notes": "厂商功能、文化解释和预测或疗愈效果未经独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Tzolkin – Mayan Calendar（Mayatime）",
+        "availability": "vendor_listed",
+        "source_key": "mayatime",
+        "context_notes": "以实际打开正文的Mayatime与Dreamspell说明为准；不把西语商店翻译当成应用支持西语或玛雅语的证据。"
+      },
+      "additional_source_keys": [
+        "mayatime-privacy-fail"
+      ]
+    },
+    {
+      "name": "Remil（remil.com.tr）",
+      "url": "https://www.remil.com.tr/",
+      "kind": "consumer_app",
+      "update_mode": "snapshot",
+      "summary": "以角色、杯照与等待揭示组织体验的当代占卜娱乐产品。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "remil",
+      "traditions": [
+        "turkish-coffee",
+        "tarot"
+      ],
+      "features": [
+        {
+          "slug": "coffee-reading",
+          "details": "选角色、上传1至4张杯照，厂商称刻意等待约5至10分钟后通知并自行揭示模糊解读，未上传。",
+          "source_key": "remil"
+        },
+        {
+          "slug": "tarot",
+          "details": "列牌阵与解读；未操作。",
+          "source_key": "remil"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "称角色由Claude支持、同输入采用不同语气；无模型或准确性独立验证。",
+          "source_key": "remil"
+        }
+      ],
+      "languages": [
+        "tr"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web",
+        "Android"
+      ],
+      "pricing_notes": "官网称全免费、免会员；官网链接的商店列内购并说明广告可缩短等待，具体范围和价格待核实。",
+      "personal_data_notes": "官网称照片送Claude处理，另称不向第三方分享；商店有个人及财务等分享申报，完整政策无法读取。照片、面部与伴侣输入未提交，隐私边界未知。",
+      "wellbeing_notes": "厂商功能、文化解释和预测或疗愈效果未经独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Remil（remil.com.tr）",
+        "availability": "vendor_listed",
+        "source_key": "remil",
+        "context_notes": "官网直接链接com.remil.app且商店同名角色相符；该网站另声明与名为Remil Kum Falı的其他开发者应用无关，不按名称合并。iPhone网页PWA不当作原生iOS应用。"
+      },
+      "additional_source_keys": [
+        "remil-store",
+        "remil-privacy-fail",
+        "remil-app-privacy-fail"
+      ]
+    },
+    {
+      "name": "FreeAstrologyAPI",
+      "url": "https://freeastrologyapi.com/",
+      "kind": "api_provider",
+      "update_mode": "snapshot",
+      "summary": "提供印度和西方占星计算的开发者API目录。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "free-home",
+      "traditions": [
+        "hindu",
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "西方行星接口列出生日期时间、地点时区和结构化JSON，正式文档另列印度占星与Panchang。未调用。",
+          "source_key": "free-endpoint"
+        }
+      ],
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "pt",
+        "ru",
+        "de",
+        "ja",
+        "pl",
+        "tr"
+      ],
+      "countries": [],
+      "platforms": [
+        "API"
+      ],
+      "pricing_notes": "免费层每日500请求、每秒1请求；另有付费层，具体权限按层，税费另计。",
+      "personal_data_notes": "注册要求姓名邮箱，政策列使用分析；出生计算参数的日志和留存细节仍未知，条款无个人信息表述不泛化为零收集。",
+      "wellbeing_notes": "厂商功能、文化解释和预测或疗愈效果未经独立验证。",
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "documented",
+          "url": "https://freeastrologyapi.com/api-reference/western-astrology/planets",
+          "source_key": "free-endpoint",
+          "auth_notes": "文档标API Key，条款要求姓名邮箱注册；未开户或获得密钥。",
+          "licensing_notes": "条款允许自有应用集成，但未经书面许可不能转售、转授权、再分发或建立竞争服务；聚合站的具体用途待确认。"
+        }
+      ],
+      "product": {
+        "name": "FreeAstrologyAPI",
+        "availability": "vendor_listed",
+        "source_key": "free-home",
+        "context_notes": "语言仅为本轮西方行星接口支持表中的9种，不推断所有接口相同；te示例与支持表有差异，未自动扩增。API响应预览不是本轮实际调用。"
+      },
+      "field_sources": {
+        "languages": "free-endpoint",
+        "pricing_notes": "free-price",
+        "personal_data_notes": "free-privacy"
+      },
+      "additional_source_keys": [
+        "free-docs",
+        "free-endpoint",
+        "free-price",
+        "free-terms",
+        "free-privacy"
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://freeastrologyapi.com/api-reference/western-astrology/planets",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "文档已读；需要密钥但未获取，应用集成条款不能扩写为聚合转发或所有商业用途许可。"
+        }
+      ]
+    },
+    {
+      "name": "Pachacamac 虚拟参观（候选）",
+      "url": "https://visitavirtual.cultura.pe/recorridos/MSPAC/museo-sitio-pachacamac/index.html",
+      "kind": "knowledge_platform",
+      "update_mode": "snapshot",
+      "summary": "秘鲁文化部链接的遗址博物馆虚拟参观，当前运行页仅外壳。",
+      "ai_status": "unknown",
+      "verification_status": "candidate",
+      "source_key": "pachacamac-runtime-fail",
+      "traditions": [
+        "andean"
+      ],
+      "features": [],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未实测数据处理，无个人资料提交。",
+      "wellbeing_notes": "厂商功能、文化解释和预测或疗愈效果未经独立验证。",
+      "integrations": [],
+      "product": {
+        "name": "Pachacamac 虚拟参观",
+        "availability": "unverified",
+        "source_key": "pachacamac-runtime-fail",
+        "context_notes": "文化部目录可读但运行正文缺失，候选不进入应用导出；Pachacamac与Pachamama不同，不按近似名称合并神祇或信仰。"
+      },
+      "additional_source_keys": [
+        "pachacamac"
+      ]
+    },
+    {
+      "url": "https://ako.maori.nz/",
+      "update_mode": "patch",
+      "source_key": "ako",
+      "additional_source_keys": [
+        "ako-kids",
+        "ako-terms",
+        "ako-privacy"
+      ],
+      "summary": "毛利人拥有运营的学习平台，本轮官网恢复可读，列分龄资源、创作者课程及AI helper政策。",
+      "ai_status": "vendor_claimed",
+      "pricing_notes": "课程、订阅与实体资源分列，条款列NZD及部分AUD、各商品访问时长；没有购买，金额未核实。",
+      "personal_data_notes": "政策列账户、学习进度和自愿iwi，AI helper问题传AI提供方且保存12个月；未注册或测试。",
+      "field_sources": {
+        "ai_status": "ako-privacy",
+        "pricing_notes": "ako-terms",
+        "personal_data_notes": "ako-privacy"
+      },
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "Tamariki目录按年龄列书、卡片、游戏；课程由独立创作者提供并进行 tikanga/te reo审核，未进入付费课程。",
+          "source_key": "ako"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "仅政策明确披露AI helper回答问题，实际入口与文化教学能力未测试；不据此认定全部课程由AI生成。",
+          "source_key": "ako-privacy"
+        }
+      ]
+    },
+    {
+      "url": "https://fincan.ai/",
+      "update_mode": "patch",
+      "source_key": "fincan",
+      "additional_source_keys": [
+        "fincan-privacy",
+        "fincan-android-fail"
+      ],
+      "summary": "杯照解读、追问、记录与社交应用；官网现列Android、19语与配套Apple Watch功能。",
+      "languages": [
+        "tr",
+        "en",
+        "es",
+        "it",
+        "el",
+        "ar",
+        "de",
+        "fr",
+        "az",
+        "sq",
+        "bs",
+        "hr",
+        "sr",
+        "ru",
+        "hy",
+        "fa",
+        "he",
+        "ro",
+        "bg"
+      ],
+      "platforms": [
+        "iOS",
+        "Android",
+        "watchOS"
+      ],
+      "pricing_notes": "官网列每日一次基础体验，可看广告或等15分钟；Premium列每日3次及每次3问，具体订阅金额未核实。",
+      "personal_data_notes": "政策披露OpenAI主路径和Gemini备用及语音、Firebase、R2与广告处理，说明提交AI前征同意；未验证实际保存、删除或供应商行为。",
+      "field_sources": {
+        "personal_data_notes": "fincan-privacy"
+      },
+      "features": [
+        {
+          "slug": "coffee-reading",
+          "details": "列四张杯照与意图选择，250+符号和准确性是厂商自述，未上传。",
+          "source_key": "fincan"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "可追问；政策称提交意图、资料及历史摘要给模型服务，未实测记忆或解释。",
+          "source_key": "fincan"
+        },
+        {
+          "slug": "journal",
+          "details": "列Defter保存回忆和既往解读。",
+          "source_key": "fincan"
+        },
+        {
+          "slug": "calendar",
+          "details": "官网列Takvim找回历史记录；未操作。",
+          "source_key": "fincan"
+        },
+        {
+          "slug": "community",
+          "details": "列Akış与朋友分享和成就；未进入用户空间。",
+          "source_key": "fincan"
+        }
+      ]
+    },
+    {
+      "url": "https://tarotlumi.com/",
+      "update_mode": "patch",
+      "source_key": "lumi",
+      "additional_source_keys": [
+        "lumi-privacy"
+      ],
+      "summary": "官网列选牌组、抽牌、AI追问、自建及社区牌阵、每日引导和月历。",
+      "personal_data_notes": "政策区分临时AWS欧盟AI请求与注册进度同步；头像称仅本地，另有Firebase分析。未独立测试。",
+      "field_sources": {
+        "personal_data_notes": "lumi-privacy"
+      },
+      "features": [
+        {
+          "slug": "tarot",
+          "details": "选牌组后抽牌与AI解读，可自建牌阵，未操作。",
+          "source_key": "lumi"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "列对既有解读继续聊天和读者角色选择。",
+          "source_key": "lumi"
+        },
+        {
+          "slug": "compatibility",
+          "details": "列星座关系动态解释，不作关系测评验证。",
+          "source_key": "lumi"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "列每日牌及星座提示。",
+          "source_key": "lumi"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "公开列78张Rider-Waite牌义学习，未复制牌义正文。",
+          "source_key": "lumi"
+        },
+        {
+          "slug": "community",
+          "details": "列社区共享牌阵，未查看用户内容。",
+          "source_key": "lumi"
+        },
+        {
+          "slug": "calendar",
+          "details": "列月相日历入口；未验证月相算法。",
+          "source_key": "lumi"
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "slug": "nyame-asante",
+      "name_zh": "Nyame（Asante语境）",
+      "native_name": "Nyame",
+      "aliases": [],
+      "entity_type": "deity",
+      "summary": "Getty图像学词条将Nyame描述为加纳Asante创造神语境中的神祇。",
+      "context_notes": "仅按该机构词条记录；不强加跨阿坎社群统一神学，不与其他传统创造者合并。另读加纳大学历史研究题录与摘要，未下载或概括全文。",
+      "source_key": "nyame",
+      "traditions": [
+        "akan"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "baiame-wonnarua",
+      "name_zh": "Baiame（Wonnarua语境）",
+      "native_name": "Baiame",
+      "aliases": [],
+      "entity_type": "spirit",
+      "summary": "Australian Museum将Baiame记为Wonnarua山丘河流造景叙事中的spirit。",
+      "context_notes": "保留Hunter Valley与Wonnarua社群语境，不视为全澳原住民统一神祇；公开机构介绍不等于已获社区商业再用或训练许可，仍待文化审核。",
+      "source_key": "wonnarua",
+      "traditions": [
+        "aboriginal-australia"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "xia-hai-citygod-songshan",
+      "name_zh": "霞海城隍（松山廟方语境）",
+      "native_name": "城隍老爺",
+      "aliases": [
+        "松山霞海城隍"
+      ],
+      "entity_type": "deity",
+      "summary": "松山霞海城隍廟将主祀城隍描述为地方守护与善恶审理相关神祇。",
+      "context_notes": "按松山庙方分灵和移民叙述记录，不与大稻埕同名寺庙或所有地方城隍合为同一历史人物，信仰灵验叙述不作效能证明。",
+      "source_key": "citygod",
+      "traditions": [
+        "chinese-folk"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "durga-hssa",
+      "name_zh": "杜尔迦（HSSA寺庙语境）",
+      "native_name": "Shri Durga",
+      "aliases": [
+        "Durga"
+      ],
+      "entity_type": "deity",
+      "summary": "该寺庙将Durga与Shakti神圣力量关联。",
+      "context_notes": "仅按南澳印度教社群该寺庙说明记录，不覆盖全部教派，不把财富、知识或神圣力量理解为实际功效保证，也不复制祈祷文。",
+      "source_key": "hssa",
+      "traditions": [
+        "hindu"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "lakshmi-hssa",
+      "name_zh": "拉克希米（HSSA寺庙语境）",
+      "native_name": "Shri Lakshmi",
+      "aliases": [
+        "Laxmi",
+        "Lakshmi"
+      ],
+      "entity_type": "deity",
+      "summary": "该寺庙将Lakshmi与财富象征关联。",
+      "context_notes": "仅按南澳印度教社群该寺庙说明记录，不覆盖全部教派，不把财富、知识或神圣力量理解为实际功效保证，也不复制祈祷文。",
+      "source_key": "hssa",
+      "traditions": [
+        "hindu"
+      ],
+      "verification_status": "source_checked"
+    },
+    {
+      "slug": "saraswati-hssa",
+      "name_zh": "萨拉斯瓦蒂（HSSA寺庙语境）",
+      "native_name": "Shri Saraswati",
+      "aliases": [
+        "Saraswathi",
+        "Saraswati"
+      ],
+      "entity_type": "deity",
+      "summary": "该寺庙将Saraswati与知识象征关联。",
+      "context_notes": "仅按南澳印度教社群该寺庙说明记录，不覆盖全部教派，不把财富、知识或神圣力量理解为实际功效保证，也不复制祈祷文。",
+      "source_key": "hssa",
+      "traditions": [
+        "hindu"
+      ],
+      "verification_status": "source_checked"
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 11,
+      "outcome": "found",
+      "notes": "打开Hori官方首页、商店与政策，记录15工具聚合为厂商声称。"
+    },
+    {
+      "query_id": 63,
+      "outcome": "found",
+      "notes": "西语补查后打开Mayatime实际正文，明确Dreamspell相关范围，不认定传统社群权威。"
+    },
+    {
+      "query_id": 33,
+      "outcome": "found",
+      "notes": "补查并打开Wheel of the Year商店与公司政策，记录半球和节日选择。"
+    },
+    {
+      "query_id": 41,
+      "outcome": "found",
+      "notes": "打开Islam AI商店；来源卡片与学派差异均为厂商声称，完整政策目标失败。"
+    },
+    {
+      "query_id": 54,
+      "outcome": "found",
+      "notes": "初轮无充分机构正文，补查打开Getty Nyame、加纳大学题录和Smithsonian印章目录，新增Nyame且保留限定。"
+    },
+    {
+      "query_id": 76,
+      "outcome": "found",
+      "notes": "补查并读Australian Museum Wonnarua公开介绍，Baiame按spirit及特定社群记载。"
+    },
+    {
+      "query_id": 14,
+      "outcome": "no_verified_result",
+      "notes": "搜索有博物馆线索，所选故宫狮吼观音页读取失败，本轮没有新显现或既有实体更新。"
+    },
+    {
+      "query_id": 20,
+      "outcome": "found",
+      "notes": "打开HSSA寺庙尊像说明，保留既有Ganesha/Shiva，新增3个女神的特定寺庙表述。"
+    },
+    {
+      "query_id": 25,
+      "outcome": "found",
+      "notes": "未新增未经核实AI消费产品，补查并打开FreeAstrologyAPI计算文档、鉴权、配额与条款，未调用。"
+    },
+    {
+      "query_id": 77,
+      "outcome": "found",
+      "notes": "复核Fincan并打开新Remil官网及商店，保留免费/内购与隐私声明差异。"
+    },
+    {
+      "query_id": 8,
+      "outcome": "found",
+      "notes": "打开松山霞海城隍廟官网，按特定地方神祇记录，不把同名庙合并。"
+    },
+    {
+      "query_id": 67,
+      "outcome": "no_verified_result",
+      "notes": "未找到合格新Pachamama精神应用；Pachacamac馆方目录可读，但虚拟参观正文缺失只作文化候选，两者不等同。"
+    },
+    {
+      "query": "calendario maya aplicación espiritual oficial tzolkin",
+      "tradition": "maya",
+      "language": "es",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "读到Mayatime商店实际正文与搜索摘要范围不同，采用正文。"
+    },
+    {
+      "query": "Celtic pagan spirituality app official druid",
+      "tradition": "celtic",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "打开Wheel of the Year开发者发布资料，不以当代营销确立古代连续性。"
+    },
+    {
+      "query": "Akan Nyame site:metmuseum.org",
+      "tradition": "akan",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "相同查询实际执行两次，无合格新增机构正文；另一次宽泛查询找到已读Getty资料。"
+    },
+    {
+      "query": "Pachamama aplicación museo oficial Perú",
+      "tradition": "andean",
+      "language": "es",
+      "purpose": "products",
+      "outcome": "no_verified_result",
+      "notes": "政府虚拟馆说明失败，文化部Pachacamac馆目录另可读，运行只外壳。"
+    },
+    {
+      "query": "Bunjil Baiame creator site:australian.museum",
+      "tradition": "aboriginal-australia",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "no_verified_result",
+      "notes": "混合查询未获得足够正文，改为精确Baiame单查后核实。"
+    },
+    {
+      "query": "城隍 爺 霞海城隍廟 官方",
+      "tradition": "chinese-folk",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "读松山霞海城隍廟官方说明，与大稻埕同名庙分开。"
+    },
+    {
+      "query": "AI astrology horoscope API official documentation",
+      "tradition": "western-astrology",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "found",
+      "notes": "发现开发者资料，实际打开FreeAstrologyAPI文档，未把旧AstrologyAPI新指南当作本轮第4个旧站复核。"
+    },
+    {
+      "query": "\"Nyame\" museum Ghana Akan",
+      "tradition": "akan",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "打开Getty词条、加纳大学题录、史密森尼目录；原非洲艺术馆页面不可读。"
+    },
+    {
+      "query": "Baiame site:australian.museum",
+      "tradition": "aboriginal-australia",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "读Wonnarua公开页，保留特定社群和文化再用边界。"
+    }
+  ],
+  "insights": []
+}

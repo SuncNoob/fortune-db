@@ -1,0 +1,1 @@
+(function(e,t,r){"use strict";r.d(t,{L:function(){return n}});let n=(0,r(31993).U)(e=>({user:null,updateUser:t=>{e({user:t})},clearUser:()=>e({user:null})}))})

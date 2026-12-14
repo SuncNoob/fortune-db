@@ -1,0 +1,79 @@
+{
+  "sites": [
+    {
+      "url": "https://eloraculodeifa.com/en/",
+      "name": "The Ifá Oracle",
+      "kind": "consumer_app",
+      "summary": "Ifá 学习与咨询记录工具。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "页面有试用与订阅说明；实际付款价格待核实。",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "含传统健康与草药栏目，目录不认可其治疗功效。",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "source_key": "existing-source-17",
+      "traditions": [
+        "yoruba-ifa"
+      ],
+      "features": [
+        {
+          "slug": "ifa-learning",
+          "details": "",
+          "source_key": "existing-source-17"
+        },
+        {
+          "slug": "journal",
+          "details": "",
+          "source_key": "existing-source-17"
+        },
+        {
+          "slug": "prayer",
+          "details": "",
+          "source_key": "existing-source-17"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-ec64e3c951a23daea896",
+        "name": "The Ifá Oracle",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-17"
+      },
+      "field_sources": {
+        "summary": "existing-source-17",
+        "ai_status": "existing-source-17",
+        "verification_status": "existing-source-17",
+        "languages": "existing-source-17",
+        "countries": "existing-source-17",
+        "platforms": "existing-source-17",
+        "pricing_notes": "existing-source-17",
+        "personal_data_notes": "existing-source-17",
+        "wellbeing_notes": "existing-source-17"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-17",
+      "url": "https://eloraculodeifa.com/en/",
+      "title": "The Ifá Oracle 官网",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "提供 Odù 学习、祈祷、故事、咨询记录与分享，展示英语和西班牙语及两大商店入口。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

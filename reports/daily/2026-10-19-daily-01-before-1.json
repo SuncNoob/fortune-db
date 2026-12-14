@@ -1,0 +1,72 @@
+{
+  "sites": [
+    {
+      "url": "https://aiching.app/",
+      "name": "AI Ching / Life's GPS",
+      "kind": "consumer_app",
+      "summary": "易经阅读与卦象学习产品。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "AI 技术细节待进一步核实，不从产品名直接推断。",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "source_key": "existing-source-22",
+      "traditions": [
+        "yi"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "",
+          "source_key": "existing-source-22"
+        },
+        {
+          "slug": "iching",
+          "details": "",
+          "source_key": "existing-source-22"
+        }
+      ],
+      "integrations": [],
+      "product": {
+        "key": "product-f16d4e1607743b3874ac",
+        "name": "AI Ching / Life's GPS",
+        "availability": "unverified",
+        "context_notes": "",
+        "source_key": "existing-source-22"
+      },
+      "field_sources": {
+        "summary": "existing-source-22",
+        "ai_status": "existing-source-22",
+        "verification_status": "existing-source-22",
+        "languages": "existing-source-22",
+        "countries": "existing-source-22",
+        "platforms": "existing-source-22",
+        "pricing_notes": "existing-source-22",
+        "personal_data_notes": "existing-source-22",
+        "wellbeing_notes": "existing-source-22"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "existing-source-22",
+      "url": "https://aiching.app/",
+      "title": "AI Ching / I Ching Online 官网",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "官网提供易经阅读、卦象学习以及应用入口。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ]
+}

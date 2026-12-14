@@ -1,0 +1,838 @@
+{
+  "format_version": 1,
+  "run_id": "2026-10-14-extra-01",
+  "observed_at": "2026-10-14T03:31:30+00:00",
+  "status": "completed",
+  "notes": "用户授权当日额外执行一次。实际完成 12 个轮换查询及 2 个补充查询，新增 10 个厂商列示产品、1 个概念项目和 1 个同产品额外入口；复核 3 个原条目并审核 2 个接入候选。",
+  "sources": [
+    {
+      "key": "akan-calendar",
+      "url": "https://kwasikonadu.info/apps",
+      "title": "Akan Calendar 开发者介绍",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "学者开发的阿坎历法工具，可从公历日期了解阿坎日期、生日称谓及传统节律。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "jain-app",
+      "url": "https://www.jainapp.com/",
+      "title": "Jain App 官网",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "提供耆那教祈祷与经典阅读、收藏、分享以及离线阅读说明。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "sufi-spirituality",
+      "url": "https://sufispirituality.com/download",
+      "title": "Sufi Spirituality 下载介绍",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官方介绍引导冥想、苏菲资料库、每日教导和离线内容。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "ako-maori",
+      "url": "https://www.ako.maori.nz/",
+      "title": "AKO 毛利学习平台",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官方介绍毛利知识课程与日常实践，说明平台由毛利人拥有及运营。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "terreiro-app",
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "title": "Terreiro 官方应用商店页",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "厂商介绍巴西非洲裔传统学习、AI 神谕、日常提示、引导旅程和私人日记。商店说明可申请删除数据。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "fincan",
+      "url": "https://fincan.ai/",
+      "title": "Fincan 官网",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "厂商介绍咖啡照片 AI 解读、后续提问、记忆记录与多语言支持，定位为娱乐。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "lumi",
+      "url": "https://tarotlumi.com/",
+      "title": "Lumi 官网",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官方介绍 AI 塔罗、每日牌、聊天、关系配对、牌义学习及应用商店入口。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "mazu-lingqian",
+      "url": "https://play.google.com/store/apps/details?hl=zh&id=com.mintminter.mazulingqian",
+      "title": "妈祖灵签官方应用商店页",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "厂商介绍六十签、掷筊、每日签、离线使用与繁简切换。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "theravada-vn",
+      "url": "https://theravada.vn/app/",
+      "title": "Theravada.vn 应用介绍",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "团体介绍上座部佛教经典、巴利语学习资料、禅修信息，以及 iOS 和 Android 下载入口。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "tergar-jol",
+      "url": "https://joy.tergar.org/anytime-anywhere-meditation/",
+      "title": "Tergar AAM 与 Joy of Living App",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官方说明源于藏传佛教的入门冥想可在 Joy of Living App 免费开始，完整课程路径将来分批加入。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "mihi-concept",
+      "url": "https://www.isparx.group/mihi",
+      "title": "Mihi App 概念提案",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "页面提出以 AR 与 AI 展现毛利故事与文化，并明确内容用于概念设计和演示。",
+      "training_rights": "restricted",
+      "rights_notes": "页面要求商业使用与再分发取得事先书面同意。",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "tara-rubin",
+      "url": "https://rubinmuseum.org/collection/c2005-16-45/",
+      "title": "Rubin Museum Green Tara",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "博物馆说明绿度母在喜马拉雅佛教中的尊像语境、手势及护佑象征。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "tara-category",
+      "url": "https://rubinmuseum.org/our-collection/",
+      "title": "Rubin 馆藏分类",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "馆藏页面在 Bodhisattva 分类下展示 Tara 护佑八难相关作品。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "labyrinthos-recheck",
+      "url": "https://labyrinthos.co/",
+      "title": "Labyrinthos 本轮复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网仍提供塔罗学习、数字抽牌与应用入口。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "nanyi-recheck",
+      "url": "https://nayi.net/en",
+      "title": "NanYi 本轮复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网仍介绍八字、六爻工具及 AI 解读产品。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "yaowise-recheck",
+      "url": "https://yaowise.com/en/",
+      "title": "YaoWise 本轮复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网仍介绍六爻 AI 解读、记录控制和下载入口。",
+      "training_rights": "unknown",
+      "rights_notes": "",
+      "retrieved_at": "2026-10-14T03:31:30+00:00"
+    },
+    {
+      "key": "existing-source-7",
+      "url": "https://apiorigin.prokerala.com/docs",
+      "title": "Prokerala Astrology API 文档",
+      "publisher": "",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "接口目录包括吠陀和西方占星、合盘、历法、数字命理与报告。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "existing-source-8",
+      "url": "https://apiorigin.prokerala.com/getting-started",
+      "title": "Prokerala 接入指南",
+      "publisher": "",
+      "source_kind": "api_docs",
+      "access_status": "search_only",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "提供示例客户端与 OpenAPI 规范；文档说明 OAuth 客户端凭证方式。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "existing-source-9",
+      "url": "https://client-api.prokerala.com/tos",
+      "title": "Prokerala API 服务条款",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "服务条款限定调用与展示用途，列出采集、重分发和竞争服务相关限制。",
+      "training_rights": "restricted",
+      "rights_notes": "API 数据用途有限制；未取得用于竞争数据库或训练的书面许可。"
+    },
+    {
+      "key": "existing-source-13",
+      "url": "https://www.sefaria.org/texts",
+      "title": "Sefaria 经典库",
+      "publisher": "",
+      "source_kind": "official",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "提供犹太经典、卡巴拉及礼仪资料库，页面支持希伯来语与英语。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    },
+    {
+      "key": "existing-source-14",
+      "url": "https://developers.sefaria.org/reference/getting-started",
+      "title": "Sefaria API 入门",
+      "publisher": "",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "retrieved_at": "2026-10-14T03:08:00+00:00",
+      "published_at": null,
+      "summary": "官方提供经典查询 API 入门与接口参考。",
+      "training_rights": "unknown",
+      "rights_notes": ""
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://kwasikonadu.info/apps",
+      "name": "Akan Calendar",
+      "kind": "web_tool",
+      "traditions": [
+        "akan"
+      ],
+      "features": [
+        "calendar",
+        "cultural-learning"
+      ],
+      "summary": "阿坎历法与文化学习工具。",
+      "source_key": "akan-calendar",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "akan-calendar",
+        "name": "Akan Calendar",
+        "availability": "vendor_listed",
+        "source_key": "akan-calendar"
+      }
+    },
+    {
+      "url": "https://www.jainapp.com/",
+      "name": "Jain App",
+      "kind": "consumer_app",
+      "traditions": [
+        "jain"
+      ],
+      "features": [
+        "prayer",
+        "sacred-texts"
+      ],
+      "summary": "耆那教口袋经典与祈祷应用。",
+      "source_key": "jain-app",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "jain-app",
+        "name": "Jain App",
+        "availability": "vendor_listed",
+        "source_key": "jain-app"
+      }
+    },
+    {
+      "url": "https://sufispirituality.com/download",
+      "name": "Sufi Spirituality",
+      "kind": "consumer_app",
+      "traditions": [
+        "sufism"
+      ],
+      "features": [
+        "meditation",
+        "sacred-texts",
+        "daily-guidance"
+      ],
+      "summary": "苏菲学习与冥想产品。",
+      "source_key": "sufi-spirituality",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "sufi-spirituality",
+        "name": "Sufi Spirituality",
+        "availability": "vendor_listed",
+        "source_key": "sufi-spirituality"
+      }
+    },
+    {
+      "url": "https://www.ako.maori.nz/",
+      "name": "AKO Māori",
+      "kind": "knowledge_platform",
+      "traditions": [
+        "maori"
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "summary": "毛利知识与文化课程平台。",
+      "source_key": "ako-maori",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "languages": [
+        "en",
+        "mi"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "ako-maori",
+        "name": "AKO Māori",
+        "availability": "vendor_listed",
+        "source_key": "ako-maori"
+      },
+      "wellbeing_notes": "文化学习平台，不推断具备治疗或占卜服务。"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+      "name": "Terreiro Oráculo IA e Axé",
+      "kind": "consumer_app",
+      "traditions": [
+        "afro-brazilian"
+      ],
+      "features": [
+        "cultural-learning",
+        "deity-knowledge",
+        "daily-guidance",
+        "journal"
+      ],
+      "summary": "面向 Umbanda、Candomblé 等传统的学习与 AI 神谕应用。",
+      "source_key": "terreiro-app",
+      "verification_status": "official_page_checked",
+      "ai_status": "vendor_claimed",
+      "languages": [
+        "pt"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "terreiro-app",
+        "name": "Terreiro Oráculo IA e Axé",
+        "availability": "vendor_listed",
+        "source_key": "terreiro-app"
+      },
+      "pricing_notes": "应用商店有内购说明；金额未核实。",
+      "personal_data_notes": "开发者申报可收集应用活动，可申请删除；尚未实测。",
+      "wellbeing_notes": "传统指导与草药内容不作为已验证的治疗服务。"
+    },
+    {
+      "url": "https://fincan.ai/",
+      "name": "Fincan",
+      "kind": "consumer_app",
+      "traditions": [
+        "turkish-coffee"
+      ],
+      "features": [
+        "coffee-reading",
+        "ai-dialogue",
+        "journal"
+      ],
+      "summary": "土耳其咖啡文化的照片解读与 AI 追问应用。",
+      "source_key": "fincan",
+      "verification_status": "official_page_checked",
+      "ai_status": "vendor_claimed",
+      "languages": [
+        "tr",
+        "en",
+        "es",
+        "it",
+        "el",
+        "ar",
+        "de",
+        "fr",
+        "az",
+        "sq",
+        "bs",
+        "hr",
+        "sr",
+        "ru",
+        "hy"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "fincan",
+        "name": "Fincan",
+        "availability": "vendor_listed",
+        "source_key": "fincan"
+      },
+      "pricing_notes": "官方称免费下载、每日一次基础体验，可等待或看广告；有 Premium 订阅。",
+      "personal_data_notes": "需上传照片；官网自述照片和解读加密保存，隐私细则待核实。",
+      "wellbeing_notes": "官网定位为娱乐和文化体验。"
+    },
+    {
+      "url": "https://tarotlumi.com/",
+      "name": "Lumi",
+      "kind": "consumer_app",
+      "traditions": [
+        "tarot",
+        "western-astrology"
+      ],
+      "features": [
+        "tarot",
+        "ai-dialogue",
+        "daily-guidance",
+        "compatibility",
+        "cultural-learning"
+      ],
+      "summary": "塔罗与占星的多功能 AI 产品。",
+      "source_key": "lumi",
+      "verification_status": "official_page_checked",
+      "ai_status": "vendor_claimed",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "lumi",
+        "name": "Lumi",
+        "availability": "vendor_listed",
+        "source_key": "lumi"
+      }
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=zh&id=com.mintminter.mazulingqian",
+      "name": "妈祖灵签 MintMinter",
+      "kind": "consumer_app",
+      "traditions": [
+        "chinese-folk"
+      ],
+      "features": [
+        "omikuji",
+        "daily-guidance",
+        "cultural-learning"
+      ],
+      "summary": "妈祖主题的抽签与签文学习应用。",
+      "source_key": "mazu-lingqian",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "languages": [
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "mazu-lingqian",
+        "name": "妈祖灵签 MintMinter",
+        "availability": "vendor_listed",
+        "source_key": "mazu-lingqian"
+      },
+      "wellbeing_notes": "民间信仰娱乐应用；不采纳商店文案中的疗效与准确性断言。"
+    },
+    {
+      "url": "https://theravada.vn/app/",
+      "name": "Phật Giáo Theravāda",
+      "kind": "consumer_app",
+      "traditions": [
+        "theravada"
+      ],
+      "features": [
+        "sacred-texts",
+        "cultural-learning"
+      ],
+      "summary": "越南上座部佛教经典与学习资料应用。",
+      "source_key": "theravada-vn",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "languages": [
+        "vi"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "theravada-vn",
+        "name": "Phật Giáo Theravāda",
+        "availability": "vendor_listed",
+        "source_key": "theravada-vn"
+      },
+      "wellbeing_notes": "提供禅修资料与场所信息，不等同应用内具备引导冥想服务。"
+    },
+    {
+      "url": "https://joy.tergar.org/",
+      "name": "Tergar Joy of Living",
+      "kind": "consumer_app",
+      "traditions": [
+        "tibetan-buddhism"
+      ],
+      "features": [
+        "meditation"
+      ],
+      "summary": "Tergar 的冥想学习平台与应用。",
+      "source_key": "tergar-jol",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web",
+        "Mobile"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "tergar-jol",
+        "name": "Tergar Joy of Living",
+        "availability": "vendor_listed",
+        "source_key": "tergar-jol",
+        "identity_notes": "官方 AAM 页说明其项目是 Joy of Living App 和课程的入门路径。",
+        "context_notes": "入门练习面向不同背景；完整学习路径在 App 中仍有后续更新计划。"
+      },
+      "pricing_notes": "官方称 App 内 AAM 入门内容免费；完整课程费用另核实。"
+    },
+    {
+      "url": "https://joy.tergar.org/anytime-anywhere-meditation/",
+      "name": "Tergar AAM 课程入口",
+      "kind": "web_tool",
+      "traditions": [
+        "tibetan-buddhism"
+      ],
+      "features": [
+        "meditation"
+      ],
+      "summary": "同一 Joy of Living 产品的入门课程入口。",
+      "source_key": "tergar-jol",
+      "verification_status": "official_page_checked",
+      "ai_status": "unknown",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "integrations": [],
+      "product": {
+        "key": "tergar-jol",
+        "name": "Tergar Joy of Living",
+        "availability": "vendor_listed",
+        "source_key": "tergar-jol",
+        "identity_notes": "官方 AAM 页说明其项目是 Joy of Living App 和课程的入门路径。",
+        "context_notes": "入门练习面向不同背景；完整学习路径在 App 中仍有后续更新计划。"
+      }
+    },
+    {
+      "url": "https://www.isparx.group/mihi",
+      "name": "Whakatau Mihi App 概念提案",
+      "kind": "consumer_app",
+      "traditions": [
+        "maori"
+      ],
+      "features": [
+        "cultural-learning"
+      ],
+      "summary": "毛利文化 AR 与 AI 的概念提案。",
+      "source_key": "mihi-concept",
+      "verification_status": "official_page_checked",
+      "ai_status": "vendor_claimed",
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [],
+      "integrations": [],
+      "product": {
+        "key": "mihi-concept",
+        "name": "Whakatau Mihi App",
+        "availability": "concept",
+        "source_key": "mihi-concept",
+        "context_notes": "仅概念和演示；不能算作已上线应用。"
+      },
+      "wellbeing_notes": "概念研究项目，应用目录导出排除。"
+    },
+    {
+      "url": "https://labyrinthos.co/",
+      "update_mode": "patch",
+      "source_key": "labyrinthos-recheck",
+      "verification_status": "official_page_checked",
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "labyrinthos-recheck"
+      }
+    },
+    {
+      "url": "https://nayi.net/en",
+      "update_mode": "patch",
+      "source_key": "nanyi-recheck",
+      "verification_status": "official_page_checked",
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "nanyi-recheck"
+      }
+    },
+    {
+      "url": "https://yaowise.com/en/",
+      "update_mode": "patch",
+      "source_key": "yaowise-recheck",
+      "verification_status": "official_page_checked",
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "yaowise-recheck"
+      }
+    },
+    {
+      "url": "https://api.prokerala.com/",
+      "update_mode": "patch",
+      "source_key": "existing-source-7",
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://apiorigin.prokerala.com/docs",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "本轮确认尚未取得项目接入凭证与用途许可，亦未试调接口。"
+        }
+      ]
+    },
+    {
+      "url": "https://sefaria.org/",
+      "update_mode": "patch",
+      "source_key": "existing-source-13",
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://developers.sefaria.org/reference/getting-started",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "本轮确认尚未取得项目接入凭证与用途许可，亦未试调接口。"
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "slug": "green-tara",
+      "name_zh": "绿度母",
+      "native_name": "Green Tārā",
+      "aliases": [
+        "Tārā",
+        "度母"
+      ],
+      "entity_type": "bodhisattva",
+      "summary": "喜马拉雅佛教中与护佑象征相关的尊像。",
+      "context_notes": "按博物馆资料及菩萨分类记录；具体身份与修持方式需保留传承差异。",
+      "verification_status": "source_checked",
+      "traditions": [
+        "tibetan-buddhism"
+      ],
+      "source_key": "tara-category"
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 5,
+      "outcome": "no_verified_result",
+      "notes": "发现道 AI 候选，官网本轮超时，未核实新产品。"
+    },
+    {
+      "query_id": 15,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 21,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 31,
+      "outcome": "no_verified_result",
+      "notes": "发现社区概念线索，未找到本轮可核实的正式产品。"
+    },
+    {
+      "query_id": 43,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 53,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 59,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 71,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 77,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 27,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 7,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query_id": 17,
+      "outcome": "found",
+      "notes": "已打开相关官方产品页面；适用功能按来源记录。"
+    },
+    {
+      "query": "site.tergar.org meditation app Joy of Living",
+      "tradition": "tibetan-buddhism",
+      "language": "en",
+      "purpose": "products",
+      "outcome": "found"
+    },
+    {
+      "query": "site.rubinmuseum.org Tara bodhisattva",
+      "tradition": "tibetan-buddhism",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found"
+    }
+  ],
+  "insights": [
+    {
+      "title": "入口可使用三分钟体验帮助用户开始",
+      "hypothesis": "可用低门槛练习和一张象征卡，让用户先完成一次体验，再决定是否探索更深的文化路径。",
+      "validation_needed": "对比先阅读介绍与先完成短体验的首次完成率和用户感受。",
+      "evidence_urls": [
+        "https://joy.tergar.org/anytime-anywhere-meditation/",
+        "https://tarotlumi.com/"
+      ]
+    },
+    {
+      "title": "私人记录可连接不同功能而保留文化差异",
+      "hypothesis": "统一收藏和反思记录可连接历法、祈祷、学习与象征阅读；每项结果仍保留所属传统、来源和生成方式。",
+      "validation_needed": "验证用户是否希望跨工具复盘，并测量删除、可见性和授权选项是否易懂。",
+      "evidence_urls": [
+        "https://play.google.com/store/apps/details?hl=pt_BR&id=space.manus.terreiro.app.t20260210073357",
+        "https://kwasikonadu.info/apps",
+        "https://www.ako.maori.nz/"
+      ]
+    },
+    {
+      "title": "全球探索需显示产品发布与接入状态",
+      "hypothesis": "将概念、厂商列示产品、站外访问及接入试验分别标记，能帮助用户了解真正可体验的能力。",
+      "validation_needed": "测试用户能否区分概念页、站外服务和站内功能，避免把官网说明理解为聚合网站已接入。",
+      "evidence_urls": [
+        "https://www.isparx.group/mihi",
+        "https://fincan.ai/"
+      ]
+    }
+  ]
+}

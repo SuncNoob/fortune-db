@@ -1,0 +1,54 @@
+[
+  {
+    "url": "https://app.cantian.ai/_next/static/chunks/8847-6cdb43e1962fcfa7.js",
+    "path": "8847-6cdb43e1962fcfa7.js",
+    "status": 200,
+    "bytes": 10224,
+    "sha256": "bb259d37bfd0d5390858cbf4245deffb108509a81d499ae1ab51f726a62f4a9a",
+    "observed_at": "2026-10-14T06:15:50.474Z"
+  },
+  {
+    "url": "https://app.cantian.ai/_next/static/chunks/pages/chat/%5BagentId%5D/%5B%5B...threadId%5D%5D-aadc4c4c95a5e135.js",
+    "path": "[[...threadId]]-aadc4c4c95a5e135.js",
+    "status": 200,
+    "bytes": 395,
+    "sha256": "5e00249439c7112da0556a633ff631136ee79f1b76d8818404915300541a5e03",
+    "observed_at": "2026-10-14T06:15:50.726Z"
+  },
+  {
+    "url": "https://app.cantian.ai/_next/static/chunks/2468.de3bdc05b526de47.js",
+    "path": "2468.de3bdc05b526de47.js",
+    "status": 200,
+    "bytes": 49795,
+    "sha256": "22fba6465471eab363f28cb20cb9ec2674a3384cadf57eb7fd5a1579ca1fa405",
+    "observed_at": "2026-10-14T06:17:02.908Z",
+    "discovered_from": "https://app.cantian.ai/_next/static/chunks/webpack-35d787ab610c488a.js"
+  },
+  {
+    "url": "https://app.cantian.ai/_next/static/chunks/6259.e1c3042b5659952b.js",
+    "path": "6259.e1c3042b5659952b.js",
+    "status": 200,
+    "bytes": 66897,
+    "sha256": "f8e30e44c1e02cd57730e5683e9b0b2c20d8f784bb47269f7dddbbf87b75ce64",
+    "observed_at": "2026-10-14T06:17:03.360Z",
+    "discovered_from": "https://app.cantian.ai/_next/static/chunks/webpack-35d787ab610c488a.js"
+  },
+  {
+    "url": "https://app.cantian.ai/_next/static/chunks/6557.82ad8dbe85eea209.js",
+    "path": "6557.82ad8dbe85eea209.js",
+    "status": 200,
+    "bytes": 226522,
+    "sha256": "fc1e54bedf1778926b953cc761058aa13e2c2a61b77e7830271ccd1fec6ef253",
+    "observed_at": "2026-10-14T06:17:03.831Z",
+    "discovered_from": "https://app.cantian.ai/_next/static/chunks/webpack-35d787ab610c488a.js"
+  },
+  {
+    "url": "https://app.cantian.ai/_next/static/chunks/3813.11edc3ff5a7312a1.js",
+    "path": "3813.11edc3ff5a7312a1.js",
+    "status": 200,
+    "bytes": 18547,
+    "sha256": "e717f6f1ed9f5a641f691103dca5ede08e70d01e9f1a75214c706b357baa47f3",
+    "observed_at": "2026-10-14T06:17:04.131Z",
+    "discovered_from": "https://app.cantian.ai/_next/static/chunks/webpack-35d787ab610c488a.js"
+  }
+]

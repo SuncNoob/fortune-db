@@ -1,0 +1,43 @@
+[
+  {
+    "url": "https://vedastro.org/",
+    "status": 200,
+    "final_url": "https://vedastro.org/",
+    "text_length": 85,
+    "notes": "web 工具无正文；直接请求只有标题，产品功能改由已读官方仓库和文档支持。"
+  },
+  {
+    "url": "https://oracc.museum.upenn.edu/amgg/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+    "web_error": "502 Bad Gateway",
+    "notes": "没有关闭证书验证；保持候选。"
+  },
+  {
+    "url": "https://build.oracc.org/amgg/",
+    "tool": "web",
+    "error": "502 Bad Gateway"
+  },
+  {
+    "url": "https://oracc2.museum.upenn.edu/amgg/",
+    "tool": "web",
+    "error": "Internal Error"
+  },
+  {
+    "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
+    "tool": "web",
+    "error": "JavaScript and human verification challenge",
+    "notes": "未绕过验证码，未以检索片段建立神祇事实。"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=k9lGVF6jYN4",
+    "tool": "web",
+    "error": "Error fetching page",
+    "notes": "UNESCO 官方视频的搜索描述未作为已打开正文。"
+  },
+  {
+    "url": "https://www.metmuseum.org/blogs/in-season/2016/tarot",
+    "tool": "web",
+    "final_url": "https://www.metmuseum.org/perspectives/tarot-2",
+    "notes": "工具报告重定向并取得可读正文，当前来源已保存到数据库。"
+  }
+]

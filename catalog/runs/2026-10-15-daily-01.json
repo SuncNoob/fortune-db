@@ -1,0 +1,1082 @@
+{
+  "format_version": 1,
+  "run_id": "2026-10-15-daily-01",
+  "observed_at": "2026-10-15T01:08:39+00:00",
+  "status": "completed",
+  "notes": "实际执行12个计划查询和7个补充查询；新增9个官方列示产品/组件及1个接口候选，复核3个旧网站，新增5个神祇实体。核实官方MCP文档但未运行；保持接入许可、凭证与功能试验分开。部分机构页面403、控件正文为空，均记录缺口。",
+  "sources": [
+    {
+      "key": "sikh-app",
+      "url": "https://play.google.com/store/apps/details?id=sikhi.guru.granth.sahib",
+      "title": "Sikh App 开发者商店说明",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "厂商介绍经文阅读与音频、Hukamnama、练习连续记录及 Pro AI 问答；数据安全栏声明不收集数据，未独立核实。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "avestan",
+      "url": "https://apps.apple.com/in/app/avestan/id6762494868",
+      "title": "Avestan 开发者商店说明",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "厂商列示祈祷、三套历法、纪念日及 Aka Pur Char 纸牌游戏；游戏有电脑对手、近场及在线对战、成就。AI 表述仅涉及游戏对手。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "zengpt",
+      "url": "https://www.zengpt.com/",
+      "title": "ZenGPT 官网",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "网站介绍根据用户当下描述编排个性化引导冥想，提供 iPhone 下载及 AI meditation 介绍入口；未核实宗教组织归属。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "zenoto",
+      "url": "https://zenapp.jp/app_zenoto/index_en.html",
+      "title": "ZenOto 官网",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网介绍免费冥想应用，含入门引导、趣味任务、日记和计时器。未说明生成式 AI。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "hawaii-moon",
+      "url": "https://huimauliola.org/",
+      "title": "Hui Mauli Ola 交互月历",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "社群官网展示 Ke Ala o Ka Mahina 交互月历，引用 Native Planters in Old Hawaiʻi，并嵌入 Kamehameha Schools 月历。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "hawaii-widget",
+      "url": "https://apps.ksbe.edu/mooncalendar/",
+      "title": "Kamehameha Schools 月历入口",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "Hui Mauli Ola 链出的月历地址能打开但抽取正文为空；未操作控件，也未核实第三方嵌入许可。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "fa-vodun",
+      "url": "https://www.fa-vodun-connect.com/",
+      "title": "Fa & Vodun Connect 官网",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网列示远程 Fâ 咨询、Bokonon 预约、学习资料和仪式用品；未发现 AI 说明。服务实际履约与社群授权未独立核实。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "fa-terms",
+      "url": "https://www.fa-vodun-connect.com/terms",
+      "title": "Fa & Vodun Connect 使用条款",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "条款将图文、音频及平台内容归 AZAVA 与 ONG Fa & Vodun 所有，限制未经授权的复制、传播和商业利用。",
+      "training_rights": "restricted",
+      "rights_notes": "条款限制未经授权的内容复制、传播与商业利用；未授权用于训练。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "vodou-lakay",
+      "url": "https://play.google.com/store/apps/details?id=com.vodoulakay.app",
+      "title": "Vodou Lakay 开发者商店说明",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "厂商介绍 AI 知识聊天、引导课程、测验徽章、Lwa 反思问卷与三语内容。数据安全栏声明可能收集个人及财务等数据，可申请删除。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "sajugpt",
+      "url": "https://apps.apple.com/kr/app/%EC%82%AC%EC%A3%BCgpt/id1547399137",
+      "title": "사주GPT 韩国 App Store 说明",
+      "source_kind": "official_store",
+      "access_status": "opened",
+      "summary": "开发者介绍将四柱、塔罗和西方占星用于 AI 咨询，覆盖关系和日常议题；应用免费安装并有内购。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "coffee-directory",
+      "url": "https://free-api.bilgisam.com/apis/coffee-fortune",
+      "title": "Coffee Fortune API 目录介绍",
+      "source_kind": "secondary",
+      "access_status": "opened",
+      "summary": "目录列示照片解读及 POST /analyzeCoffee，声称通过 RapidAPI 获取密钥；正式市场正文为空，运营归属与调用契约待核实。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "coffee-about",
+      "url": "https://free-api.bilgisam.com/about",
+      "title": "Free API Hub 关于页面",
+      "source_kind": "secondary",
+      "access_status": "opened",
+      "summary": "网站自述为人工维护的 API 目录，运营者字段残留 :publisher 占位符；不足以确认接口提供商身份。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "coffee-market",
+      "url": "https://rapidapi.com/bilgisamapi-api3/api/coffee-fortune-telling-api-cup-reading-future-insights/playground",
+      "title": "Coffee Fortune API 市场入口",
+      "source_kind": "official_store",
+      "access_status": "blocked",
+      "summary": "打开对应市场页但正文为空；鉴权参数、价格、许可及接口实际可用性未确认。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "cantian-home",
+      "url": "https://www.cantian.ai/en",
+      "title": "Cantian AI 官网本轮复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网列示 Web、iPhone 与 Android 入口，并直接链接官方 bazi-mcp 仓库。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "cantian-mcp",
+      "url": "https://github.com/cantian-ai/bazi-mcp",
+      "title": "Cantian Bazi MCP 官方仓库",
+      "source_kind": "api_docs",
+      "access_status": "opened",
+      "summary": "官方仓库介绍八字计算 MCP，文档列出 getBaziDetail、公农历输入和子时流派参数，支持 Stdio 与 Streamable HTTP。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "cantian-license",
+      "url": "https://raw.githubusercontent.com/cantian-ai/bazi-mcp/dev/LICENSE",
+      "title": "Bazi MCP ISC 许可文件",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "许可文本允许在保留版权及许可声明的条件下使用、修改和分发软件；版权人及年份仍为模板占位符。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "cantian-package",
+      "url": "https://raw.githubusercontent.com/cantian-ai/bazi-mcp/dev/package.json",
+      "title": "Bazi MCP 依赖清单",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "清单声明 ISC 许可，使用 MCP SDK、cantian-tymext、tyme4ts 等依赖；未安装或运行。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "cantian-code",
+      "url": "https://raw.githubusercontent.com/cantian-ai/bazi-mcp/dev/src/index.ts",
+      "title": "Bazi MCP 计算入口源码",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "入口将公历或农历时间交给本地历法类型并调用 buildBazi；这不能证明完整依赖链无需网络、密钥或其他许可。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "iching-recheck",
+      "url": "https://ichingai.info/en/",
+      "title": "I Ching AI 官网本轮复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网仍介绍 AI 卦象解释、行动计划及后续追问，iPhone 免费试用后按月订阅。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "astrosage-recheck",
+      "url": "https://astrosage.com/",
+      "title": "AstroSage 官网本轮复核",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "官网仍列示排盘、配对、历法和 AI 占星师相关入口；未登录、购买或实测。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "sanqing",
+      "url": "https://www.sqg.com.sg/hall-of-whorship-zh/hall-of-dalou-zh/?lang=zh-hans",
+      "title": "新加坡道教三清宫 大罗宝殿",
+      "source_kind": "official",
+      "access_status": "opened",
+      "summary": "宫观分别介绍玉清元始天尊、上清灵宝天尊和太清道德天尊。搜索工具打开超时后，直接 HTTP 200 读取并核对正文。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "athena",
+      "url": "https://www.theacropolismuseum.gr/en/node/22246",
+      "title": "Acropolis Museum Statue of Athena",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "博物馆记载罗马时期雅典娜像及其希腊原型，说明衣饰与盾胸上的戈耳工图像。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "jain-sculpture",
+      "url": "https://www.metmuseum.org/essays/jain-sculpture",
+      "title": "The Met Jain Sculpture",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "文章区分耆那教 tīrthaṅkara 解脱导师与护持神，提及第二十三位 Parshvanatha 及 Dharanendra。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "tarot-history",
+      "url": "https://www.vam.ac.uk/articles/tarot-cards",
+      "title": "V&A A history of tarot cards",
+      "source_kind": "institution",
+      "access_status": "opened",
+      "summary": "博物馆讨论塔罗图像与历史沿革，为区分纸牌游戏、象征艺术和后起占卜解释提供背景。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "british-museum-blocked",
+      "url": "https://www.britishmuseum.org/blog/gods-and-goddesses-greek-and-roman-pantheon",
+      "title": "British Museum 希腊罗马神祇页面",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "搜索命中后打开返回 403；未依据该页面新增已核实神祇。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    },
+    {
+      "key": "morgan-blocked",
+      "url": "https://www.themorgan.org/exhibitions/online/tarot/4",
+      "title": "Morgan Library Tarot Trump Cards",
+      "source_kind": "institution",
+      "access_status": "blocked",
+      "summary": "打开返回 403；塔罗历史背景另以实际可读的 V&A 页面核对。",
+      "training_rights": "unknown",
+      "rights_notes": "仅保存公开信息与自主短摘要；未确认训练授权。",
+      "retrieved_at": "2026-10-15T01:08:39+00:00"
+    }
+  ],
+  "sites": [
+    {
+      "url": "https://play.google.com/store/apps/details?id=sikhi.guru.granth.sahib",
+      "name": "Sikh App: Gurbani in English",
+      "kind": "consumer_app",
+      "summary": "面向锡克教经文阅读、诵念和日常实践的应用；Pro AI 问答为厂商自述。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "sikh-app",
+      "traditions": [
+        "sikh"
+      ],
+      "features": [
+        {
+          "slug": "sacred-texts",
+          "details": "经文、英文释义和音译并列，支持收藏及继续阅读。",
+          "source_key": "sikh-app"
+        },
+        {
+          "slug": "prayer",
+          "details": "Nitnem、Hukamnama、现场 Kirtan 与逐句音频。",
+          "source_key": "sikh-app"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "厂商称 Pro 问答基于 Gurbani；未验证回答依据与宗教社群审核。",
+          "source_key": "sikh-app"
+        },
+        {
+          "slug": "reminders",
+          "details": "官方列示连续练习记录；未核实奖励机制。",
+          "source_key": "sikh-app"
+        }
+      ],
+      "languages": [
+        "en",
+        "pa"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "有应用内购买；AI 问答属 Pro，具体地区价格未核实。",
+      "personal_data_notes": "Google Play 开发者声明不收集或向第三方共享数据；该声明及 AI 问答的数据流未独立核实。",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "sikh-app"
+      }
+    },
+    {
+      "url": "https://apps.apple.com/in/app/avestan/id6762494868",
+      "name": "Avestan",
+      "kind": "consumer_app",
+      "summary": "琐罗亚斯德教日常实践工具，结合祈祷、历法、家庭纪念日和 Parsi 传统纸牌游戏。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "avestan",
+      "traditions": [
+        "zoroastrian"
+      ],
+      "features": [
+        {
+          "slug": "prayer",
+          "details": "祈祷原文、音译与英文说明及部分诵念音频。",
+          "source_key": "avestan"
+        },
+        {
+          "slug": "calendar",
+          "details": "列示 Shahenshahi、Kadmi、Fasli 三种历法；可在日期上记笔记。",
+          "source_key": "avestan"
+        },
+        {
+          "slug": "reminders",
+          "details": "按位置计算 Gah 时段并提供提醒；支持家庭纪念日。",
+          "source_key": "avestan"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "Aka Pur Char 数字纸牌：厂商列示 AI 对手、WiFi/Bluetooth 近场与在线对战、Game Center 排行及成就。游戏 AI 不等于生成式神谕。",
+          "source_key": "avestan"
+        },
+        {
+          "slug": "community",
+          "details": "提供社群每周祈祷入口；实际参与方式未实测。",
+          "source_key": "avestan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "tvOS"
+      ],
+      "pricing_notes": "免费安装，有月、年及终身 Premium 内购；游戏、历法等高级功能列为 Premium。",
+      "personal_data_notes": "功能说明涉及精确位置、家庭纪念日和 iCloud；商店开发者声明不收集数据，功能数据流未独立核实。",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "avestan",
+        "context_notes": "AI 标签仅指厂商所述游戏电脑对手；未发现 AI 解经或预测说明。"
+      }
+    },
+    {
+      "url": "https://www.zengpt.com/",
+      "name": "ZenGPT",
+      "kind": "consumer_app",
+      "summary": "根据当下状态描述编排个性化引导冥想的 iPhone 产品。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "zengpt",
+      "traditions": [
+        "zen"
+      ],
+      "features": [
+        {
+          "slug": "meditation",
+          "details": "用户描述当前感受后获得对应引导冥想；未实际生成或试听。",
+          "source_key": "zengpt"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "官网提供 AI meditation 入口并说明可对话描述状态；模型与内容审核未知。",
+          "source_key": "zengpt"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "iOS"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "zengpt",
+        "context_notes": "按世俗正念产品纳入研究，名称不证明禅宗传承或宗教机构认可。"
+      }
+    },
+    {
+      "url": "https://zenapp.jp/app_zenoto/index_en.html",
+      "name": "ZenOto",
+      "kind": "consumer_app",
+      "summary": "官方介绍含入门引导、趣味任务、日记和计时器的冥想应用。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "zenoto",
+      "traditions": [
+        "zen"
+      ],
+      "features": [
+        {
+          "slug": "meditation",
+          "details": "入门引导和冥想计时器，未验证实际操作。",
+          "source_key": "zenoto"
+        },
+        {
+          "slug": "journal",
+          "details": "官方列示日记功能。",
+          "source_key": "zenoto"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "官方明确列出 fun missions，具体任务、反馈和解锁规则仍待实测。",
+          "source_key": "zenoto"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "官网称免费应用；未核实是否存在内购。",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "zenoto",
+        "context_notes": "官网有日英版本；应用界面语言与禅宗组织归属未核实。"
+      }
+    },
+    {
+      "url": "https://huimauliola.org/",
+      "name": "Hui Mauli Ola Ke Ala o Ka Mahina",
+      "kind": "web_tool",
+      "summary": "夏威夷文化社群官网提供交互月历入口及其地方知识来源。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "hawaii-moon",
+      "traditions": [
+        "hawaiian"
+      ],
+      "features": [
+        {
+          "slug": "calendar",
+          "details": "首页明确列示交互月历并嵌入 apps.ksbe.edu/mooncalendar；控件正文未能抽取，交互未实测。",
+          "source_key": "hawaii-moon"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "月历引用 Native Planters in Old Hawaiʻi 的 Māhealani 说明；保留地方知识语境。",
+          "source_key": "hawaii-moon"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [
+        {
+          "mode": "embed",
+          "status": "unknown",
+          "url": "https://apps.ksbe.edu/mooncalendar/",
+          "source_key": "hawaii-moon",
+          "auth_notes": "首页存在 iframe，独立控件未测试。",
+          "licensing_notes": "原网站使用不代表本聚合网站可复用；许可未知。"
+        }
+      ],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "hawaii-moon"
+      },
+      "additional_source_keys": [
+        "hawaii-widget"
+      ],
+      "integration_checks": [
+        {
+          "mode": "embed",
+          "url": "https://apps.ksbe.edu/mooncalendar/",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "只核实原网站展示 iframe，未确认第三方重用许可或技术条件。"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fa-vodun-connect.com/",
+      "name": "Fa & Vodun Connect",
+      "kind": "web_tool",
+      "summary": "列示贝宁 Fâ 咨询、Bokonon 预约与文化学习服务的网站。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "fa-vodun",
+      "traditions": [
+        "vodun"
+      ],
+      "features": [
+        {
+          "slug": "cultural-learning",
+          "details": "提供图书与教学资料入口；未验证内容或传承授权。",
+          "source_key": "fa-vodun"
+        },
+        {
+          "slug": "community",
+          "details": "列示与 Bokonon 预约及远程咨询；未实际预约或评估资质。",
+          "source_key": "fa-vodun"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "countries": [],
+      "platforms": [
+        "Web"
+      ],
+      "pricing_notes": "官网有按次、月和年方案；未购买，收费与履约条件需另核实。",
+      "personal_data_notes": "预约及咨询可能需要资料，具体字段与保存规则未核实。",
+      "wellbeing_notes": "属于信仰及文化服务，未验证预测或治疗效果；不得据此宣称社群认证。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "fa-vodun",
+        "context_notes": "西非 Vodun 与 Fâ 语境，不与海地 Vodou 或 Yoruba Ifá 直接合并。"
+      },
+      "additional_source_keys": [
+        "fa-terms"
+      ]
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.vodoulakay.app",
+      "name": "Vodou Lakay Ask the Lwa",
+      "kind": "consumer_app",
+      "summary": "厂商介绍海地 Vodou 知识聊天、课程测验、徽章及日常反思。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "vodou-lakay",
+      "traditions": [
+        "haitian-vodou"
+      ],
+      "features": [
+        {
+          "slug": "ai-dialogue",
+          "details": "厂商称 AI 基于相关文学；训练资料许可、正确性与社群审核未知。",
+          "source_key": "vodou-lakay"
+        },
+        {
+          "slug": "cultural-learning",
+          "details": "引导课程含测验与徽章；Lwa 关联问卷属于产品的反思设计，不作为仪式身份认定。",
+          "source_key": "vodou-lakay"
+        },
+        {
+          "slug": "deity-knowledge",
+          "details": "厂商列示 Lwa、Vèvè、歌曲和祈祷等主题；不能把应用介绍当作传承授权。",
+          "source_key": "vodou-lakay"
+        },
+        {
+          "slug": "daily-guidance",
+          "details": "日常反思及每周内容，实际更新频率未测试。",
+          "source_key": "vodou-lakay"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "ht"
+      ],
+      "countries": [],
+      "platforms": [
+        "Android"
+      ],
+      "pricing_notes": "商店列示应用内购买，地区价格未核实。",
+      "personal_data_notes": "开发者声明可能收集个人、财务等数据，传输加密并可申请删除；未独立验证。",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "vodou-lakay",
+        "context_notes": "仅记录厂商发布信息；其 Lwa 匹配问卷不代表 Vodou 社群的正式认定。"
+      }
+    },
+    {
+      "url": "https://apps.apple.com/kr/app/%EC%82%AC%EC%A3%BCgpt/id1547399137",
+      "name": "사주GPT SajuGPT",
+      "kind": "consumer_app",
+      "summary": "韩国厂商列示结合四柱、塔罗和西方占星的 AI 咨询应用。",
+      "ai_status": "vendor_claimed",
+      "verification_status": "official_page_checked",
+      "source_key": "sajugpt",
+      "traditions": [
+        "saju",
+        "tarot",
+        "western-astrology"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "厂商称结合四柱及万年历解释，未校验算法。",
+          "source_key": "sajugpt"
+        },
+        {
+          "slug": "ai-dialogue",
+          "details": "列示关系、工作和日常议题的 AI 对话；未测试上下文及解释准确性。",
+          "source_key": "sajugpt"
+        },
+        {
+          "slug": "compatibility",
+          "details": "列示关系配对与关系走向解释。",
+          "source_key": "sajugpt"
+        },
+        {
+          "slug": "tarot",
+          "details": "官方将塔罗列为咨询内容；未核实是否有手动抽牌交互。",
+          "source_key": "sajugpt"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "countries": [],
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "pricing_notes": "免费安装并有内购；具体方案未核实。",
+      "personal_data_notes": "出生资料与问答的数据处理规则待核实。",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "sajugpt"
+      }
+    },
+    {
+      "url": "https://free-api.bilgisam.com/apis/coffee-fortune",
+      "name": "Coffee Fortune Telling API 待核实线索",
+      "kind": "api_provider",
+      "summary": "第三方目录列示照片咖啡占卜接口，正式市场正文不可读，提供商与调用条件待核实。",
+      "ai_status": "unknown",
+      "verification_status": "candidate",
+      "source_key": "coffee-directory",
+      "traditions": [
+        "turkish-coffee"
+      ],
+      "features": [
+        {
+          "slug": "coffee-reading",
+          "details": "目录称以咖啡照片生成解读，尚未读取可核验的供应商调用文档。",
+          "source_key": "coffee-directory"
+        }
+      ],
+      "languages": [],
+      "countries": [],
+      "platforms": [],
+      "pricing_notes": "未核实",
+      "personal_data_notes": "未核实",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [
+        {
+          "mode": "api",
+          "status": "unknown",
+          "url": "https://rapidapi.com/bilgisamapi-api3/api/coffee-fortune-telling-api-cup-reading-future-insights/playground",
+          "source_key": "coffee-market",
+          "auth_notes": "目录称通过市场订阅取得密钥，未核实。",
+          "licensing_notes": "运营主体、商用、配额及图片处理条款均未确认。"
+        }
+      ],
+      "product": {
+        "availability": "unverified",
+        "source_key": "coffee-directory"
+      },
+      "additional_source_keys": [
+        "coffee-about",
+        "coffee-market"
+      ],
+      "integration_checks": [
+        {
+          "mode": "api",
+          "url": "https://rapidapi.com/bilgisamapi-api3/api/coffee-fortune-telling-api-cup-reading-future-insights/playground",
+          "commercial_permission": "unknown",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "市场正文为空，目录运营者字段有占位符，不升级为 documented。"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/cantian-ai/bazi-mcp",
+      "name": "Cantian Bazi MCP",
+      "kind": "api_provider",
+      "summary": "参天公开的八字计算 MCP 软件项目，有输入说明、源码和 ISC 许可文件。",
+      "ai_status": "unknown",
+      "verification_status": "official_page_checked",
+      "source_key": "cantian-mcp",
+      "traditions": [
+        "bazi",
+        "yi"
+      ],
+      "features": [
+        {
+          "slug": "birth-chart",
+          "details": "getBaziDetail 支持公历或农历输入、性别及早晚子时配置；未运行计算。",
+          "source_key": "cantian-mcp"
+        },
+        {
+          "slug": "calendar",
+          "details": "仓库导出中国历法工具；功能边界以文档和源码为准，尚未测试。",
+          "source_key": "cantian-mcp"
+        }
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "countries": [],
+      "platforms": [
+        "Node.js"
+      ],
+      "pricing_notes": "源代码以 ISC 发布；未评估部署、依赖或服务成本。",
+      "personal_data_notes": "工具接收出生时间；只查阅源码，未上传用户数据。",
+      "wellbeing_notes": "官方说明不等于实测或已验证的预测、心理或医疗效果。",
+      "integrations": [
+        {
+          "mode": "sdk",
+          "status": "documented",
+          "url": "https://github.com/cantian-ai/bazi-mcp",
+          "source_key": "cantian-mcp",
+          "auth_notes": "README 有 Stdio / Streamable HTTP 配置。完整运行环境和凭证要求未测试。",
+          "licensing_notes": "ISC 文本允许使用修改分发并要求保留声明；版权人年份仍有占位符，依赖与再分发条件待审核。"
+        }
+      ],
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "cantian-mcp",
+        "context_notes": "与 Cantian AI 消费应用属于同一品牌生态，但本项是独立发布的软件组件，保留为单独产品。"
+      },
+      "additional_source_keys": [
+        "cantian-home",
+        "cantian-license",
+        "cantian-package",
+        "cantian-code"
+      ],
+      "integration_checks": [
+        {
+          "mode": "sdk",
+          "url": "https://github.com/cantian-ai/bazi-mcp",
+          "commercial_permission": "unknown",
+          "permission_source_key": "cantian-license",
+          "credentials_status": "unknown",
+          "functional_test": "not_tested",
+          "notes": "确认文档和 ISC 文件；未安装、未执行、未核查所有依赖。版权字段待澄清，不能当作完整接入审核通过。"
+        }
+      ]
+    },
+    {
+      "url": "https://cantian.ai/",
+      "update_mode": "patch",
+      "source_key": "cantian-home",
+      "summary": "官网列示 Web、iPhone 与 Android 的 AI 东方命理产品，并公开链接 Bazi MCP。",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "additional_source_keys": [
+        "cantian-mcp"
+      ],
+      "product": {
+        "key": "product-ca8c7eaafc8f7041d554",
+        "availability": "vendor_listed",
+        "source_key": "cantian-home"
+      },
+      "integrations": [
+        {
+          "mode": "link",
+          "status": "documented",
+          "url": "https://github.com/cantian-ai/bazi-mcp",
+          "source_key": "cantian-home",
+          "auth_notes": "官网明确链接公开仓库；不代表可调用其消费应用内部接口。",
+          "licensing_notes": "软件许可需单独审核。"
+        }
+      ]
+    },
+    {
+      "url": "https://ichingai.info/en/",
+      "update_mode": "patch",
+      "source_key": "iching-recheck",
+      "summary": "官网仍提供 AI 易经解释、行动提示与后续追问，列示 iPhone 免费试用后月订阅。",
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "iching-recheck"
+      }
+    },
+    {
+      "url": "https://astrosage.com/",
+      "update_mode": "patch",
+      "source_key": "astrosage-recheck",
+      "summary": "官网仍提供排盘、配对、历法和 AI 占星师相关入口；本轮为公开页面复核。",
+      "product": {
+        "availability": "vendor_listed",
+        "source_key": "astrosage-recheck"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "slug": "yuanshi-tianzun",
+      "name_zh": "元始天尊",
+      "native_name": "玉清元始天尊",
+      "aliases": [
+        "元始天尊"
+      ],
+      "summary": "新加坡三清宫介绍中的三清之一，以混元宝珠等形象联系无极象征。",
+      "entity_type": "deity",
+      "context_notes": "按该宫观公开叙述记录；称谓、造像及教义保留道教地域与传承语境，不与其他传统相似职能者合并。",
+      "source_key": "sanqing",
+      "verification_status": "source_checked",
+      "traditions": [
+        "daoism"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "lingbao-tianzun",
+      "name_zh": "灵宝天尊",
+      "native_name": "上清灵宝天尊",
+      "aliases": [
+        "灵宝天尊"
+      ],
+      "summary": "新加坡三清宫介绍中的三清之一，列示太极图或玉如意等持物。",
+      "entity_type": "deity",
+      "context_notes": "按该宫观公开叙述记录；称谓、造像及教义保留道教地域与传承语境，不与其他传统相似职能者合并。",
+      "source_key": "sanqing",
+      "verification_status": "source_checked",
+      "traditions": [
+        "daoism"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "daode-tianzun",
+      "name_zh": "道德天尊",
+      "native_name": "太清道德天尊",
+      "aliases": [
+        "太上老君"
+      ],
+      "summary": "新加坡三清宫介绍中的三清之一，与道经师三宝的师宝相关。",
+      "entity_type": "deity",
+      "context_notes": "按该宫观公开叙述记录；称谓、造像及教义保留道教地域与传承语境，不与其他传统相似职能者合并。",
+      "source_key": "sanqing",
+      "verification_status": "source_checked",
+      "traditions": [
+        "daoism"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "athena",
+      "name_zh": "雅典娜",
+      "native_name": "Athena",
+      "aliases": [],
+      "entity_type": "deity",
+      "summary": "雅典卫城博物馆收藏雅典娜造像，说明罗马时期摹制的希腊图像原型及衣饰。",
+      "context_notes": "本条仅据具体馆藏核对造像，未据被阻挡的百科页扩写神职；希腊 Athena 与罗马 Minerva 未合并。",
+      "source_key": "athena",
+      "verification_status": "source_checked",
+      "traditions": [
+        "greco-roman"
+      ],
+      "site_urls": []
+    },
+    {
+      "slug": "dharanendra",
+      "name_zh": "达拉南陀",
+      "native_name": "Dharanendra",
+      "aliases": [
+        "Dharanendra nagaraja"
+      ],
+      "entity_type": "deity",
+      "summary": "大都会博物馆耆那教造像介绍中护持第二十三位渡津者 Parshvanatha 的蛇王形象。",
+      "context_notes": "按耆那教护持尊像语境记录；不将 tīrthaṅkara 解脱导师与护持神归为同一实体，不等同其他传统蛇神。",
+      "source_key": "jain-sculpture",
+      "verification_status": "source_checked",
+      "traditions": [
+        "jain"
+      ],
+      "site_urls": []
+    }
+  ],
+  "searches": [
+    {
+      "query_id": 6,
+      "outcome": "found",
+      "notes": "宫观三清介绍页经直接 HTTP 200 读到正文；新增三清三位尊神。"
+    },
+    {
+      "query_id": 11,
+      "outcome": "found",
+      "notes": "韩国 App Store 读取 사주GPT；AI、关系解读及四柱功能为厂商陈述。"
+    },
+    {
+      "query_id": 13,
+      "outcome": "found",
+      "notes": "读取 ZenOto 与 ZenGPT 官网；不因名称假定禅宗传承。"
+    },
+    {
+      "query_id": 22,
+      "outcome": "found",
+      "notes": "读取 The Met Jain Sculpture，核对护持神 Dharanendra 与渡津者的区别。"
+    },
+    {
+      "query_id": 23,
+      "outcome": "found",
+      "notes": "读取 Sikh App 开发者商店页，经文、练习连续记录与 Pro AI 问答为厂商说明。"
+    },
+    {
+      "query_id": 28,
+      "outcome": "found",
+      "notes": "Morgan 403；读取 V&A 塔罗历史，记录纸牌历史与占卜解释的语境差异。"
+    },
+    {
+      "query_id": 32,
+      "outcome": "found",
+      "notes": "British Museum 403；改读 Acropolis 官方馆藏核实 Athena，未扩写未读神职。"
+    },
+    {
+      "query_id": 47,
+      "outcome": "found",
+      "notes": "读取 Avestan 开发者商店说明，AI 仅为纸牌电脑对手。"
+    },
+    {
+      "query_id": 55,
+      "outcome": "found",
+      "notes": "读取 Fa & Vodun Connect 官网和条款，服务及授权声明未独立核实。"
+    },
+    {
+      "query_id": 61,
+      "outcome": "found",
+      "notes": "读取 Vodou Lakay 商店页；补充法语检索，AI、测验及徽章属厂商自述。"
+    },
+    {
+      "query_id": 73,
+      "outcome": "found",
+      "notes": "读取 Hui Mauli Ola 月历介绍；独立控件正文为空，复用许可未知。"
+    },
+    {
+      "query_id": 78,
+      "outcome": "no_verified_result",
+      "notes": "命中 Coffee Fortune API 目录，但正式市场正文为空且目录有发布者占位符，只入未核实候选。"
+    },
+    {
+      "query": "coffee fortune telling API official developer documentation",
+      "tradition": "turkish-coffee",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "no_verified_result",
+      "notes": "未确认可读的正式供应商调用文档。"
+    },
+    {
+      "query": "사주 AI 운세 앱 공식 점신",
+      "tradition": "saju",
+      "language": "ko",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "检索得到韩国厂商和应用商店入口；本轮选取 사주GPT 核实。"
+    },
+    {
+      "query": "site:metmuseum.org Jain tirthankara Mahavira",
+      "tradition": "jain",
+      "language": "en",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "读取 The Met 原文，区分渡津者和护持尊像。"
+    },
+    {
+      "query": "\"coffee fortune\" \"API\" documentation official",
+      "tradition": "turkish-coffee",
+      "language": "en",
+      "purpose": "integration",
+      "outcome": "no_verified_result",
+      "notes": "进一步找到目录及 RapidAPI 入口，正式正文仍不可读。"
+    },
+    {
+      "query": "site:sqg.com.sg \"元始\" \"灵宝\" \"道德\"",
+      "tradition": "daoism",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "补充宫观检索，随后直接 HTTP 200 阅读。"
+    },
+    {
+      "query": "site:sqg.com.sg \"元始天尊\"",
+      "tradition": "daoism",
+      "language": "zh",
+      "purpose": "entities",
+      "outcome": "found",
+      "notes": "核对三清及尊名，保留具体宫观语境。"
+    },
+    {
+      "query": "Vodou Haïti application officielle Lakay apprentissage",
+      "tradition": "haitian-vodou",
+      "language": "fr",
+      "purpose": "products",
+      "outcome": "found",
+      "notes": "本地语言检索返回商店与学习项目，读取规范 URL 的 Vodou Lakay 页面。"
+    }
+  ],
+  "insights": [
+    {
+      "title": "传统游戏和文化测验已有真实产品线索",
+      "hypothesis": "Avestan 的传统纸牌对战与 Vodou Lakay 的课程测验、徽章显示，互动可以围绕已有文化活动展开。可检验其是否帮助主动探索和回访，而不把游戏结果当作宗教身份或疗愈证明。",
+      "validation_needed": "分别验证实际可玩性、反馈和回访动机；纸牌对手的 AI 与生成式解释分开评估；确认当地社群意见、内容边界及授权。",
+      "evidence_urls": [
+        "https://apps.apple.com/in/app/avestan/id6762494868",
+        "https://play.google.com/store/apps/details?id=com.vodoulakay.app"
+      ]
+    },
+    {
+      "title": "历法与日常实践需保留各自文化结构",
+      "hypothesis": "Avestan 区分三套历法，Hui Mauli Ola 明确月历依据；聚合层若保存历法版本、社群出处和使用情境，可能比将所有节律统一为运势标签更有学习价值。",
+      "validation_needed": "与熟悉相应传统者核对各版本差异、日界与位置设置；测试用户能否理解来源及版本，核查可复用内容许可。",
+      "evidence_urls": [
+        "https://apps.apple.com/in/app/avestan/id6762494868",
+        "https://huimauliola.org/"
+      ]
+    }
+  ]
+}

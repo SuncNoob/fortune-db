@@ -1,0 +1,123 @@
+{
+  "run_id": "2026-12-14-daily-01",
+  "patches": [
+    {
+      "url": "https://ako.maori.nz/",
+      "changed_fields": [
+        "summary",
+        "ai_status",
+        "pricing_notes",
+        "personal_data_notes",
+        "features"
+      ],
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true
+    },
+    {
+      "url": "https://fincan.ai/",
+      "changed_fields": [
+        "summary",
+        "languages",
+        "platforms",
+        "pricing_notes",
+        "personal_data_notes",
+        "features"
+      ],
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true
+    },
+    {
+      "url": "https://tarotlumi.com/",
+      "changed_fields": [
+        "summary",
+        "personal_data_notes",
+        "features"
+      ],
+      "product_key_retained": true,
+      "untouched_fields_and_evidence_retained": true
+    }
+  ],
+  "receipt_hash_matches": true,
+  "receipt": {
+    "entities_in_batch": 6,
+    "new_entities": 6,
+    "new_sites": 7,
+    "new_sources": 40,
+    "replayed": false,
+    "run_id": "2026-12-14-daily-01",
+    "sites_in_batch": 10
+  },
+  "new_api_checks": [
+    {
+      "site_id": 119,
+      "mode": "api",
+      "url": "https://freeastrologyapi.com/api-reference/western-astrology/planets",
+      "documentation_status": "documented",
+      "commercial_permission": "unknown",
+      "credentials_status": "unknown",
+      "functional_test": "not_tested",
+      "checked_at": "2026-12-14T06:22:02+00:00",
+      "readiness": "needs_permission"
+    }
+  ],
+  "app_products": 107,
+  "all_aggregator_capabilities_disabled": true,
+  "new_candidate_excluded": true,
+  "backups": [
+    {
+      "path": "C:\\Users\\ac_marko_test\\fortune-db\\backups\\20261214-141415-20ddd7a3.sqlite3",
+      "integrity": "ok",
+      "run_status": "not_started"
+    },
+    {
+      "path": "C:\\Users\\ac_marko_test\\fortune-db\\backups\\20261214-142230-a110be9e.sqlite3",
+      "integrity": "ok",
+      "run_status": "completed"
+    }
+  ],
+  "execution_gap": {
+    "last_prior_completed_run": "2026-11-09-daily-01",
+    "no_run_records_between": [
+      "2026-11-10",
+      "2026-12-13"
+    ],
+    "reason": "unknown",
+    "backfilled": false
+  },
+  "counts": {
+    "sites": 120,
+    "traditions": 39,
+    "entities": 62,
+    "features": 22,
+    "sources": 356,
+    "search_queries": 207,
+    "search_executions": 261,
+    "research_runs": 13,
+    "site_observations": 158,
+    "insights": 12,
+    "training_examples": 0,
+    "products": 119,
+    "field_claims": 1714,
+    "entity_observations": 44,
+    "integration_checks": 20,
+    "import_receipts": 12,
+    "verified_sites": 109,
+    "documented_api_sites": 12,
+    "cultures_with_verified_sites": 39,
+    "trial_ready_integrations": 1
+  },
+  "final_verification": {
+    "status": "passed",
+    "checked_at": "2026-12-14T06:24:42+00:00",
+    "json_files_checked": 16,
+    "markdown_reports_checked": 3,
+    "export_table_counts_match_database": true,
+    "receipt_hash_matches": true,
+    "query_executions": 21,
+    "app_products": 107,
+    "training_examples": 0,
+    "integrity": "ok",
+    "foreign_key_errors": [],
+    "running_runs": []
+  }
+}
